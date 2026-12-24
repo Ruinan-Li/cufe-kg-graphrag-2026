@@ -1,0 +1,46 @@
+[
+  {
+    "mode": "no_schema",
+    "mode_label": "Baseline-1: 无Schema零样本",
+    "in_scope_exec_rate_%": 4.0,
+    "in_scope_accuracy_%": 4.0,
+    "evidence_trace_rate_%": 0.0,
+    "oos_refusal_rate_%": 0.0,
+    "overall_accuracy_%": 3.33,
+    "self_repaired_count": 0,
+    "avg_latency_ms": 3496.4
+  },
+  {
+    "mode": "basic",
+    "mode_label": "Baseline-2: 基础静态Schema",
+    "in_scope_exec_rate_%": 20.0,
+    "in_scope_accuracy_%": 16.0,
+    "evidence_trace_rate_%": 0.0,
+    "oos_refusal_rate_%": 40.0,
+    "overall_accuracy_%": 20.0,
+    "self_repaired_count": 0,
+    "avg_latency_ms": 2942.0
+  },
+  {
+    "mode": "schema_fewshot",
+    "mode_label": "Variant-3: 动态Schema+FewShot",
+    "in_scope_exec_rate_%": 96.0,
+    "in_scope_accuracy_%": 88.0,
+    "evidence_trace_rate_%": 84.0,
+    "oos_refusal_rate_%": 60.0,
+    "overall_accuracy_%": 83.33,
+    "self_repaired_count": 0,
+    "avg_latency_ms": 4898.5
+  },
+  {
+    "mode": "full_schema_aware",
+    "mode_label": "Full: 动态Schema+实体链接+安全护栏+自修复",
+    "in_scope_exec_rate_%": 96.0,
+    "in_scope_accuracy_%": 88.0,
+    "evidence_trace_rate_%": 84.0,
+    "oos_refusal_rate_%": 100.0,
+    "overall_accuracy_%": 90.0,
+    "self_repaired_count": 0,
+    "avg_latency_ms": 3793.2
+  }
+]

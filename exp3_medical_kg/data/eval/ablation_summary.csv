@@ -1,0 +1,5 @@
+﻿mode,mode_label,in_scope_exec_rate_%,in_scope_accuracy_%,evidence_trace_rate_%,oos_refusal_rate_%,overall_accuracy_%,self_repaired_count,avg_latency_ms
+no_schema,Baseline-1: 无Schema零样本,4.0,4.0,0.0,0.0,3.33,0,3496.4
+basic,Baseline-2: 基础静态Schema,20.0,16.0,0.0,40.0,20.0,0,2942.0
+schema_fewshot,Variant-3: 动态Schema+FewShot,96.0,88.0,84.0,60.0,83.33,0,4898.5
+full_schema_aware,Full: 动态Schema+实体链接+安全护栏+自修复,96.0,88.0,84.0,100.0,90.0,0,3793.2

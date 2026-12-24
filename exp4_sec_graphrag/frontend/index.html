@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SecGraphRAG — 高可信本地网络安全知识图谱智能工作台</title>
+<style>
+  :root {
+    --bg: #f4f6fb;
+    --card: #ffffff;
+    --border: #e2e8f0;
+    --primary: #1e40af;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --warn: #d97706;
+    --danger: #dc2626;
+    --text: #0f172a;
+    --muted: #64748b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  /* Header */
+  header {
+    height: 56px;
+    background: #0f172a;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    border-bottom: 1px solid #1e293b;
+    flex-shrink: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; }
+  .brand-badge {
+    background: linear-gradient(135deg, #2563eb, #0d9488);
+    padding: 4px 9px; border-radius: 6px; font-size: 12px; letter-spacing: 0.5px;
+  }
+  .header-right { display: flex; align-items: center; gap: 12px; font-size: 12px; }
+  .privacy-pill {
+    background: rgba(16, 185, 129, 0.16);
+    border: 1px solid rgba(16, 185, 129, 0.45);
+    color: #6ee7b7;
+    padding: 4px 10px; border-radius: 999px; font-weight: 600;
+  }
+  .role-select {
+    background: #1e293b; color: #f8fafc; border: 1px solid #334155;
+    border-radius: 6px; padding: 5px 10px; font-size: 12px; cursor: pointer;
+  }
+  /* Main 3-column layout */
+  .layout { flex: 1; display: flex; overflow: hidden; }
+  .sidebar-left {
+    width: 245px; background: var(--card); border-right: 1px solid var(--border);
+    display: flex; flex-direction: column; padding: 14px 12px; gap: 12px; overflow-y: auto;
+  }
+  .btn-new {
+    width: 100%; padding: 9px 12px; border-radius: 8px;
+    background: var(--primary); color: #fff; border: none; font-weight: 600;
+    cursor: pointer; font-size: 13px; transition: opacity .15s;
+  }
+  .btn-new:hover { opacity: 0.92; }
+  .nav-group-title { font-size: 11px; color: var(--muted); font-weight: 700; text-transform: uppercase; padding: 4px 6px; letter-spacing: 0.6px; }
+  .nav-item {
+    display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 7px;
+    font-size: 13px; cursor: pointer; color: #334155; transition: background .15s;
+  }
+  .nav-item:hover { background: #f1f5f9; }
+  .nav-item.active { background: var(--primary-light); color: var(--primary); font-weight: 600; }
+  .session-item {
+    padding: 7px 10px; border-radius: 6px; font-size: 12px; color: #475569;
+    cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .session-item:hover, .session-item.active { background: #f1f5f9; color: var(--primary); }
+
+  /* Center workspace */
+  .main-area { flex: 1; display: flex; flex-direction: column; overflow: hidden; position: relative; }
+  .view-panel { display: none; flex: 1; overflow-y: auto; padding: 18px 22px; }
+  .view-panel.active { display: flex; flex-direction: column; }
+
+  /* Chat View */
+  #view-chat { padding: 0; }
+  .chat-scroll { flex: 1; overflow-y: auto; padding: 18px 22px; display: flex; flex-direction: column; gap: 16px; }
+  .msg-user {
+    align-self: flex-end; max-width: 78%; background: var(--primary); color: #fff;
+    padding: 11px 15px; border-radius: 14px 14px 4px 14px; font-size: 14px; line-height: 1.55;
+  }
+  .msg-bot {
+    align-self: flex-start; width: 100%; background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 15px 18px; box-shadow: 0 1px 3px rgba(15,23,42,0.05);
+  }
+  .bot-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; flex-wrap: wrap; gap: 8px; }
+  .bot-title { font-weight: 700; font-size: 14px; color: var(--primary); }
+  .stat-badges { display: flex; gap: 6px; flex-wrap: wrap; }
+  .badge {
+    font-size: 11px; padding: 2px 8px; border-radius: 999px; font-weight: 600;
+    background: #f1f5f9; color: #334155; border: 1px solid #e2e8f0;
+  }
+  .badge.green { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
+  .badge.amber { background: #fffbeb; color: #b45309; border-color: #fde68a; }
+  .badge.red { background: #fef2f2; color: #b91c1c; border-color: #fecaca; }
+  .bot-answer { font-size: 13.5px; line-height: 1.7; white-space: pre-wrap; color: #1e293b; }
+  .conflict-box {
+    margin-top: 10px; background: #fef2f2; border-left: 4px solid #dc2626;
+    padding: 10px 12px; border-radius: 6px; font-size: 12.5px; color: #991b1b;
+  }
+  .subgraph-box {
+    margin-top: 12px; border: 1px solid var(--border); border-radius: 10px;
+    background: #fafcff; overflow: hidden;
+  }
+  .subgraph-bar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 7px 12px; background: #f8fafc; border-bottom: 1px solid var(--border); font-size: 12px; color: var(--muted);
+  }
+  .legend { display: flex; gap: 10px; font-size: 11px; flex-wrap: wrap; }
+  .legend span { display: inline-flex; align-items: center; gap: 4px; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+  .chat-footer {
+    border-top: 1px solid var(--border); background: var(--card); padding: 12px 20px;
+  }
+  .quick-chips { display: flex; gap: 7px; flex-wrap: wrap; margin-bottom: 9px; }
+  .chip {
+    font-size: 11.5px; padding: 4px 10px; border-radius: 999px; background: #f1f5f9;
+    border: 1px solid #cbd5e1; color: #334155; cursor: pointer; transition: all .15s;
+  }
+  .chip:hover { background: var(--primary-light); border-color: var(--primary); color: var(--primary); }
+  .input-row { display: flex; gap: 10px; }
+  .input-row input {
+    flex: 1; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 9px; font-size: 13.5px; outline: none;
+  }
+  .input-row input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(30,64,175,0.12); }
+  .btn-send {
+    padding: 10px 20px; background: var(--primary); color: #fff; border: none;
+    border-radius: 9px; font-weight: 600; cursor: pointer; font-size: 13.5px;
+  }
+
+  /* Right Evidence & Pipeline Sidebar */
+  .sidebar-right {
+    width: 320px; background: var(--card); border-left: 1px solid var(--border);
+    padding: 14px 15px; overflow-y: auto; display: flex; flex-direction: column; gap: 14px;
+  }
+  .panel-title { font-size: 13px; font-weight: 700; color: #0f172a; border-bottom: 1px solid var(--border); padding-bottom: 6px; margin-bottom: 8px; }
+  .ev-card {
+    background: #f8fafc; border: 1px solid var(--border); border-radius: 8px;
+    padding: 9px 11px; margin-bottom: 8px; font-size: 12px;
+  }
+  .ev-card.conflict { border-color: #fca5a5; background: #fef2f2; }
+  .ev-head { display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 4px; color: var(--primary); }
+  .ev-snip { color: #475569; line-height: 1.5; }
+  .step-item {
+    display: flex; gap: 8px; align-items: flex-start; margin-bottom: 9px; font-size: 12px;
+  }
+  .step-dot {
+    width: 18px; height: 18px; border-radius: 50%; background: #10b981; color: #fff;
+    display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 700; flex-shrink: 0; margin-top: 1px;
+  }
+  .step-dot.refused { background: #f59e0b; }
+  .cypher-code {
+    background: #0f172a; color: #e2e8f0; padding: 10px; border-radius: 8px;
+    font-family: monospace; font-size: 11px; line-height: 1.5; overflow-x: auto; white-space: pre-wrap; word-break: break-all;
+  }
+
+  /* Cards & Tables for Analytics / Security / Overview views */
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-bottom: 16px; }
+  .kpi-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px;
+  }
+  .kpi-label { font-size: 12px; color: var(--muted); }
+  .kpi-val { font-size: 24px; font-weight: 800; color: var(--primary); margin-top: 4px; }
+  .kpi-sub { font-size: 11px; color: #059669; margin-top: 2px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 16px; margin-bottom: 14px;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+  th { background: #f8fafc; font-weight: 700; color: #334155; }
+  .btn-sm {
+    padding: 6px 12px; border-radius: 6px; border: 1px solid var(--primary);
+    background: var(--primary); color: #fff; font-size: 12px; cursor: pointer; font-weight: 600;
+  }
+  textarea {
+    width: 100%; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; font-size: 13px; font-family: inherit;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="brand-badge">SecGraphRAG</span>
+    <span>网络安全漏洞知识图谱智能工作台</span>
+  </div>
+  <div class="header-right">
+    <span class="privacy-pill">🔒 100% 本地推理 · Qwen2.5 + TuGraph 4.5.2（数据零出境）</span>
+    <select id="roleSelect" class="role-select" onchange="switchRole(this.value)">
+      <option value="analyst">👤 安全分析员（普通用户）</option>
+      <option value="curator">🛠️ 威胁情报维护员</option>
+      <option value="admin">🛡️ 安全系统管理员</option>
+    </select>
+  </div>
+</header>
+
+<div class="layout">
+  <!-- Left Navigation & Session History -->
+  <aside class="sidebar-left">
+    <button class="btn-new" onclick="newSession()">＋ 新建安全分析会话</button>
+    <div>
+      <div class="nav-group-title">功能工作台</div>
+      <div class="nav-item active" id="nav-chat" onclick="switchView('chat')">💬 对话式智能工作台</div>
+      <div class="nav-item" id="nav-analytics" onclick="switchView('analytics')">🕸️ 复杂关联与图算法</div>
+      <div class="nav-item" id="nav-privacy" onclick="switchView('privacy')">🔐 数据安全与脱敏审计</div>
+      <div class="nav-item" id="nav-overview" onclick="switchView('overview')">📊 图谱概览与 Cypher</div>
+    </div>
+    <div style="flex:1; overflow-y:auto;">
+      <div class="nav-group-title">历史会话</div>
+      <div id="sessionList"><div class="session-item active">当前新会话</div></div>
+    </div>
+    <div style="font-size:11px; color:#64748b; border-top:1px solid #e2e8f0; padding-top:8px;">
+      图谱：<code>sec_vuln_kg_2026</code><br/>
+      数据源：CISA KEV + NIST NVD
+    </div>
+  </aside>
+
+  <!-- Center Main Area -->
+  <main class="main-area">
+    <!-- VIEW 1: Conversational Workbench (Scenario C + E + A) -->
+    <section id="view-chat" class="view-panel active">
+      <div class="chat-scroll" id="chatMessages">
+        <div class="msg-bot">
+          <div class="bot-header">
+            <span class="bot-title">🛡️ SecGraphRAG 本地安全智能助手</span>
+            <div class="stat-badges">
+              <span class="badge green">TuGraph 4,597 节点 / 13,310 关系</span>
+              <span class="badge">场景A 数据脱敏</span>
+              <span class="badge">场景E 证据溯源+冲突提示</span>
+            </div>
+          </div>
+          <div class="bot-answer">欢迎使用面向网络安全应急响应的高可信本地 GraphRAG 工作台！所有查询均先在本地完成内网 IP、主机名、Token 脱敏，再通过 TuGraph 图谱检索与本地 Qwen2.5 推理生成带证据溯源的答案。您可以直接点击下方快捷问题体验多跳关联、跨源冲突检测、最短路径分析或无依据拒答。</div>
+        </div>
+      </div>
+      <div class="chat-footer">
+        <div class="quick-chips">
+          <span class="chip" onclick="sendPreset('请排查内网主机 10.24.88.15 (db-core.corp.internal, ASSET-FIN-2026) 上 Microsoft 存在哪些勒索软件利用漏洞及 CWE 弱点？')">🔐 含敏感IP多跳排查</span>
+          <span class="chip" onclick="sendPreset('查询系统中存在 NVD 与 CISA KEV 跨源风险评级冲突的漏洞有哪些？')">⚠️ 跨源知识冲突检测</span>
+          <span class="chip" onclick="sendPreset('Microsoft 和 Cisco 之间在漏洞图谱中的最短关联路径是什么？')">🕸️ 跨厂商最短路径</span>
+          <span class="chip" onclick="sendPreset('CWE-78 命令注入弱点影响了哪些厂商的高危产品？')">🔍 CWE-78 多跳追踪</span>
+          <span class="chip" onclick="sendPreset('明天北京天气如何，微软股票价格是多少？')">🚫 无依据越界拒答测试</span>
+        </div>
+        <div class="input-row">
+          <input id="chatInput" type="text" placeholder="输入安全漏洞分析问题（支持 CVE/CWE 编号、厂商多跳查询、最短路径及多轮追问）..." onkeydown="if(event.key==='Enter') sendChat()" />
+          <button class="btn-send" onclick="sendChat()">发送分析</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: Complex Association & Graph Algorithms (Scenario F) -->
+    <section id="view-analytics" class="view-panel">
+      <h2 style="font-size:18px; margin-bottom:12px;">🕸️ 复杂关联分析与辅助决策（场景 F）</h2>
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+          <strong>1. 跨厂商 / 跨产品最短风险关联路径（Shortest Path）</strong>
+          <div style="display:flex; gap:8px;">
+            <input id="spSrc" value="Microsoft" style="padding:5px 9px; border:1px solid #cbd5e1; border-radius:6px; width:130px; font-size:12.5px;" />
+            <span style="line-height:28px;">↔</span>
+            <input id="spDst" value="Cisco" style="padding:5px 9px; border:1px solid #cbd5e1; border-radius:6px; width:130px; font-size:12.5px;" />
+            <button class="btn-sm" onclick="runShortestPath()">计算最短路径</button>
+          </div>
+        </div>
+        <div id="spResult" style="font-size:13px; color:#334155;">点击“计算最短路径”执行图遍历。</div>
+        <div id="spGraph" style="margin-top:10px;"></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <strong style="display:block; margin-bottom:8px;">2. 核心枢纽节点中心性分析（PageRank / Degree / Betweenness）</strong>
+          <div id="centralityTable">加载中...</div>
+        </div>
+        <div class="card">
+          <strong style="display:block; margin-bottom:8px;">3. 漏洞生态风险社区发现（Louvain Community Detection）</strong>
+          <div id="communityTable">加载中...</div>
+        </div>
+      </div>
+
+      <div class="card" style="background:#f8fafc; border-left:4px solid #1e40af;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <strong>4. 本地 Qwen2.5 辅助安全加固决策研判</strong>
+          <button class="btn-sm" onclick="runLlmBriefing()">生成本地大模型研判</button>
+        </div>
+        <div id="llmBriefing" style="font-size:13px; line-height:1.7; white-space:pre-wrap; color:#1e293b;">点击按钮由本地 Qwen2.5 基于 PageRank 枢纽组件与 Louvain 社区统计结果生成应急加固优先级建议。</div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: Privacy, Desensitization & RBAC Audit (Scenario A) -->
+    <section id="view-privacy" class="view-panel">
+      <h2 style="font-size:18px; margin-bottom:12px;">🔐 内部知识与数据安全治理中心（场景 A）</h2>
+      <div class="grid-2">
+        <div class="card">
+          <strong style="display:block; margin-bottom:8px;">本地实时敏感信息脱敏检测引擎</strong>
+          <textarea id="desensInput" rows="4">运维告警：核心服务器 ASSET-DB-2026（内网IP 10.20.30.45，主机 core-db.corp.internal）疑似存在高危漏洞，请通知 zhangsan@corp.cn（手机 13812345678），禁用凭据 sk-AbCdEf1234567890XyZ。</textarea>
+          <div style="margin-top:8px;"><button class="btn-sm" onclick="runDesensTest()">执行本地脱敏测试</button></div>
+          <div id="desensOutput" style="margin-top:10px; font-size:12.5px; background:#f8fafc; padding:10px; border-radius:6px; border:1px solid #e2e8f0;"></div>
+        </div>
+        <div class="card">
+          <strong style="display:block; margin-bottom:8px;">零外传安全架构与 RBAC 权限矩阵</strong>
+          <table>
+            <thead><tr><th>安全控制项</th><th>实现机制</th><th>当前状态</th></tr></thead>
+            <tbody>
+              <tr><td>大模型推理隔离</td><td>本地 Ollama (Qwen2.5)，禁止调用公网云 API</td><td><span class="badge green">已启用</span></td></tr>
+              <tr><td>敏感字段自动脱敏</td><td>IPv4 / 内网域名 / Token / 邮箱 / 手机 / 资产编号</td><td><span class="badge green">拦截生效</span></td></tr>
+              <tr><td>Cypher 注入防护</td><td>只读白名单校验，拦截 CREATE/DELETE/DROP</td><td><span class="badge green">已启用</span></td></tr>
+              <tr><td>多角色 RBAC 鉴权</td><td>JWT 令牌（安全分析员 / 维护员 / 管理员）</td><td><span class="badge green" id="curRoleBadge">analyst</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <strong>本地安全审计日志（仅系统管理员 admin 角色可查看）</strong>
+          <button class="btn-sm" onclick="loadAuditLogs()">刷新审计日志</button>
+        </div>
+        <div id="auditLogBox" style="font-size:12.5px;">点击刷新查看（普通分析员将被 RBAC 拒绝访问，切换右上角为“安全系统管理员”后可见）。</div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: KG Overview & 12 Typical Cypher Queries -->
+    <section id="view-overview" class="view-panel">
+      <h2 style="font-size:18px; margin-bottom:12px;">📊 TuGraph 知识图谱概览与 12 类典型 Cypher 验证</h2>
+      <div class="grid-4" id="kpiGrid"></div>
+      <div class="card">
+        <strong style="display:block; margin-bottom:10px;">12 类典型 Cypher 查询（含 6 类多跳关联查询）实时执行结果</strong>
+        <div id="cypher12Box">加载中...</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Right Panel: Evidence Source Cards & 4-Step Pipeline Trace -->
+  <aside class="sidebar-right">
+    <div>
+      <div class="panel-title">📑 知识来源与证据溯源（场景 E）</div>
+      <div id="evidencePanel"><div style="font-size:12px; color:#64748b;">发起提问后，此处实时展示每条结论对应的 CVE/NVD/CISA KEV 结构化证据卡片与冲突标记。</div></div>
+    </div>
+    <div>
+      <div class="panel-title">⚙️ GraphRAG 四步检索追踪</div>
+      <div id="stepsPanel"><div style="font-size:12px; color:#64748b;">等待查询执行...</div></div>
+    </div>
+    <div>
+      <div class="panel-title">🧾 执行的 TuGraph Cypher 语句</div>
+      <div id="cypherPanel" class="cypher-code">-- 尚未执行 Cypher 查询 --</div>
+    </div>
+  </aside>
+</div>
+
+<script>
+let authToken = null;
+let currentSessionId = null;
+
+const NODE_COLORS = {
+  Vulnerability: "#dc2626",
+  Weakness: "#d97706",
+  Product: "#2563eb",
+  Vendor: "#0d9488",
+  AttackVector: "#7c3aed",
+  Mitigation: "#059669"
+};
+
+async function switchRole(role) {
+  const r = await fetch("/api/auth/login", {
+    method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({username: role})
+  });
+  const d = await r.json();
+  authToken = d.access_token;
+  document.getElementById("curRoleBadge").textContent = d.user.role + " (" + d.user.display_name + ")";
+  if (document.getElementById("view-privacy").classList.contains("active")) {
+    loadAuditLogs();
+  }
+}
+
+function switchView(name) {
+  document.querySelectorAll(".view-panel").forEach(p => p.classList.remove("active"));
+  document.querySelectorAll(".nav-item").forEach(n => n.classList.remove("active"));
+  document.getElementById("view-" + name).classList.add("active");
+  document.getElementById("nav-" + name).classList.add("active");
+  if (name === "analytics") loadAnalytics();
+  if (name === "privacy") { runDesensTest(); loadAuditLogs(); }
+  if (name === "overview") loadOverview();
+}
+
+function newSession() {
+  currentSessionId = null;
+  document.getElementById("chatMessages").innerHTML = "";
+  switchView("chat");
+}
+
+function sendPreset(q) {
+  document.getElementById("chatInput").value = q;
+  sendChat();
+}
+
+function renderSVGSubgraph(nodes, edges, height = 230) {
+  if (!nodes || nodes.length === 0) return "";
+  const W = 680, H = height;
+  const cx = W / 2, cy = H / 2;
+  // Deterministic layered radial layout grouped by node label
+  const pos = {};
+  const n = nodes.length;
+  nodes.forEach((nd, i) => {
+    if (n === 1) { pos[nd.id] = {x: cx, y: cy}; return; }
+    if (i === 0 && (nd.label === "Vendor" || nd.label === "Weakness" || nd.label === "Vulnerability")) {
+      pos[nd.id] = {x: cx, y: cy};
+    } else {
+      const ang = (2 * Math.PI * i) / n - Math.PI / 2;
+      const rx = (i % 2 === 0 ? 0.36 : 0.25) * W;
+      const ry = (i % 2 === 0 ? 0.38 : 0.28) * H;
+      pos[nd.id] = {x: cx + rx * Math.cos(ang), y: cy + ry * Math.sin(ang)};
+    }
+  });
+  let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" style="display:block;">`;
+  edges.forEach(e => {
+    const a = pos[e.source], b = pos[e.target];
+    if (!a || !b) return;
+    const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
+    svg += `<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="#94a3b8" stroke-width="1.4" stroke-opacity="0.75"/>`;
+    svg += `<text x="${mx}" y="${my - 3}" font-size="9" fill="#64748b" text-anchor="middle">${e.rel}</text>`;
+  });
+  nodes.forEach(nd => {
+    const p = pos[nd.id];
+    const col = NODE_COLORS[nd.label] || "#334155";
+    const shortName = nd.name.length > 16 ? nd.name.slice(0, 15) + "…" : nd.name;
+    svg += `<g><circle cx="${p.x}" cy="${p.y}" r="18" fill="${col}" fill-opacity="0.92" stroke="#fff" stroke-width="2"/>`;
+    svg += `<text x="${p.x}" y="${p.y + 30}" font-size="10.5" font-weight="600" fill="#0f172a" text-anchor="middle">${shortName}</text>`;
+    svg += `<text x="${p.x}" y="${p.y + 3.5}" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">${nd.label.slice(0,4)}</text></g>`;
+  });
+  svg += "</svg>";
+  return svg;
+}
+
+async function sendChat() {
+  const inp = document.getElementById("chatInput");
+  const q = inp.value.trim();
+  if (!q) return;
+  inp.value = "";
+
+  const box = document.getElementById("chatMessages");
+  box.innerHTML += `<div class="msg-user">${q.replace(/</g,"&lt;")}</div>`;
+  const loadingId = "ld_" + Date.now();
+  box.innerHTML += `<div class="msg-bot" id="${loadingId}"><div class="bot-title">⏳ 正在执行：本地脱敏 → TuGraph 检索 → 本地 Qwen2.5 推理...</div></div>`;
+  box.scrollTop = box.scrollHeight;
+
+  const headers = {"Content-Type": "application/json"};
+  if (authToken) headers["Authorization"] = "Bearer " + authToken;
+  const r = await fetch("/api/chat", {
+    method: "POST", headers,
+    body: JSON.stringify({session_id: currentSessionId, question: q, use_llm: true})
+  });
+  const d = await r.json();
+  currentSessionId = d.session_id;
+
+  const conflictHtml = (d.conflicts && d.conflicts.length)
+    ? `<div class="conflict-box"><strong>⚠️ 跨源知识冲突警告（检出 ${d.conflicts.length} 处）：</strong><br/>` +
+      d.conflicts.slice(0, 3).map(c => `• <b>${c.cve_id}</b>：${c.note}`).join("<br/>") + `</div>`
+    : "";
+
+  const sgHtml = (d.subgraph && d.subgraph.nodes && d.subgraph.nodes.length)
+    ? `<div class="subgraph-box">
+         <div class="subgraph-bar">
+           <span>🕸️ TuGraph 关联知识子图（${d.subgraph.nodes.length} 节点 / ${d.subgraph.edges.length} 关系）</span>
+           <div class="legend">
+             <span><i class="dot" style="background:#dc2626"></i>Vulnerability</span>
+             <span><i class="dot" style="background:#d97706"></i>Weakness</span>
+             <span><i class="dot" style="background:#2563eb"></i>Product</span>
+             <span><i class="dot" style="background:#0d9488"></i>Vendor</span>
+           </div>
+         </div>
+         ${renderSVGSubgraph(d.subgraph.nodes.slice(0, 14), d.subgraph.edges)}
+       </div>`
+    : "";
+
+  const desensBadge = d.desensitization && d.desensitization.redaction_count > 0
+    ? `<span class="badge amber">🔒 已本地脱敏 ${d.desensitization.redaction_count} 处敏感信息</span>` : "";
+
+  document.getElementById(loadingId).innerHTML = `
+    <div class="bot-header">
+      <span class="bot-title">${d.refused ? "🚫 高可信边界拒答" : "🛡️ 知识图谱增强分析结果"}</span>
+      <div class="stat-badges">
+        ${desensBadge}
+        <span class="badge green">证据一致性 ${(d.consistency_score * 100).toFixed(0)}%</span>
+        <span class="badge">耗时 ${d.latency_ms} ms</span>
+        <span class="badge">${d.model} (本地)</span>
+      </div>
+    </div>
+    <div class="bot-answer">${(d.answer || "").replace(/</g,"&lt;")}</div>
+    ${conflictHtml}
+    ${sgHtml}
+  `;
+  box.scrollTop = box.scrollHeight;
+
+  // Update Right Evidence Panel
+  const evBox = document.getElementById("evidencePanel");
+  if (d.evidences && d.evidences.length) {
+    evBox.innerHTML = d.evidences.slice(0, 6).map(ev => `
+      <div class="ev-card ${ev.conflict ? 'conflict' : ''}">
+        <div class="ev-head">
+          <span>${ev.id} · ${ev.entity}</span>
+          <span>${ev.cvss ? 'CVSS ' + ev.cvss : ev.source}</span>
+        </div>
+        <div class="ev-snip">${(ev.snippet || "").replace(/</g,"&lt;")}</div>
+      </div>
+    `).join("");
+  } else {
+    evBox.innerHTML = `<div style="font-size:12px; color:#b45309;">未命中直接图谱证据，已执行高可信拒答策略。</div>`;
+  }
+
+  // Update Pipeline Steps
+  document.getElementById("stepsPanel").innerHTML = (d.steps || []).map((st, idx) => `
+    <div class="step-item">
+      <div class="step-dot ${st.status === 'refused' ? 'refused' : ''}">${idx + 1}</div>
+      <div><strong>${st.step}</strong><div style="color:#64748b;">${st.detail}</div></div>
+    </div>
+  `).join("");
+
+  document.getElementById("cypherPanel").textContent = d.cypher || "-- 本轮未下发 Cypher 查询 --";
+  refreshSessions();
+}
+
+async function refreshSessions() {
+  const r = await fetch("/api/sessions");
+  const d = await r.json();
+  const list = document.getElementById("sessionList");
+  if (!d.sessions.length) return;
+  list.innerHTML = d.sessions.map(s => `
+    <div class="session-item ${s.session_id === currentSessionId ? 'active' : ''}">💬 ${s.title} (${s.turns}轮)</div>
+  `).join("");
+}
+
+async function loadAnalytics() {
+  const r = await fetch("/api/analytics/centrality");
+  const d = await r.json();
+  document.getElementById("centralityTable").innerHTML = `
+    <table>
+      <thead><tr><th>实体类别</th><th>名称</th><th>度数</th><th>PageRank</th><th>介数中心性</th></tr></thead>
+      <tbody>
+        ${d.centrality.top_vendors.slice(0,4).map(x => `<tr><td>Vendor</td><td><b>${x.name}</b></td><td>${x.degree}</td><td>${x.pagerank}</td><td>${x.betweenness}</td></tr>`).join("")}
+        ${d.centrality.top_weaknesses.slice(0,4).map(x => `<tr><td>Weakness</td><td><b>${x.id}</b></td><td>${x.degree}</td><td>${x.pagerank}</td><td>${x.betweenness}</td></tr>`).join("")}
+      </tbody>
+    </table>
+  `;
+  document.getElementById("communityTable").innerHTML = `
+    <div style="font-size:12px; color:#64748b; margin-bottom:6px;">模块度 Modularity = <b>${d.communities.modularity}</b>（共发现 ${d.communities.total_communities} 个风险社区）</div>
+    <table>
+      <thead><tr><th>社区</th><th>节点数</th><th>漏洞数</th><th>核心厂商 / 根因特征</th></tr></thead>
+      <tbody>
+        ${d.communities.top_communities.map(c => `<tr><td><b>${c.community_id}</b></td><td>${c.size}</td><td>${c.vuln_count}</td><td>${c.label}</td></tr>`).join("")}
+      </tbody>
+    </table>
+  `;
+  runShortestPath();
+}
+
+async function runShortestPath() {
+  const src = document.getElementById("spSrc").value;
+  const dst = document.getElementById("spDst").value;
+  const r = await fetch("/api/analytics/shortest-path", {
+    method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({source: src, target: dst})
+  });
+  const d = await r.json();
+  if (!d.found) {
+    document.getElementById("spResult").textContent = d.message;
+    document.getElementById("spGraph").innerHTML = "";
+    return;
+  }
+  document.getElementById("spResult").innerHTML = `<b>发现 ${d.hops} 跳最短风险传导路径：</b><br/>` + d.path_steps.map((s,i) => `${i+1}. ${s}`).join("<br/>");
+  document.getElementById("spGraph").innerHTML = renderSVGSubgraph(d.nodes, d.edges, 190);
+}
+
+async function runLlmBriefing() {
+  document.getElementById("llmBriefing").textContent = "⏳ 正在调用本地 Qwen2.5 生成图算法辅助决策研判...";
+  const r = await fetch("/api/analytics/explain", {method: "POST"});
+  const d = await r.json();
+  document.getElementById("llmBriefing").textContent = d.briefing;
+}
+
+async function runDesensTest() {
+  const txt = document.getElementById("desensInput").value;
+  const headers = {"Content-Type": "application/json"};
+  if (authToken) headers["Authorization"] = "Bearer " + authToken;
+  const r = await fetch("/api/privacy/desensitize", {method: "POST", headers, body: JSON.stringify({text: txt})});
+  const d = await r.json();
+  document.getElementById("desensOutput").innerHTML = `
+    <div><strong>命中敏感字段：${d.redaction_count} 处</strong></div>
+    <div style="margin:6px 0; color:#047857;"><strong>脱敏后送入本地大模型文本：</strong><br/>${d.masked_text}</div>
+    <div style="color:#64748b;">明细：${d.redactions.map(x => `[${x.type}: ${x.preview} → ${x.replacement}]`).join(" ")}</div>
+  `;
+}
+
+async function loadAuditLogs() {
+  const headers = {};
+  if (authToken) headers["Authorization"] = "Bearer " + authToken;
+  const r = await fetch("/api/privacy/audit?limit=12", {headers});
+  const box = document.getElementById("auditLogBox");
+  if (r.status === 403) {
+    const err = await r.json();
+    box.innerHTML = `<div class="conflict-box">🔒 <b>RBAC 权限拦截 (HTTP 403)：</b>${err.detail}</div>`;
+    return;
+  }
+  const d = await r.json();
+  box.innerHTML = `
+    <table>
+      <thead><tr><th>时间 (UTC)</th><th>角色</th><th>操作</th><th>脱敏数</th><th>状态</th><th>脱敏后查询摘要</th></tr></thead>
+      <tbody>
+        ${d.logs.map(l => `<tr><td>${l.timestamp}</td><td>${l.role}</td><td>${l.action}</td><td>${l.redaction_count}</td><td><span class="badge green">${l.status}</span></td><td>${l.masked_query}</td></tr>`).join("")}
+      </tbody>
+    </table>
+  `;
+}
+
+async function loadOverview() {
+  const [r1, r2] = await Promise.all([fetch("/api/kg/overview"), fetch("/api/analytics/cypher12")]);
+  const st = await r1.json();
+  const c12 = await r2.json();
+  document.getElementById("kpiGrid").innerHTML = `
+    <div class="kpi-card"><div class="kpi-label">真实 CVE 原始语料</div><div class="kpi-val">${(st.raw_records_total||0).toLocaleString()}</div><div class="kpi-sub">鼓励指标 ≥2,000 ✓</div></div>
+    <div class="kpi-card"><div class="kpi-label">TuGraph 有效实体节点</div><div class="kpi-val">${(st.live_nodes||0).toLocaleString()}</div><div class="kpi-sub">${st.vertex_label_count} 类实体（鼓励 ≥1,000）✓</div></div>
+    <div class="kpi-card"><div class="kpi-label">TuGraph 有效关系边</div><div class="kpi-val">${(st.live_edges||0).toLocaleString()}</div><div class="kpi-sub">${st.edge_label_count} 类关系（鼓励 ≥2,000）✓</div></div>
+    <div class="kpi-card"><div class="kpi-label">跨源知识冲突检出</div><div class="kpi-val">${st.cross_source_conflicts||0}</div><div class="kpi-sub">NVD vs CISA KEV 融合 ✓</div></div>
+  `;
+  document.getElementById("cypher12Box").innerHTML = `
+    <table>
+      <thead><tr><th>编号</th><th>分类</th><th>跳数</th><th>查询任务</th><th>命中行数</th><th>样例结果</th></tr></thead>
+      <tbody>
+        ${c12.queries.map(q => `<tr><td><b>${q.id}</b></td><td><span class="badge">${q.category}</span></td><td>${q.hops}跳</td><td>${q.name}</td><td>${q.row_count}</td><td style="font-size:11px; color:#475569;">${JSON.stringify((q.rows||[])[0]||{}).slice(0,90)}</td></tr>`).join("")}
+      </tbody>
+    </table>
+  `;
+}
+
+// Initialize default analyst JWT on page load
+switchRole("analyst");
+</script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+﻿cve_id,vendor,product,cvss_score,severity,ransomware_use,conflict_note
+CVE-2025-54249,Adobe,Experience Manager,6.5,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-12-30），实际应急优先级应上调为高危/紧急。
+CVE-2025-4576,Liferay,Portal and DXP,6.1,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.1 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-12-19），实际应急优先级应上调为高危/紧急。
+CVE-2025-4388,Liferay,Portal and DXP,6.1,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.1 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-12-19），实际应急优先级应上调为高危/紧急。
+CVE-2024-25608,Liferay,Portal and DXP,6.1,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.1 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-12-30），实际应急优先级应上调为高危/紧急。
+CVE-2024-37152,Argo Project,Argo Project Argo CD,5.3,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.3 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-12-19），实际应急优先级应上调为高危/紧急。
+CVE-2025-42884,SAP,NetWeaver,6.5,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-11-23），实际应急优先级应上调为高危/紧急。
+CVE-2024-27834,Apple,Multiple Products,5.5,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-11-18），实际应急优先级应上调为高危/紧急。
+CVE-2025-61624,Fortinet,Multiple Products,6.0,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.0 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-10-19），实际应急优先级应上调为高危/紧急。
+CVE-2025-68686,Fortinet,Fortinet FortiOS,5.9,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.9 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-08-10），实际应急优先级应上调为高危/紧急。
+CVE-2024-1708,ConnectWise,ScreenConnect,8.4,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (8.4)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2024-57728,SimpleHelp,SimpleHelp,7.2,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.2)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2025-48700,Synacor,Zimbra Collaboration Suite (ZCS),6.1,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.1 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-04-23），实际应急优先级应上调为高危/紧急。
+CVE-2024-27199,JetBrains,JetBrains TeamCity,7.3,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.3)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2025-60710,Microsoft,Microsoft Windows,7.8,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.8)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2025-43520,Apple,Multiple Products,5.5,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-04-03），实际应急优先级应上调为高危/紧急。
+CVE-2025-47813,Wing FTP Server,Wing FTP Server,4.3,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 4.3 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-03-30），实际应急优先级应上调为高危/紧急。
+CVE-2025-31125,Vite,Vitejs,5.3,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.3 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-02-12），实际应急优先级应上调为高危/紧急。
+CVE-2025-40602,SonicWall,SMA1000 appliance,6.6,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.6 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-12-24），实际应急优先级应上调为高危/紧急。
+CVE-2025-48633,Android,Framework,5.5,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-12-23），实际应急优先级应上调为高危/紧急。
+CVE-2025-61884,Oracle,E-Business Suite,7.5,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.5)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2025-47827,IGEL,IGEL OS,4.6,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 4.6 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-11-04），实际应急优先级应上调为高危/紧急。 | 弱点分类差异：CISA KEV 标注为 CWE-324，NVD CNA 标注为 CWE-347。
+CVE-2025-27915,Synacor,Zimbra Collaboration Suite (ZCS),5.4,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.4 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-10-28），实际应急优先级应上调为高危/紧急。
+CVE-2025-59689,Libraesva,Email Security Gateway,6.1,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.1 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-10-20），实际应急优先级应上调为高危/紧急。
+CVE-2025-20362,Cisco,Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense,6.5,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-09-26），实际应急优先级应上调为高危/紧急。
+CVE-2025-55177,Meta Platforms,Meta Platforms WhatsApp,5.4,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.4 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-09-23），实际应急优先级应上调为高危/紧急。
+CVE-2025-8088,RARLAB,RARLAB WinRAR,8.8,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (8.8)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2025-49704,Microsoft,SharePoint,8.8,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (8.8)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2025-49706,Microsoft,SharePoint,6.5,MEDIUM,Known,风险评级冲突：NVD CVSS 评分为 6.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-07-23），实际应急优先级应上调为高危/紧急。 | 利用威胁冲突：NVD 评级为 MEDIUM (6.5)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2025-5777,Citrix,NetScaler ADC and Gateway,7.5,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.5)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2025-48928,TeleMessage,TeleMessage TM SGNL,4.0,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 4.0 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-07-22），实际应急优先级应上调为高危/紧急。
+CVE-2025-48927,TeleMessage,TeleMessage TM SGNL,5.3,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.3 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-07-22），实际应急优先级应上调为高危/紧急。
+CVE-2024-0769,D-Link,DIR-859 Router,5.3,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.3 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-07-16），实际应急优先级应上调为高危/紧急。
+CVE-2025-43200,Apple,Multiple Products,4.2,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 4.2 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-07-07），实际应急优先级应上调为高危/紧急。
+CVE-2025-3935,ConnectWise,ScreenConnect,8.1,HIGH,Unknown,弱点分类差异：CISA KEV 标注为 CWE-287，NVD CNA 标注为 CWE-502。
+CVE-2025-35939,Craft CMS,Craft CMS,5.3,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.3 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-06-23），实际应急优先级应上调为高危/紧急。
+CVE-2024-27443,Synacor,Zimbra Collaboration Suite (ZCS),6.1,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.1 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-06-09），实际应急优先级应上调为高危/紧急。
+CVE-2025-27920,Srimax,Output Messenger,7.2,HIGH,Unknown,弱点分类差异：CISA KEV 标注为 CWE-22，NVD CNA 标注为 CWE-24。
+CVE-2024-11182,MDaemon,Email Server,6.1,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.1 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-06-09），实际应急优先级应上调为高危/紧急。
+CVE-2025-4427,Ivanti,Endpoint Manager Mobile (EPMM),5.3,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.3 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-06-09），实际应急优先级应上调为高危/紧急。
+CVE-2025-32756,Fortinet,Multiple Products,9.8,CRITICAL,Unknown,"弱点分类差异：CISA KEV 标注为 CWE-124，NVD CNA 标注为 CWE-121,CWE-787。"
+CVE-2025-32706,Microsoft,Microsoft Windows,7.8,HIGH,Unknown,弱点分类差异：CISA KEV 标注为 CWE-122，NVD CNA 标注为 CWE-20。
+CVE-2025-47729,TeleMessage,TeleMessage TM SGNL,1.9,LOW,Unknown,风险评级冲突：NVD CVSS 评分为 1.9 (LOW)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-06-02），实际应急优先级应上调为高危/紧急。
+CVE-2025-1976,Broadcom,Brocade Fabric OS,6.7,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.7 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-05-19），实际应急优先级应上调为高危/紧急。
+CVE-2025-24054,Microsoft,Microsoft Windows,6.5,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-05-08），实际应急优先级应上调为高危/紧急。
+CVE-2025-29824,Microsoft,Microsoft Windows,7.8,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.8)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2025-24472,Fortinet,FortiOS and FortiProxy,8.1,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (8.1)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2025-21590,Juniper,Juniper Junos OS,4.4,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 4.4 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-04-03），实际应急优先级应上调为高危/紧急。
+CVE-2025-24991,Microsoft,Microsoft Windows,5.5,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-04-01），实际应急优先级应上调为高危/紧急。
+CVE-2025-24984,Microsoft,Microsoft Windows,4.6,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 4.6 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-04-01），实际应急优先级应上调为高危/紧急。
+CVE-2025-26633,Microsoft,Microsoft Windows,7.0,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.0)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2025-25181,Advantive,Advantive VeraCore,5.8,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.8 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-03-31），实际应急优先级应上调为高危/紧急。
+CVE-2025-22225,VMware,VMware ESXi,8.2,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (8.2)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2024-50302,Linux,Linux Kernel,5.5,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-03-25），实际应急优先级应上调为高危/紧急。
+CVE-2025-0111,Palo Alto Networks,Palo Alto Networks PAN-OS,6.5,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-03-13），实际应急优先级应上调为高危/紧急。
+CVE-2024-57727,SimpleHelp,SimpleHelp,7.5,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.5)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2025-24200,Apple,iOS and iPadOS,6.1,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.1 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-03-05），实际应急优先级应上调为高危/紧急。
+CVE-2024-12686,BeyondTrust,Privileged Remote Access (PRA) and Remote Support (RS),6.6,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.6 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-02-03），实际应急优先级应上调为高危/紧急。
+CVE-2024-55550,Mitel,Mitel MiCollab,2.7,LOW,Known,风险评级冲突：NVD CVSS 评分为 2.7 (LOW)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2025-01-28），实际应急优先级应上调为高危/紧急。 | 利用威胁冲突：NVD 评级为 LOW (2.7)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2024-55956,Cleo,Multiple Products,9.8,CRITICAL,Known,弱点分类差异：CISA KEV 标注为 CWE-276，NVD CNA 标注为 CWE-77。
+CVE-2024-51378,CyberPersons,CyberPanel,10.0,CRITICAL,Known,弱点分类差异：CISA KEV 标注为 CWE-276，NVD CNA 标注为 CWE-78。
+CVE-2024-11667,Zyxel,Multiple Firewalls,7.5,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.5)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2024-11680,ProjectSend,ProjectSend,9.8,CRITICAL,Unknown,弱点分类差异：CISA KEV 标注为 CWE-287，NVD CNA 标注为 CWE-306。
+CVE-2024-44309,Apple,Multiple Products,6.3,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.3 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2024-12-12），实际应急优先级应上调为高危/紧急。
+CVE-2024-9474,Palo Alto Networks,Palo Alto Networks PAN-OS,7.2,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.2)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。 | 弱点分类差异：CISA KEV 标注为 CWE-77，NVD CNA 标注为 CWE-78。
+CVE-2024-43451,Microsoft,Microsoft Windows,6.5,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2024-12-03），实际应急优先级应上调为高危/紧急。
+CVE-2024-49039,Microsoft,Microsoft Windows,8.8,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (8.8)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2024-51567,CyberPersons,CyberPanel,10.0,CRITICAL,Known,弱点分类差异：CISA KEV 标注为 CWE-276，NVD CNA 标注为 CWE-306。
+CVE-2024-37383,Roundcube,Roundcube Webmail,6.1,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.1 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2024-11-14），实际应急优先级应上调为高危/紧急。
+CVE-2024-20481,Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),5.8,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.8 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2024-11-14），实际应急优先级应上调为高危/紧急。
+CVE-2024-38094,Microsoft,SharePoint,7.2,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.2)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2024-30088,Microsoft,Microsoft Windows,7.0,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.0)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2024-9379,Ivanti,Cloud Services Appliance (CSA),6.5,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2024-10-30），实际应急优先级应上调为高危/紧急。
+CVE-2024-43573,Microsoft,Microsoft Windows,6.5,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2024-10-29），实际应急优先级应上调为高危/紧急。
+CVE-2024-45519,Synacor,Zimbra Collaboration Suite (ZCS),10.0,CRITICAL,Unknown,弱点分类差异：CISA KEV 标注为 CWE-284，NVD CNA 标注为 CWE-78。
+CVE-2024-38217,Microsoft,Microsoft Windows,5.4,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.4 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2024-10-01），实际应急优先级应上调为高危/紧急。
+CVE-2024-38213,Microsoft,Microsoft Windows,6.5,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2024-09-03），实际应急优先级应上调为高危/紧急。
+CVE-2024-37085,VMware,VMware ESXi,6.8,MEDIUM,Known,风险评级冲突：NVD CVSS 评分为 6.8 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2024-08-20），实际应急优先级应上调为高危/紧急。 | 利用威胁冲突：NVD 评级为 MEDIUM (6.8)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2024-39891,Twilio,Twilio Authy,5.3,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.3 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2024-08-13），实际应急优先级应上调为高危/紧急。
+CVE-2024-20399,Cisco,Cisco NX-OS,6.0,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.0 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2024-07-23），实际应急优先级应上调为高危/紧急。
+CVE-2024-26169,Microsoft,Microsoft Windows,7.8,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.8)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2024-1086,Linux,Linux Kernel,7.8,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.8)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2024-24919,Check Point,Quantum Security Gateways,8.6,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (8.6)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2024-30051,Microsoft,DWM Core Library,7.8,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.8)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2024-20359,Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),6.0,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 6.0 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2024-05-01），实际应急优先级应上调为高危/紧急。
+CVE-2024-29745,Android,Android Pixel,5.5,MEDIUM,Unknown,风险评级冲突：NVD CVSS 评分为 5.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2024-04-25），实际应急优先级应上调为高危/紧急。
+CVE-2024-21338,Microsoft,Microsoft Windows,7.8,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (7.8)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2024-21412,Microsoft,Microsoft Windows,8.1,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (8.1)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。
+CVE-2024-21893,Ivanti,"Connect Secure, Policy Secure, and Neurons",8.2,HIGH,Known,利用威胁冲突：NVD 评级为 HIGH (8.2)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。

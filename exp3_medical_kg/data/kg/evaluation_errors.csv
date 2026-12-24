@@ -1,0 +1,236 @@
+﻿method,qa_id,error_type,entity,label
+Rule-Naive (基础词典匹配),Q001,FP,血压,Examination
+Rule-Naive (基础词典匹配),Q002,FN,抗癫痫药,Drug
+Rule-Naive (基础词典匹配),Q002,FN,卡马西平,Drug
+Rule-Naive (基础词典匹配),Q003,FN,肠易激惹综合症,Disease
+Rule-Naive (基础词典匹配),Q003,FN,腹痛,Symptom
+Rule-Naive (基础词典匹配),Q003,FN,胃痛,Symptom
+Rule-Naive (基础词典匹配),Q003,FN,胃下垂,Disease
+Rule-Naive (基础词典匹配),Q003,FN,腹部CT,Examination
+Rule-Naive (基础词典匹配),Q003,FN,肠炎,Disease
+Rule-Naive (基础词典匹配),Q003,FN,肠镜,Examination
+Rule-Naive (基础词典匹配),Q003,FN,胆汁反流性胃炎,Disease
+Rule-Naive (基础词典匹配),Q004,FN,高血脂,Disease
+Rule-Naive (基础词典匹配),Q004,FN,肝炎,Disease
+Rule-Naive (基础词典匹配),Q004,FN,脂肪肝,Disease
+Rule-Naive (基础词典匹配),Q005,FP,血压,Examination
+Rule-Naive (基础词典匹配),Q007,FN,多潘立酮,Drug
+Rule-Naive (基础词典匹配),Q007,FN,浅表性胃炎,Disease
+Rule-Naive (基础词典匹配),Q007,FN,嗳气,Symptom
+Rule-Naive (基础词典匹配),Q008,FN,肝硬化,Disease
+Rule-Naive (基础词典匹配),Q008,FN,肝炎,Disease
+Rule-Naive (基础词典匹配),Q008,FN,乙肝,Disease
+Rule-Naive (基础词典匹配),Q009,FP,血压,Examination
+Rule-Naive (基础词典匹配),Q009,FN,血压测定,Examination
+Rule-Naive (基础词典匹配),Q010,FN,口吐白沫,Symptom
+Rule-Naive (基础词典匹配),Q010,FN,抗癫痫药,Drug
+Rule-Naive (基础词典匹配),Q010,FN,抽搐,Symptom
+Rule-Naive (基础词典匹配),Q010,FN,意识丧失,Symptom
+Rule-Naive (基础词典匹配),Q011,FP,胃炎,Disease
+Rule-Naive (基础词典匹配),Q011,FN,幽门螺杆菌感染,Disease
+Rule-Naive (基础词典匹配),Q011,FN,胶体果胶铋,Drug
+Rule-Naive (基础词典匹配),Q011,FN,浅表性胃炎,Disease
+Rule-Naive (基础词典匹配),Q011,FN,四联治胃,Drug
+Rule-Naive (基础词典匹配),Q011,FN,克拉霉素,Drug
+Rule-Naive (基础词典匹配),Q012,FN,脂肪肝,Disease
+Rule-Naive (基础词典匹配),Q013,FP,血压,Examination
+Rule-Naive (基础词典匹配),Q013,FN,脑出血,Disease
+Rule-Naive (基础词典匹配),Q013,FN,动脉硬化,Disease
+Rule-Naive (基础词典匹配),Q013,FN,濒死,Disease
+Rule-Naive (基础词典匹配),Q013,FN,心功能不全,Disease
+Rule-Naive (基础词典匹配),Q013,FN,心肌肥厚,Disease
+Rule-Naive (基础词典匹配),Q013,FN,脑梗死,Disease
+Rule-Naive (基础词典匹配),Q014,FN,口吐白沫,Symptom
+Rule-Naive (基础词典匹配),Q014,FN,意识丧失,Symptom
+Rule-Naive (基础词典匹配),Q015,FN,反酸,Symptom
+Rule-Naive (基础词典匹配),Q015,FN,慢性胃炎,Disease
+Rule-Naive (基础词典匹配),Q015,FN,枸橼酸铋钾,Drug
+Rule-Naive (基础词典匹配),Q015,FN,克拉霉素,Drug
+Rule-Naive (基础词典匹配),Q016,FN,脂肪肝严重的症状,Symptom
+Rule-Naive (基础词典匹配),Q016,FN,脂肪肝,Disease
+Rule-Naive (基础词典匹配),Q017,FP,血压,Examination
+Rule-Naive (基础词典匹配),Q017,FN,动脉硬化,Disease
+Rule-Naive (基础词典匹配),Q018,FP,发烧,Symptom
+Rule-Naive (基础词典匹配),Q018,FN,发热,Symptom
+Rule-Naive (基础词典匹配),Q018,FN,巧克力,Drug
+Rule-Naive (基础词典匹配),Q018,FN,浓茶,Drug
+Rule-Naive (基础词典匹配),Q018,FN,感冒,Symptom
+Rule-Naive (基础词典匹配),Q018,FN,咖啡,Drug
+Rule-Naive (基础词典匹配),Q018,FN,一次饮水过多,Symptom
+Rule-Naive (基础词典匹配),Q018,FN,太重的体力劳动,Symptom
+Rule-Naive (基础词典匹配),Q018,FN,剧烈的体育运动,Symptom
+Rule-Naive (基础词典匹配),Q018,FN,口吐白沫,Symptom
+Rule-Naive (基础词典匹配),Q018,FN,饱腹感过强,Symptom
+Rule-Naive (基础词典匹配),Q019,FN,慢性胃炎,Disease
+Rule-Naive (基础词典匹配),Q019,FN,泮托拉唑,Drug
+Rule-Naive (基础词典匹配),Q019,FN,嗳气,Symptom
+Rule-Naive (基础词典匹配),Q019,FN,口苦,Symptom
+Rule-Naive (基础词典匹配),Q020,FN,腹痛,Symptom
+Rule-Naive (基础词典匹配),Q020,FN,脂肪肝,Disease
+Rule-Naive (基础词典匹配),Q021,FP,血压,Examination
+Rule-Naive (基础词典匹配),Q022,FN,口吐白沫,Symptom
+Rule-Naive (基础词典匹配),Q023,FN,胃溃疡,Disease
+Rule-Naive (基础词典匹配),Q023,FN,浅表性胃炎,Disease
+Rule-Naive (基础词典匹配),Q023,FN,肠炎,Disease
+Rule-Naive (基础词典匹配),Q023,FN,雷贝拉唑,Drug
+Rule-Naive (基础词典匹配),Q024,FN,脂肪肝,Disease
+Rule-Naive (基础词典匹配),Q025,FP,血压,Examination
+Rule-Naive (基础词典匹配),Q027,FN,铝碳酸镁,Drug
+Rule-Naive (基础词典匹配),Q027,FN,反流性食管炎,Disease
+Rule-Naive (基础词典匹配),Q027,FN,反酸,Symptom
+Rule-Naive (基础词典匹配),Q027,FN,烧心,Symptom
+Rule-Naive (基础词典匹配),Q027,FN,胸闷,Symptom
+Rule-Naive (基础词典匹配),Q027,FN,雷贝拉唑,Drug
+Rule-Naive (基础词典匹配),Q027,FN,浅表性胃炎,Disease
+Rule-Naive (基础词典匹配),Q028,FN,腹部B超,Examination
+Rule-Naive (基础词典匹配),Q028,FN,口干,Symptom
+Rule-Naive (基础词典匹配),Q028,FN,脂肪肝,Disease
+Rule-Naive (基础词典匹配),Q029,FP,血压,Examination
+Rule-Naive (基础词典匹配),Q029,FN,夜尿增多,Symptom
+Rule-Naive (基础词典匹配),Q029,FN,胸闷,Symptom
+Rule-Naive (基础词典匹配),Q029,FN,肢体麻木,Symptom
+Rule-Naive (基础词典匹配),Q029,FN,血压测定,Examination
+Rule-Naive (基础词典匹配),Q031,FP,发烧,Symptom
+Rule-Naive (基础词典匹配),Q031,FN,腹泻,Symptom
+Rule-Naive (基础词典匹配),Q031,FN,发热,Symptom
+Rule-Naive (基础词典匹配),Q032,FP,血压,Examination
+Rule-Naive (基础词典匹配),Q032,FN,肝硬化,Disease
+Rule-Naive (基础词典匹配),Q032,FN,肠炎,Disease
+Rule-Naive (基础词典匹配),Q032,FN,肝炎,Disease
+Rule-Naive (基础词典匹配),Q032,FN,高血脂,Disease
+Rule-Naive (基础词典匹配),Q032,FN,脂肪肝,Disease
+Rule-Naive (基础词典匹配),Q033,FP,血压,Examination
+Rule-Naive (基础词典匹配),Q033,FN,脸红,Symptom
+Rule-Naive (基础词典匹配),Q033,FN,脑供血不足,Disease
+Rule-Naive (基础词典匹配),Q034,FN,头颅MR,Examination
+Rule-Naive (基础词典匹配),Q034,FN,抗癫痫药,Drug
+Rule-Naive (基础词典匹配),Q035,FP,胃炎,Disease
+Rule-Naive (基础词典匹配),Q035,FN,萎缩性胃炎,Disease
+Rule-Naive (基础词典匹配),Q036,FN,脂肪肝,Disease
+Rule-Naive (基础词典匹配),Q036,FN,乏力,Symptom
+Rule-Naive (基础词典匹配),Q037,FP,血压,Examination
+Rule-Naive (基础词典匹配),Q039,FN,幽门螺杆菌感染,Disease
+Rule-Naive (基础词典匹配),Q039,FN,嗳气,Symptom
+Rule-Naive (基础词典匹配),Q039,FN,硫糖铝,Drug
+Rule-Naive (基础词典匹配),Q039,FN,枸橼酸铋钾,Drug
+Rule-Naive (基础词典匹配),Q039,FN,萎缩性胃炎,Disease
+Rule-Naive (基础词典匹配),Q040,FN,肝功能,Examination
+Rule-Naive (基础词典匹配),Q040,FN,脂肪肝,Disease
+Rule-Improved (最长匹配+规范化),Q003,FN,肠易激惹综合症,Disease
+Rule-Improved (最长匹配+规范化),Q011,FN,四联治胃,Drug
+Rule-Improved (最长匹配+规范化),Q013,FN,心功能不全,Disease
+Rule-Improved (最长匹配+规范化),Q013,FN,心肌肥厚,Disease
+Rule-Improved (最长匹配+规范化),Q013,FN,濒死,Disease
+Rule-Improved (最长匹配+规范化),Q016,FN,脂肪肝严重的症状,Symptom
+Rule-Improved (最长匹配+规范化),Q018,FN,巧克力,Drug
+Rule-Improved (最长匹配+规范化),Q018,FN,浓茶,Drug
+Rule-Improved (最长匹配+规范化),Q018,FN,感冒,Symptom
+Rule-Improved (最长匹配+规范化),Q018,FN,咖啡,Drug
+Rule-Improved (最长匹配+规范化),Q018,FN,一次饮水过多,Symptom
+Rule-Improved (最长匹配+规范化),Q018,FN,太重的体力劳动,Symptom
+Rule-Improved (最长匹配+规范化),Q018,FN,剧烈的体育运动,Symptom
+Rule-Improved (最长匹配+规范化),Q018,FN,饱腹感过强,Symptom
+Rule-Improved (最长匹配+规范化),Q029,FN,夜尿增多,Symptom
+Rule-Improved (最长匹配+规范化),Q033,FN,脸红,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q001,FN,冠心病,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q002,FN,抗癫痫药,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q002,FN,癫痫,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q002,FN,卡马西平,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q003,FN,腹痛,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q003,FN,胃痛,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q003,FN,胃下垂,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q003,FN,胃炎,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q003,FN,腹部CT,Examination
+LLM-NER (qwen2.5:1.5b + 文本校验),Q003,FN,胃胀,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q004,FN,高血脂,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q004,FN,糖尿病,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q004,FN,肝炎,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q005,FN,降压药,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q006,FN,癫痫,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q007,FN,胃镜,Examination
+LLM-NER (qwen2.5:1.5b + 文本校验),Q007,FN,胃炎,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q007,FN,嗳气,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q007,FN,多潘立酮,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q007,FN,奥美拉唑,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q008,FN,肝硬化,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q008,FN,肝炎,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q008,FN,乙肝,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q009,FN,降压药,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q009,FN,血压测定,Examination
+LLM-NER (qwen2.5:1.5b + 文本校验),Q009,FN,高血压,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q010,FN,口吐白沫,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q010,FN,抗癫痫药,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q010,FN,抽搐,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q010,FN,意识丧失,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q014,FN,口吐白沫,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q014,FN,抽搐,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q014,FN,意识丧失,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q015,FN,胃镜,Examination
+LLM-NER (qwen2.5:1.5b + 文本校验),Q015,FN,胃炎,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q015,FN,反酸,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q015,FN,阿莫西林,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q015,FN,慢性胃炎,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q015,FN,枸橼酸铋钾,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q015,FN,奥美拉唑,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q015,FN,克拉霉素,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q017,FN,降压药,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q017,FN,动脉硬化,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q017,FN,高血压,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q018,FP,过度紧张的脑力劳动,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q018,FN,口吐白沫,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q019,FN,胃炎,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q019,FN,泮托拉唑,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q020,FN,恶心,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q020,FN,腹痛,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q020,FN,冠心病,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q021,FN,降压药,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q021,FN,高血压,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q022,FN,口吐白沫,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q022,FN,癫痫,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q023,FP,复方谷氨酰胺肠溶胶囊,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q023,FN,浅表性胃炎,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q025,FN,降压药,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q025,FN,高血压,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q027,FN,铝碳酸镁,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q027,FN,反流性食管炎,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q027,FN,胃镜,Examination
+LLM-NER (qwen2.5:1.5b + 文本校验),Q027,FN,胃炎,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q027,FN,反酸,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q027,FN,烧心,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q027,FN,胸闷,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q027,FN,雷贝拉唑,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q027,FN,浅表性胃炎,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q028,FN,腹部B超,Examination
+LLM-NER (qwen2.5:1.5b + 文本校验),Q028,FN,口干,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q028,FN,脂肪肝,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q029,FN,高血压,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q029,FN,血压测定,Examination
+LLM-NER (qwen2.5:1.5b + 文本校验),Q029,FN,心电图,Examination
+LLM-NER (qwen2.5:1.5b + 文本校验),Q031,FN,胃炎,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q031,FN,腹泻,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q031,FN,发热,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q032,FN,肝硬化,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q032,FN,高血压,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q032,FN,肠炎,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q032,FN,肝炎,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q032,FN,糖尿病,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q032,FN,高血脂,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q032,FN,冠心病,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q033,FN,脑供血不足,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q034,FN,头颅MR,Examination
+LLM-NER (qwen2.5:1.5b + 文本校验),Q034,FN,抗癫痫药,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q034,FN,癫痫,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q034,FN,脑电图,Examination
+LLM-NER (qwen2.5:1.5b + 文本校验),Q036,FN,恶心,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q036,FN,乏力,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q037,FN,高血压,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q038,FN,癫痫,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q039,FN,幽门螺杆菌感染,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q039,FN,胃炎,Disease
+LLM-NER (qwen2.5:1.5b + 文本校验),Q039,FN,嗳气,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q039,FN,硫糖铝,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q039,FN,枸橼酸铋钾,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q039,FN,恶心,Symptom
+LLM-NER (qwen2.5:1.5b + 文本校验),Q039,FN,奥美拉唑,Drug
+LLM-NER (qwen2.5:1.5b + 文本校验),Q040,FN,肝功能,Examination
+LLM-NER (qwen2.5:1.5b + 文本校验),Q040,FN,脂肪肝,Disease

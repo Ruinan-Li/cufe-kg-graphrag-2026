@@ -1,0 +1,45 @@
+{
+  "graph_name": "sec_vuln_kg_2026",
+  "raw_records_total": 2517,
+  "kev_records": 1867,
+  "nvd_2025_extra_records": 650,
+  "cross_source_matched_cves": 367,
+  "cross_source_conflicts": 88,
+  "vertex_label_count": 6,
+  "edge_label_count": 6,
+  "vertex_labels": [
+    "Vulnerability",
+    "Weakness",
+    "Product",
+    "Vendor",
+    "AttackVector",
+    "Mitigation"
+  ],
+  "edge_labels": [
+    "HAS_WEAKNESS",
+    "AFFECTS_PRODUCT",
+    "DEVELOPED_BY",
+    "EXPLOITED_VIA",
+    "MITIGATED_BY",
+    "CO_AFFECTS"
+  ],
+  "live_node_count": 4597,
+  "live_edge_count": 13310,
+  "node_breakdown": {
+    "Vulnerability": 2517,
+    "Weakness": 253,
+    "Product": 1408,
+    "Vendor": 410,
+    "AttackVector": 4,
+    "Mitigation": 5
+  },
+  "edge_breakdown": {
+    "HAS_WEAKNESS": 2710,
+    "AFFECTS_PRODUCT": 3468,
+    "DEVELOPED_BY": 1408,
+    "EXPLOITED_VIA": 2517,
+    "MITIGATED_BY": 2517,
+    "CO_AFFECTS": 690
+  },
+  "build_seconds": 79.5
+}

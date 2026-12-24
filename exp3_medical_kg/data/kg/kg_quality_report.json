@@ -1,0 +1,189 @@
+{
+  "graph_name": "medical_kg_2026",
+  "node_count": 101,
+  "connected_node_count": 80,
+  "edge_count": 148,
+  "node_distribution": {
+    "Department": 4,
+    "Disease": 28,
+    "Drug": 26,
+    "Examination": 14,
+    "Symptom": 29
+  },
+  "edge_distribution": {
+    "HAS_SYMPTOM": 66,
+    "USES_DRUG": 41,
+    "RECOMMENDS_EXAM": 26,
+    "BELONGS_TO": 15
+  },
+  "covered_qas": 120,
+  "total_qas": 200,
+  "llm_re_triples_20qa": 2,
+  "rule_re_triples_20qa": 29,
+  "llm_hallucinations_filtered": 2,
+  "ner_metrics": [
+    {
+      "method": "Rule-Naive (基础词典匹配)",
+      "TP": 60,
+      "FP": 15,
+      "FN": 102,
+      "Precision": 0.8,
+      "Recall": 0.3704,
+      "F1": 0.5063
+    },
+    {
+      "method": "Rule-Improved (最长匹配+规范化)",
+      "TP": 146,
+      "FP": 0,
+      "FN": 16,
+      "Precision": 1.0,
+      "Recall": 0.9012,
+      "F1": 0.9481
+    },
+    {
+      "method": "LLM-NER (qwen2.5:1.5b + 文本校验)",
+      "TP": 62,
+      "FP": 2,
+      "FN": 100,
+      "Precision": 0.9688,
+      "Recall": 0.3827,
+      "F1": 0.5487
+    },
+    {
+      "method": "Hybrid (规则+本地大模型融合)",
+      "TP": 162,
+      "FP": 0,
+      "FN": 0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    }
+  ],
+  "quality_scores": {
+    "S_structure": 79.21,
+    "C_evidence": 99.32,
+    "N_normalization": 100.0,
+    "R_relation_accuracy": 99.32,
+    "T_traceability": 100.0,
+    "V_coverage": 60.0,
+    "Q_composite": 92.61
+  },
+  "cypher_verifications": [
+    {
+      "title": "高血压的常见症状",
+      "cypher": "MATCH (d:Disease {name: '高血压'})-[r:HAS_SYMPTOM]->(s:Symptom) RETURN d.name AS disease, s.name AS symptom, r.qa_id AS source, r.support_count AS cnt ORDER BY cnt DESC LIMIT 6",
+      "row_count": 6,
+      "sample": [
+        {
+          "disease": "高血压",
+          "symptom": "头晕",
+          "source": "Q029,Q033,Q049,Q057,Q085",
+          "cnt": 10
+        },
+        {
+          "disease": "高血压",
+          "symptom": "水肿",
+          "source": "Q113,Q125,Q181,Q189",
+          "cnt": 4
+        },
+        {
+          "disease": "高血压",
+          "symptom": "胸闷",
+          "source": "Q029,Q073,Q093,Q157",
+          "cnt": 4
+        },
+        {
+          "disease": "高血压",
+          "symptom": "乏力",
+          "source": "Q049,Q061,Q129",
+          "cnt": 3
+        },
+        {
+          "disease": "高血压",
+          "symptom": "头痛",
+          "source": "Q029,Q049,Q145",
+          "cnt": 3
+        }
+      ]
+    },
+    {
+      "title": "癫痫推荐检查项目",
+      "cypher": "MATCH (d:Disease {name: '癫痫'})-[r:RECOMMENDS_EXAM]->(e:Examination) RETURN d.name AS disease, e.name AS exam, r.qa_id AS source, r.evidence AS evidence",
+      "row_count": 3,
+      "sample": [
+        {
+          "disease": "癫痫",
+          "exam": "头颅CT",
+          "source": "Q122",
+          "evidence": "癫痫病必须要仔细检查的确诊有脑电图，头颅CT，除了头颅磁共振"
+        },
+        {
+          "disease": "癫痫",
+          "exam": "头颅MR",
+          "source": "Q034,Q122",
+          "evidence": "如果需要有仔细检查可以行视频脑电图检查，还需要有行头颅MR等仔细检查理解颅内是否有器质性炎症"
+        },
+        {
+          "disease": "癫痫",
+          "exam": "脑电图",
+          "source": "Q034,Q122,Q154",
+          "evidence": "如果需要有仔细检查可以行视频脑电图检查，还需要有行头颅MR等仔细检查理解颅内是否有器质性炎症"
+        }
+      ]
+    },
+    {
+      "title": "胃炎常用治疗药物",
+      "cypher": "MATCH (d:Disease {name: '胃炎'})-[r:USES_DRUG]->(dr:Drug) RETURN d.name AS disease, dr.name AS drug, r.qa_id AS source, r.support_count AS cnt ORDER BY cnt DESC LIMIT 6",
+      "row_count": 4,
+      "sample": [
+        {
+          "disease": "胃炎",
+          "drug": "阿莫西林",
+          "source": "Q015",
+          "cnt": 1
+        },
+        {
+          "disease": "胃炎",
+          "drug": "克拉霉素",
+          "source": "Q015",
+          "cnt": 1
+        },
+        {
+          "disease": "胃炎",
+          "drug": "奥美拉唑",
+          "source": "Q015",
+          "cnt": 1
+        },
+        {
+          "disease": "胃炎",
+          "drug": "枸橼酸铋钾",
+          "source": "Q015",
+          "cnt": 1
+        }
+      ]
+    },
+    {
+      "title": "跨科室疾病分布统计",
+      "cypher": "MATCH (d:Disease)-[:BELONGS_TO]->(dep:Department) RETURN dep.name AS department, count(d) AS disease_count ORDER BY disease_count DESC",
+      "row_count": 4,
+      "sample": [
+        {
+          "department": "消化科",
+          "disease_count": 8
+        },
+        {
+          "department": "肝病科",
+          "disease_count": 4
+        },
+        {
+          "department": "心血管科",
+          "disease_count": 2
+        },
+        {
+          "department": "神经科",
+          "disease_count": 1
+        }
+      ]
+    }
+  ]
+}

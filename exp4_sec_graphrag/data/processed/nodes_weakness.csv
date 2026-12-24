@@ -1,0 +1,254 @@
+﻿id,name,category,description
+CWE-89,CWE-89: SQL 注入漏洞 (SQL Injection),注入类弱点,MITRE CWE 标准弱点分类 CWE-89（SQL 注入漏洞 (SQL Injection)），所属大类：注入类弱点
+CWE-306,CWE-306: 关键功能缺少身份验证,认证与权限,MITRE CWE 标准弱点分类 CWE-306（关键功能缺少身份验证），所属大类：认证与权限
+CWE-78,CWE-78: 操作系统命令注入 (OS Command Injection),注入类弱点,MITRE CWE 标准弱点分类 CWE-78（操作系统命令注入 (OS Command Injection)），所属大类：注入类弱点
+CWE-203,CWE-203: CWE-203 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-203（CWE-203 安全弱点），所属大类：通用软件弱点
+CWE-470,CWE-470: CWE-470 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-470（CWE-470 安全弱点），所属大类：通用软件弱点
+CWE-863,CWE-863: 授权校验错误 (Incorrect Authorization),认证与权限,MITRE CWE 标准弱点分类 CWE-863（授权校验错误 (Incorrect Authorization)），所属大类：认证与权限
+CWE-798,CWE-798: 硬编码凭证 (Hard-coded Credentials),凭证管理,MITRE CWE 标准弱点分类 CWE-798（硬编码凭证 (Hard-coded Credentials)），所属大类：凭证管理
+CWE-434,CWE-434: 危险类型文件无限制上传,代码执行,MITRE CWE 标准弱点分类 CWE-434（危险类型文件无限制上传），所属大类：代码执行
+CWE-426,CWE-426: CWE-426 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-426（CWE-426 安全弱点），所属大类：通用软件弱点
+CWE-1188,CWE-1188: CWE-1188 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1188（CWE-1188 安全弱点），所属大类：通用软件弱点
+CWE-862,CWE-862: 缺少授权校验 (Missing Authorization),认证与权限,MITRE CWE 标准弱点分类 CWE-862（缺少授权校验 (Missing Authorization)），所属大类：认证与权限
+CWE-184,CWE-184: CWE-184 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-184（CWE-184 安全弱点），所属大类：通用软件弱点
+CWE-787,CWE-787: 越界写入 (Out-of-bounds Write),内存安全,MITRE CWE 标准弱点分类 CWE-787（越界写入 (Out-of-bounds Write)），所属大类：内存安全
+CWE-347,CWE-347: CWE-347 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-347（CWE-347 安全弱点），所属大类：通用软件弱点
+CWE-285,CWE-285: CWE-285 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-285（CWE-285 安全弱点），所属大类：通用软件弱点
+CWE-693,CWE-693: CWE-693 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-693（CWE-693 安全弱点），所属大类：通用软件弱点
+CWE-22,CWE-22: 路径遍历漏洞 (Path Traversal),文件与路径访问,MITRE CWE 标准弱点分类 CWE-22（路径遍历漏洞 (Path Traversal)），所属大类：文件与路径访问
+CWE-288,CWE-288: CWE-288 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-288（CWE-288 安全弱点），所属大类：通用软件弱点
+CWE-648,CWE-648: CWE-648 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-648（CWE-648 安全弱点），所属大类：通用软件弱点
+CWE-918,CWE-918: 服务器端请求伪造 (SSRF),网络边界绕过,MITRE CWE 标准弱点分类 CWE-918（服务器端请求伪造 (SSRF)），所属大类：网络边界绕过
+CWE-79,CWE-79: 跨站脚本漏洞 (XSS),输入验证与输出编码,MITRE CWE 标准弱点分类 CWE-79（跨站脚本漏洞 (XSS)），所属大类：输入验证与输出编码
+CWE-601,CWE-601: CWE-601 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-601（CWE-601 安全弱点），所属大类：通用软件弱点
+CWE-116,CWE-116: CWE-116 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-116（CWE-116 安全弱点），所属大类：通用软件弱点
+CWE-287,CWE-287: 身份认证不当 (Improper Authentication),认证与权限,MITRE CWE 标准弱点分类 CWE-287（身份认证不当 (Improper Authentication)），所属大类：认证与权限
+CWE-20,CWE-20: 输入验证不当 (Improper Input Validation),输入验证,MITRE CWE 标准弱点分类 CWE-20（输入验证不当 (Improper Input Validation)），所属大类：输入验证
+CWE-122,CWE-122: 基于堆的缓冲区溢出,内存安全,MITRE CWE 标准弱点分类 CWE-122（基于堆的缓冲区溢出），所属大类：内存安全
+CWE-125,CWE-125: 越界读取 (Out-of-bounds Read),内存安全,MITRE CWE 标准弱点分类 CWE-125（越界读取 (Out-of-bounds Read)），所属大类：内存安全
+CWE-345,CWE-345: CWE-345 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-345（CWE-345 安全弱点），所属大类：通用软件弱点
+CWE-502,CWE-502: 不可信数据反序列化 (Deserialization),代码执行,MITRE CWE 标准弱点分类 CWE-502（不可信数据反序列化 (Deserialization)），所属大类：代码执行
+CWE-639,CWE-639: 通过用户可控键绕过授权 (IDOR),认证与权限,MITRE CWE 标准弱点分类 CWE-639（通过用户可控键绕过授权 (IDOR)），所属大类：认证与权限
+CWE-41,CWE-41: CWE-41 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-41（CWE-41 安全弱点），所属大类：通用软件弱点
+CWE-362,CWE-362: 竞态条件 (Race Condition),并发安全,MITRE CWE 标准弱点分类 CWE-362（竞态条件 (Race Condition)），所属大类：并发安全
+CWE-94,CWE-94: 代码注入漏洞 (Code Injection),代码执行,MITRE CWE 标准弱点分类 CWE-94（代码注入漏洞 (Code Injection)），所属大类：代码执行
+CWE-95,CWE-95: CWE-95 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-95（CWE-95 安全弱点），所属大类：通用软件弱点
+CWE-209,CWE-209: CWE-209 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-209（CWE-209 安全弱点），所属大类：通用软件弱点
+CWE-338,CWE-338: CWE-338 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-338（CWE-338 安全弱点），所属大类：通用软件弱点
+CWE-91,CWE-91: CWE-91 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-91（CWE-91 安全弱点），所属大类：通用软件弱点
+CWE-611,CWE-611: XML 外部实体引用不当 (XXE),输入解析,MITRE CWE 标准弱点分类 CWE-611（XML 外部实体引用不当 (XXE)），所属大类：输入解析
+CWE-754,CWE-754: CWE-754 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-754（CWE-754 安全弱点），所属大类：通用软件弱点
+CWE-1287,CWE-1287: CWE-1287 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1287（CWE-1287 安全弱点），所属大类：通用软件弱点
+CWE-305,CWE-305: CWE-305 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-305（CWE-305 安全弱点），所属大类：通用软件弱点
+CWE-636,CWE-636: CWE-636 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-636（CWE-636 安全弱点），所属大类：通用软件弱点
+CWE-1390,CWE-1390: CWE-1390 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1390（CWE-1390 安全弱点），所属大类：通用软件弱点
+CWE-642,CWE-642: CWE-642 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-642（CWE-642 安全弱点），所属大类：通用软件弱点
+CWE-24,CWE-24: CWE-24 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-24（CWE-24 安全弱点），所属大类：通用软件弱点
+CWE-943,CWE-943: CWE-943 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-943（CWE-943 安全弱点），所属大类：通用软件弱点
+CWE-420,CWE-420: CWE-420 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-420（CWE-420 安全弱点），所属大类：通用软件弱点
+CWE-73,CWE-73: CWE-73 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-73（CWE-73 安全弱点），所属大类：通用软件弱点
+CWE-140,CWE-140: CWE-140 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-140（CWE-140 安全弱点），所属大类：通用软件弱点
+CWE-732,CWE-732: 关键资源权限分配错误,认证与权限,MITRE CWE 标准弱点分类 CWE-732（关键资源权限分配错误），所属大类：认证与权限
+CWE-356,CWE-356: CWE-356 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-356（CWE-356 安全弱点），所属大类：通用软件弱点
+CWE-669,CWE-669: CWE-669 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-669（CWE-669 安全弱点），所属大类：通用软件弱点
+CWE-416,CWE-416: 释放后重用 (Use After Free),内存安全,MITRE CWE 标准弱点分类 CWE-416（释放后重用 (Use After Free)），所属大类：内存安全
+CWE-290,CWE-290: CWE-290 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-290（CWE-290 安全弱点），所属大类：通用软件弱点
+CWE-346,CWE-346: CWE-346 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-346（CWE-346 安全弱点），所属大类：通用软件弱点
+CWE-394,CWE-394: CWE-394 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-394（CWE-394 安全弱点），所属大类：通用软件弱点
+CWE-77,CWE-77: 命令注入 (Command Injection),注入类弱点,MITRE CWE 标准弱点分类 CWE-77（命令注入 (Command Injection)），所属大类：注入类弱点
+CWE-749,CWE-749: CWE-749 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-749（CWE-749 安全弱点），所属大类：通用软件弱点
+CWE-308,CWE-308: CWE-308 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-308（CWE-308 安全弱点），所属大类：通用软件弱点
+CWE-367,CWE-367: CWE-367 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-367（CWE-367 安全弱点），所属大类：通用软件弱点
+CWE-340,CWE-340: CWE-340 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-340（CWE-340 安全弱点），所属大类：通用软件弱点
+CWE-190,CWE-190: 整数溢出或回绕 (Integer Overflow),内存安全,MITRE CWE 标准弱点分类 CWE-190（整数溢出或回绕 (Integer Overflow)），所属大类：内存安全
+CWE-690,CWE-690: CWE-690 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-690（CWE-690 安全弱点），所属大类：通用软件弱点
+CWE-778,CWE-778: CWE-778 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-778（CWE-778 安全弱点），所属大类：通用软件弱点
+CWE-456,CWE-456: CWE-456 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-456（CWE-456 安全弱点），所属大类：通用软件弱点
+CWE-252,CWE-252: CWE-252 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-252（CWE-252 安全弱点），所属大类：通用软件弱点
+CWE-755,CWE-755: CWE-755 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-755（CWE-755 安全弱点），所属大类：通用软件弱点
+CWE-824,CWE-824: CWE-824 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-824（CWE-824 安全弱点），所属大类：通用软件弱点
+CWE-84,CWE-84: CWE-84 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-84（CWE-84 安全弱点），所属大类：通用软件弱点
+CWE-427,CWE-427: 不受控搜索路径元素,配置与加载,MITRE CWE 标准弱点分类 CWE-427（不受控搜索路径元素），所属大类：配置与加载
+CWE-552,CWE-552: CWE-552 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-552（CWE-552 安全弱点），所属大类：通用软件弱点
+CWE-23,CWE-23: CWE-23 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-23（CWE-23 安全弱点），所属大类：通用软件弱点
+CWE-19,CWE-19: CWE-19 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-19（CWE-19 安全弱点），所属大类：通用软件弱点
+CWE-312,CWE-312: CWE-312 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-312（CWE-312 安全弱点），所属大类：通用软件弱点
+CWE-284,CWE-284: 访问控制不当 (Improper Access Control),认证与权限,MITRE CWE 标准弱点分类 CWE-284（访问控制不当 (Improper Access Control)），所属大类：认证与权限
+CWE-119,CWE-119: 内存缓冲区边界操作不当,内存安全,MITRE CWE 标准弱点分类 CWE-119（内存缓冲区边界操作不当），所属大类：内存安全
+CWE-269,CWE-269: 权限管理不当 (Improper Privilege Management),认证与权限,MITRE CWE 标准弱点分类 CWE-269（权限管理不当 (Improper Privilege Management)），所属大类：认证与权限
+CWE-384,CWE-384: CWE-384 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-384（CWE-384 安全弱点），所属大类：通用软件弱点
+CWE-158,CWE-158: CWE-158 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-158（CWE-158 安全弱点），所属大类：通用软件弱点
+CWE-177,CWE-177: CWE-177 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-177（CWE-177 安全弱点），所属大类：通用软件弱点
+CWE-841,CWE-841: CWE-841 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-841（CWE-841 安全弱点），所属大类：通用软件弱点
+CWE-98,CWE-98: CWE-98 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-98（CWE-98 安全弱点），所属大类：通用软件弱点
+CWE-295,CWE-295: 证书校验不当,密码与传输安全,MITRE CWE 标准弱点分类 CWE-295（证书校验不当），所属大类：密码与传输安全
+CWE-121,CWE-121: 基于栈的缓冲区溢出,内存安全,MITRE CWE 标准弱点分类 CWE-121（基于栈的缓冲区溢出），所属大类：内存安全
+CWE-276,CWE-276: 默认权限配置错误,认证与权限,MITRE CWE 标准弱点分类 CWE-276（默认权限配置错误），所属大类：认证与权限
+CWE-35,CWE-35: CWE-35 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-35（CWE-35 安全弱点），所属大类：通用软件弱点
+CWE-88,CWE-88: CWE-88 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-88（CWE-88 安全弱点），所属大类：通用软件弱点
+CWE-1336,CWE-1336: CWE-1336 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1336（CWE-1336 安全弱点），所属大类：通用软件弱点
+CWE-59,CWE-59: 链接解析不当 (Symlink Following),文件与路径访问,MITRE CWE 标准弱点分类 CWE-59（链接解析不当 (Symlink Following)），所属大类：文件与路径访问
+CWE-96,CWE-96: CWE-96 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-96（CWE-96 安全弱点），所属大类：通用软件弱点
+CWE-908,CWE-908: CWE-908 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-908（CWE-908 安全弱点），所属大类：通用软件弱点
+CWE-843,CWE-843: 类型混淆 (Type Confusion),内存安全,MITRE CWE 标准弱点分类 CWE-843（类型混淆 (Type Confusion)），所属大类：内存安全
+CWE-444,CWE-444: CWE-444 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-444（CWE-444 安全弱点），所属大类：通用软件弱点
+CWE-441,CWE-441: CWE-441 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-441（CWE-441 安全弱点），所属大类：通用软件弱点
+CWE-415,CWE-415: CWE-415 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-415（CWE-415 安全弱点），所属大类：通用软件弱点
+CWE-352,CWE-352: 跨站请求伪造 (CSRF),会话安全,MITRE CWE 标准弱点分类 CWE-352（跨站请求伪造 (CSRF)），所属大类：会话安全
+CWE-244,CWE-244: CWE-244 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-244（CWE-244 安全弱点），所属大类：通用软件弱点
+CWE-311,CWE-311: CWE-311 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-311（CWE-311 安全弱点），所属大类：通用软件弱点
+CWE-259,CWE-259: CWE-259 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-259（CWE-259 安全弱点），所属大类：通用软件弱点
+CWE-200,CWE-200: 敏感信息暴露 (Information Exposure),信息泄露,MITRE CWE 标准弱点分类 CWE-200（敏感信息暴露 (Information Exposure)），所属大类：信息泄露
+CWE-436,CWE-436: CWE-436 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-436（CWE-436 安全弱点），所属大类：通用软件弱点
+CWE-829,CWE-829: CWE-829 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-829（CWE-829 安全弱点），所属大类：通用软件弱点
+CWE-645,CWE-645: CWE-645 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-645（CWE-645 安全弱点），所属大类：通用软件弱点
+CWE-1220,CWE-1220: CWE-1220 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1220（CWE-1220 安全弱点），所属大类：通用软件弱点
+CWE-61,CWE-61: CWE-61 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-61（CWE-61 安全弱点），所属大类：通用软件弱点
+CWE-1023,CWE-1023: CWE-1023 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1023（CWE-1023 安全弱点），所属大类：通用软件弱点
+CWE-400,CWE-400: 不受控资源消耗 (Resource Consumption),可用性与拒绝服务,MITRE CWE 标准弱点分类 CWE-400（不受控资源消耗 (Resource Consumption)），所属大类：可用性与拒绝服务
+CWE-565,CWE-565: CWE-565 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-565（CWE-565 安全弱点），所属大类：通用软件弱点
+CWE-506,CWE-506: CWE-506 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-506（CWE-506 安全弱点），所属大类：通用软件弱点
+CWE-266,CWE-266: CWE-266 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-266（CWE-266 安全弱点），所属大类：通用软件弱点
+CWE-399,CWE-399: CWE-399 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-399（CWE-399 安全弱点），所属大类：通用软件弱点
+CWE-257,CWE-257: CWE-257 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-257（CWE-257 安全弱点），所属大类：通用软件弱点
+CWE-1321,CWE-1321: CWE-1321 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1321（CWE-1321 安全弱点），所属大类：通用软件弱点
+CWE-494,CWE-494: CWE-494 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-494（CWE-494 安全弱点），所属大类：通用软件弱点
+CWE-667,CWE-667: CWE-667 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-667（CWE-667 安全弱点），所属大类：通用软件弱点
+CWE-120,CWE-120: 经典缓冲区溢出 (Buffer Overflow),内存安全,MITRE CWE 标准弱点分类 CWE-120（经典缓冲区溢出 (Buffer Overflow)），所属大类：内存安全
+CWE-913,CWE-913: CWE-913 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-913（CWE-913 安全弱点），所属大类：通用软件弱点
+CWE-522,CWE-522: 凭证保护不足,凭证管理,MITRE CWE 标准弱点分类 CWE-522（凭证保护不足），所属大类：凭证管理
+CWE-25,CWE-25: CWE-25 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-25（CWE-25 安全弱点），所属大类：通用软件弱点
+CWE-282,CWE-282: CWE-282 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-282（CWE-282 安全弱点），所属大类：通用软件弱点
+CWE-476,CWE-476: 空指针解引用 (NULL Pointer Dereference),可用性与拒绝服务,MITRE CWE 标准弱点分类 CWE-476（空指针解引用 (NULL Pointer Dereference)），所属大类：可用性与拒绝服务
+CWE-807,CWE-807: CWE-807 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-807（CWE-807 安全弱点），所属大类：通用软件弱点
+CWE-130,CWE-130: CWE-130 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-130（CWE-130 安全弱点），所属大类：通用软件弱点
+CWE-250,CWE-250: CWE-250 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-250（CWE-250 安全弱点），所属大类：通用软件弱点
+CWE-267,CWE-267: CWE-267 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-267（CWE-267 安全弱点），所属大类：通用软件弱点
+CWE-940,CWE-940: CWE-940 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-940（CWE-940 安全弱点），所属大类：通用软件弱点
+CWE-93,CWE-93: CWE-93 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-93（CWE-93 安全弱点），所属大类：通用软件弱点
+CWE-324,CWE-324: CWE-324 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-324（CWE-324 安全弱点），所属大类：通用软件弱点
+CWE-822,CWE-822: CWE-822 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-822（CWE-822 安全弱点），所属大类：通用软件弱点
+CWE-74,CWE-74: CWE-74 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-74（CWE-74 安全弱点），所属大类：通用软件弱点
+CWE-528,CWE-528: CWE-528 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-528（CWE-528 安全弱点），所属大类：通用软件弱点
+CWE-472,CWE-472: CWE-472 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-472（CWE-472 安全弱点），所属大类：通用软件弱点
+CWE-124,CWE-124: CWE-124 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-124（CWE-124 安全弱点），所属大类：通用软件弱点
+CWE-912,CWE-912: CWE-912 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-912（CWE-912 安全弱点），所属大类：通用软件弱点
+CWE-424,CWE-424: CWE-424 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-424（CWE-424 安全弱点），所属大类：通用软件弱点
+CWE-321,CWE-321: CWE-321 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-321（CWE-321 安全弱点），所属大类：通用软件弱点
+CWE-44,CWE-44: CWE-44 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-44（CWE-44 安全弱点），所属大类：通用软件弱点
+CWE-706,CWE-706: CWE-706 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-706（CWE-706 安全弱点），所属大类：通用软件弱点
+CWE-36,CWE-36: CWE-36 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-36（CWE-36 安全弱点），所属大类：通用软件弱点
+CWE-653,CWE-653: CWE-653 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-653（CWE-653 安全弱点），所属大类：通用软件弱点
+CWE-532,CWE-532: CWE-532 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-532（CWE-532 安全弱点），所属大类：通用软件弱点
+CWE-707,CWE-707: CWE-707 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-707（CWE-707 安全弱点），所属大类：通用软件弱点
+CWE-123,CWE-123: CWE-123 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-123（CWE-123 安全弱点），所属大类：通用软件弱点
+CWE-404,CWE-404: CWE-404 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-404（CWE-404 安全弱点），所属大类：通用软件弱点
+CWE-647,CWE-647: CWE-647 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-647（CWE-647 安全弱点），所属大类：通用软件弱点
+CWE-610,CWE-610: CWE-610 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-610（CWE-610 安全弱点），所属大类：通用软件弱点
+CWE-114,CWE-114: CWE-114 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-114（CWE-114 安全弱点），所属大类：通用软件弱点
+CWE-425,CWE-425: CWE-425 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-425（CWE-425 安全弱点），所属大类：通用软件弱点
+CWE-273,CWE-273: CWE-273 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-273（CWE-273 安全弱点），所属大类：通用软件弱点
+CWE-176,CWE-176: CWE-176 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-176（CWE-176 安全弱点），所属大类：通用软件弱点
+CWE-772,CWE-772: CWE-772 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-772（CWE-772 安全弱点），所属大类：通用软件弱点
+CWE-134,CWE-134: CWE-134 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-134（CWE-134 安全弱点），所属大类：通用软件弱点
+CWE-303,CWE-303: CWE-303 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-303（CWE-303 安全弱点），所属大类：通用软件弱点
+CWE-264,CWE-264: CWE-264 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-264（CWE-264 安全弱点），所属大类：通用软件弱点
+CWE-191,CWE-191: CWE-191 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-191（CWE-191 安全弱点），所属大类：通用软件弱点
+CWE-451,CWE-451: CWE-451 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-451（CWE-451 安全弱点），所属大类：通用软件弱点
+CWE-358,CWE-358: CWE-358 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-358（CWE-358 安全弱点），所属大类：通用软件弱点
+CWE-27,CWE-27: CWE-27 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-27（CWE-27 安全弱点），所属大类：通用软件弱点
+CWE-591,CWE-591: CWE-591 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-591（CWE-591 安全弱点），所属大类：通用软件弱点
+CWE-1393,CWE-1393: CWE-1393 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1393（CWE-1393 安全弱点），所属大类：通用软件弱点
+CWE-697,CWE-697: CWE-697 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-697（CWE-697 安全弱点），所属大类：通用软件弱点
+CWE-80,CWE-80: CWE-80 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-80（CWE-80 安全弱点），所属大类：通用软件弱点
+CWE-783,CWE-783: CWE-783 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-783（CWE-783 安全弱点），所属大类：通用软件弱点
+CWE-670,CWE-670: CWE-670 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-670（CWE-670 安全弱点），所属大类：通用软件弱点
+CWE-835,CWE-835: CWE-835 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-835（CWE-835 安全弱点），所属大类：通用软件弱点
+CWE-280,CWE-280: CWE-280 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-280（CWE-280 安全弱点），所属大类：通用软件弱点
+CWE-823,CWE-823: CWE-823 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-823（CWE-823 安全弱点），所属大类：通用软件弱点
+CWE-473,CWE-473: CWE-473 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-473（CWE-473 安全弱点），所属大类：通用软件弱点
+CWE-703,CWE-703: CWE-703 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-703（CWE-703 安全弱点），所属大类：通用软件弱点
+CWE-668,CWE-668: CWE-668 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-668（CWE-668 安全弱点），所属大类：通用软件弱点
+CWE-351,CWE-351: CWE-351 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-351（CWE-351 安全弱点），所属大类：通用软件弱点
+CWE-917,CWE-917: CWE-917 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-917（CWE-917 安全弱点），所属大类：通用软件弱点
+CWE-401,CWE-401: CWE-401 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-401（CWE-401 安全弱点），所属大类：通用软件弱点
+CWE-138,CWE-138: CWE-138 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-138（CWE-138 安全弱点），所属大类：通用软件弱点
+CWE-294,CWE-294: CWE-294 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-294（CWE-294 安全弱点），所属大类：通用软件弱点
+CWE-197,CWE-197: CWE-197 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-197（CWE-197 安全弱点），所属大类：通用软件弱点
+CWE-664,CWE-664: CWE-664 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-664（CWE-664 安全弱点），所属大类：通用软件弱点
+CWE-790,CWE-790: CWE-790 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-790（CWE-790 安全弱点），所属大类：通用软件弱点
+CWE-274,CWE-274: CWE-274 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-274（CWE-274 安全弱点），所属大类：通用软件弱点
+CWE-353,CWE-353: CWE-353 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-353（CWE-353 安全弱点），所属大类：通用软件弱点
+CWE-641,CWE-641: CWE-641 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-641（CWE-641 安全弱点），所属大类：通用软件弱点
+CWE-189,CWE-189: CWE-189 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-189（CWE-189 安全弱点），所属大类：通用软件弱点
+CWE-310,CWE-310: CWE-310 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-310（CWE-310 安全弱点），所属大类：通用软件弱点
+CWE-704,CWE-704: CWE-704 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-704（CWE-704 安全弱点），所属大类：通用软件弱点
+CWE-281,CWE-281: CWE-281 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-281（CWE-281 安全弱点），所属大类：通用软件弱点
+CWE-923,CWE-923: CWE-923 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-923（CWE-923 安全弱点），所属大类：通用软件弱点
+CWE-1386,CWE-1386: CWE-1386 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1386（CWE-1386 安全弱点），所属大类：通用软件弱点
+CWE-665,CWE-665: CWE-665 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-665（CWE-665 安全弱点），所属大类：通用软件弱点
+CWE-1285,CWE-1285: CWE-1285 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1285（CWE-1285 安全弱点），所属大类：通用软件弱点
+CWE-326,CWE-326: CWE-326 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-326（CWE-326 安全弱点），所属大类：通用软件弱点
+CWE-193,CWE-193: CWE-193 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-193（CWE-193 安全弱点），所属大类：通用软件弱点
+CWE-782,CWE-782: CWE-782 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-782（CWE-782 安全弱点），所属大类：通用软件弱点
+CWE-406,CWE-406: CWE-406 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-406（CWE-406 安全弱点），所属大类：通用软件弱点
+CWE-40,CWE-40: CWE-40 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-40（CWE-40 安全弱点），所属大类：通用软件弱点
+CWE-255,CWE-255: CWE-255 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-255（CWE-255 安全弱点），所属大类：通用软件弱点
+CWE-785,CWE-785: CWE-785 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-785（CWE-785 安全弱点），所属大类：通用软件弱点
+CWE-388,CWE-388: CWE-388 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-388（CWE-388 安全弱点），所属大类：通用软件弱点
+CWE-254,CWE-254: CWE-254 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-254（CWE-254 安全弱点），所属大类：通用软件弱点
+CWE-357,CWE-357: CWE-357 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-357（CWE-357 安全弱点），所属大类：通用软件弱点
+CWE-1173,CWE-1173: CWE-1173 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1173（CWE-1173 安全弱点），所属大类：通用软件弱点
+CWE-178,CWE-178: CWE-178 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-178（CWE-178 安全弱点），所属大类：通用软件弱点
+CWE-497,CWE-497: CWE-497 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-497（CWE-497 安全弱点），所属大类：通用软件弱点
+CWE-131,CWE-131: CWE-131 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-131（CWE-131 安全弱点），所属大类：通用软件弱点
+CWE-330,CWE-330: CWE-330 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-330（CWE-330 安全弱点），所属大类：通用软件弱点
+CWE-39,CWE-39: CWE-39 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-39（CWE-39 安全弱点），所属大类：通用软件弱点
+CWE-390,CWE-390: CWE-390 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-390（CWE-390 安全弱点），所属大类：通用软件弱点
+CWE-521,CWE-521: CWE-521 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-521（CWE-521 安全弱点），所属大类：通用软件弱点
+CWE-55,CWE-55: CWE-55 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-55（CWE-55 安全弱点），所属大类：通用软件弱点
+CWE-457,CWE-457: CWE-457 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-457（CWE-457 安全弱点），所属大类：通用软件弱点
+CWE-618,CWE-618: CWE-618 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-618（CWE-618 安全弱点），所属大类：通用软件弱点
+CWE-385,CWE-385: CWE-385 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-385（CWE-385 安全弱点），所属大类：通用软件弱点
+CWE-613,CWE-613: CWE-613 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-613（CWE-613 安全弱点），所属大类：通用软件弱点
+CWE-319,CWE-319: CWE-319 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-319（CWE-319 安全弱点），所属大类：通用软件弱点
+CWE-226,CWE-226: CWE-226 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-226（CWE-226 安全弱点），所属大类：通用软件弱点
+CWE-99,CWE-99: CWE-99 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-99（CWE-99 安全弱点），所属大类：通用软件弱点
+CWE-268,CWE-268: CWE-268 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-268（CWE-268 安全弱点），所属大类：通用软件弱点
+CWE-150,CWE-150: CWE-150 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-150（CWE-150 安全弱点），所属大类：通用软件弱点
+CWE-770,CWE-770: 无限制资源分配,可用性与拒绝服务,MITRE CWE 标准弱点分类 CWE-770（无限制资源分配），所属大类：可用性与拒绝服务
+CWE-620,CWE-620: CWE-620 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-620（CWE-620 安全弱点），所属大类：通用软件弱点
+CWE-1300,CWE-1300: CWE-1300 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1300（CWE-1300 安全弱点），所属大类：通用软件弱点
+CWE-1333,CWE-1333: CWE-1333 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1333（CWE-1333 安全弱点），所属大类：通用软件弱点
+CWE-763,CWE-763: CWE-763 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-763（CWE-763 安全弱点），所属大类：通用软件弱点
+CWE-488,CWE-488: CWE-488 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-488（CWE-488 安全弱点），所属大类：通用软件弱点
+CWE-1284,CWE-1284: CWE-1284 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1284（CWE-1284 安全弱点），所属大类：通用软件弱点
+CWE-29,CWE-29: CWE-29 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-29（CWE-29 安全弱点），所属大类：通用软件弱点
+CWE-942,CWE-942: CWE-942 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-942（CWE-942 安全弱点），所属大类：通用软件弱点
+CWE-733,CWE-733: CWE-733 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-733（CWE-733 安全弱点），所属大类：通用软件弱点
+CWE-1286,CWE-1286: CWE-1286 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1286（CWE-1286 安全弱点），所属大类：通用软件弱点
+CWE-242,CWE-242: CWE-242 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-242（CWE-242 安全弱点），所属大类：通用软件弱点
+CWE-331,CWE-331: CWE-331 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-331（CWE-331 安全弱点），所属大类：通用软件弱点
+CWE-760,CWE-760: CWE-760 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-760（CWE-760 安全弱点），所属大类：通用软件弱点
+CWE-694,CWE-694: CWE-694 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-694（CWE-694 安全弱点），所属大类：通用软件弱点
+CWE-617,CWE-617: CWE-617 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-617（CWE-617 安全弱点），所属大类：通用软件弱点
+CWE-322,CWE-322: CWE-322 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-322（CWE-322 安全弱点），所属大类：通用软件弱点
+CWE-279,CWE-279: CWE-279 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-279（CWE-279 安全弱点），所属大类：通用软件弱点
+CWE-686,CWE-686: CWE-686 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-686（CWE-686 安全弱点），所属大类：通用软件弱点
+CWE-307,CWE-307: CWE-307 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-307（CWE-307 安全弱点），所属大类：通用软件弱点
+CWE-327,CWE-327: CWE-327 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-327（CWE-327 安全弱点），所属大类：通用软件弱点
+CWE-413,CWE-413: CWE-413 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-413（CWE-413 安全弱点），所属大类：通用软件弱点
+CWE-459,CWE-459: CWE-459 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-459（CWE-459 安全弱点），所属大类：通用软件弱点
+CWE-428,CWE-428: CWE-428 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-428（CWE-428 安全弱点），所属大类：通用软件弱点
+CWE-696,CWE-696: CWE-696 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-696（CWE-696 安全弱点），所属大类：通用软件弱点
+CWE-1049,CWE-1049: CWE-1049 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1049（CWE-1049 安全弱点），所属大类：通用软件弱点
+CWE-369,CWE-369: CWE-369 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-369（CWE-369 安全弱点），所属大类：通用软件弱点
+CWE-791,CWE-791: CWE-791 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-791（CWE-791 安全弱点），所属大类：通用软件弱点
+CWE-1230,CWE-1230: CWE-1230 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1230（CWE-1230 安全弱点），所属大类：通用软件弱点
+CWE-228,CWE-228: CWE-228 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-228（CWE-228 安全弱点），所属大类：通用软件弱点
+CWE-15,CWE-15: CWE-15 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-15（CWE-15 安全弱点），所属大类：通用软件弱点
+CWE-410,CWE-410: CWE-410 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-410（CWE-410 安全弱点），所属大类：通用软件弱点
+CWE-614,CWE-614: CWE-614 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-614（CWE-614 安全弱点），所属大类：通用软件弱点
+CWE-1004,CWE-1004: CWE-1004 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1004（CWE-1004 安全弱点），所属大类：通用软件弱点
+CWE-1392,CWE-1392: CWE-1392 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-1392（CWE-1392 安全弱点），所属大类：通用软件弱点
+CWE-402,CWE-402: CWE-402 安全弱点,通用软件弱点,MITRE CWE 标准弱点分类 CWE-402（CWE-402 安全弱点），所属大类：通用软件弱点

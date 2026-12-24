@@ -1,0 +1,1158 @@
+{
+  "cypher12": [
+    {
+      "id": "Q01",
+      "name": "高危在野利用漏洞 Top 10",
+      "hops": 1,
+      "category": "单跳检索",
+      "cypher": "MATCH (v:Vulnerability) WHERE v.kev_flag = 'YES' AND v.cvss_score >= 9.0 RETURN v.id AS cve, v.name AS title, v.cvss_score AS cvss, v.ransomware_use AS ransomware ORDER BY v.cvss_score DESC LIMIT 10",
+      "status": "ok",
+      "row_count": 10,
+      "rows": [
+        {
+          "cve": "CVE-2024-50603",
+          "title": "Aviatrix Controllers OS Command Injection Vulnerability",
+          "cvss": 10,
+          "ransomware": "Unknown"
+        },
+        {
+          "cve": "CVE-2024-1709",
+          "title": "ConnectWise ScreenConnect Authentication Bypass Vulnerability",
+          "cvss": 10,
+          "ransomware": "Known"
+        },
+        {
+          "cve": "CVE-2024-1212",
+          "title": "Progress Kemp LoadMaster OS Command Injection Vulnerability",
+          "cvss": 10,
+          "ransomware": "Unknown"
+        },
+        {
+          "cve": "CVE-2024-45519",
+          "title": "Synacor Zimbra Collaboration Suite (ZCS) Command Execution Vulnerability",
+          "cvss": 10,
+          "ransomware": "Unknown"
+        },
+        {
+          "cve": "CVE-2025-10035",
+          "title": "Fortra GoAnywhere MFT Deserialization of Untrusted Data Vulnerability",
+          "cvss": 10,
+          "ransomware": "Known"
+        },
+        {
+          "cve": "CVE-2025-20281",
+          "title": "Cisco Identity Services Engine Injection Vulnerability",
+          "cvss": 10,
+          "ransomware": "Unknown"
+        },
+        {
+          "cve": "CVE-2024-51378",
+          "title": "CyberPanel Incorrect Default Permissions Vulnerability",
+          "cvss": 10,
+          "ransomware": "Known"
+        },
+        {
+          "cve": "CVE-2025-20337",
+          "title": "Cisco Identity Services Engine Injection Vulnerability",
+          "cvss": 10,
+          "ransomware": "Unknown"
+        },
+        {
+          "cve": "CVE-2024-3400",
+          "title": "Palo Alto Networks PAN-OS Command Injection Vulnerability",
+          "cvss": 10,
+          "ransomware": "Known"
+        },
+        {
+          "cve": "CVE-2024-51567",
+          "title": "CyberPanel Incorrect Default Permissions Vulnerability",
+          "cvss": 10,
+          "ransomware": "Known"
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "name": "跨源知识冲突漏洞清单（NVD vs CISA KEV）",
+      "hops": 1,
+      "category": "高可信校验",
+      "cypher": "MATCH (v:Vulnerability) WHERE v.conflict_flag = 'CONFLICT' RETURN v.id AS cve, v.cvss_score AS cvss, v.severity AS severity, v.conflict_note AS conflict LIMIT 10",
+      "status": "ok",
+      "row_count": 10,
+      "rows": [
+        {
+          "cve": "CVE-2025-54249",
+          "cvss": 6.5,
+          "severity": "MEDIUM",
+          "conflict": "风险评级冲突：NVD CVSS 评分为 6.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-12-30），实际应急优先级应上调为高危/紧急。"
+        },
+        {
+          "cve": "CVE-2025-4576",
+          "cvss": 6.1,
+          "severity": "MEDIUM",
+          "conflict": "风险评级冲突：NVD CVSS 评分为 6.1 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-12-19），实际应急优先级应上调为高危/紧急。"
+        },
+        {
+          "cve": "CVE-2025-4388",
+          "cvss": 6.1,
+          "severity": "MEDIUM",
+          "conflict": "风险评级冲突：NVD CVSS 评分为 6.1 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-12-19），实际应急优先级应上调为高危/紧急。"
+        },
+        {
+          "cve": "CVE-2024-25608",
+          "cvss": 6.1,
+          "severity": "MEDIUM",
+          "conflict": "风险评级冲突：NVD CVSS 评分为 6.1 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-12-30），实际应急优先级应上调为高危/紧急。"
+        },
+        {
+          "cve": "CVE-2024-37152",
+          "cvss": 5.3,
+          "severity": "MEDIUM",
+          "conflict": "风险评级冲突：NVD CVSS 评分为 5.3 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-12-19），实际应急优先级应上调为高危/紧急。"
+        },
+        {
+          "cve": "CVE-2025-42884",
+          "cvss": 6.5,
+          "severity": "MEDIUM",
+          "conflict": "风险评级冲突：NVD CVSS 评分为 6.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-11-23），实际应急优先级应上调为高危/紧急。"
+        },
+        {
+          "cve": "CVE-2024-27834",
+          "cvss": 5.5,
+          "severity": "MEDIUM",
+          "conflict": "风险评级冲突：NVD CVSS 评分为 5.5 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-11-18），实际应急优先级应上调为高危/紧急。"
+        },
+        {
+          "cve": "CVE-2025-61624",
+          "cvss": 6,
+          "severity": "MEDIUM",
+          "conflict": "风险评级冲突：NVD CVSS 评分为 6.0 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-10-19），实际应急优先级应上调为高危/紧急。"
+        },
+        {
+          "cve": "CVE-2025-68686",
+          "cvss": 5.9,
+          "severity": "MEDIUM",
+          "conflict": "风险评级冲突：NVD CVSS 评分为 5.9 (MEDIUM)，但 CISA KEV 已将其列为在野积极利用漏洞（限期修复日 2026-08-10），实际应急优先级应上调为高危/紧急。"
+        },
+        {
+          "cve": "CVE-2024-1708",
+          "cvss": 8.4,
+          "severity": "HIGH",
+          "conflict": "利用威胁冲突：NVD 评级为 HIGH (8.4)，但 CISA KEV 确认已关联勒索软件攻击活动（knownRansomwareCampaignUse=Known）。"
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "name": "高频根因弱点类型 CWE Top 10",
+      "hops": 1,
+      "category": "统计聚合",
+      "cypher": "MATCH (v:Vulnerability)-[:HAS_WEAKNESS]->(w:Weakness) RETURN w.id AS cwe, w.name AS name, count(v) AS vuln_count ORDER BY vuln_count DESC LIMIT 10",
+      "status": "ok",
+      "row_count": 10,
+      "rows": [
+        {
+          "cwe": "CWE-119",
+          "name": "CWE-119: 内存缓冲区边界操作不当",
+          "vuln_count": 217
+        },
+        {
+          "cwe": "CWE-78",
+          "name": "CWE-78: 操作系统命令注入 (OS Command Injection)",
+          "vuln_count": 158
+        },
+        {
+          "cwe": "CWE-787",
+          "name": "CWE-787: 越界写入 (Out-of-bounds Write)",
+          "vuln_count": 147
+        },
+        {
+          "cwe": "CWE-20",
+          "name": "CWE-20: 输入验证不当 (Improper Input Validation)",
+          "vuln_count": 139
+        },
+        {
+          "cwe": "CWE-416",
+          "name": "CWE-416: 释放后重用 (Use After Free)",
+          "vuln_count": 138
+        },
+        {
+          "cwe": "CWE-22",
+          "name": "CWE-22: 路径遍历漏洞 (Path Traversal)",
+          "vuln_count": 104
+        },
+        {
+          "cwe": "CWE-94",
+          "name": "CWE-94: 代码注入漏洞 (Code Injection)",
+          "vuln_count": 95
+        },
+        {
+          "cwe": "CWE-502",
+          "name": "CWE-502: 不可信数据反序列化 (Deserialization)",
+          "vuln_count": 85
+        },
+        {
+          "cwe": "CWE-121",
+          "name": "CWE-121: 基于栈的缓冲区溢出",
+          "vuln_count": 81
+        },
+        {
+          "cwe": "CWE-79",
+          "name": "CWE-79: 跨站脚本漏洞 (XSS)",
+          "vuln_count": 78
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "name": "各攻击向量漏洞分布统计",
+      "hops": 1,
+      "category": "统计聚合",
+      "cypher": "MATCH (v:Vulnerability)-[:EXPLOITED_VIA]->(a:AttackVector) RETURN a.name AS attack_vector, count(v) AS vuln_count ORDER BY vuln_count DESC",
+      "status": "ok",
+      "row_count": 4,
+      "rows": [
+        {
+          "attack_vector": "网络远程利用 (AV:N)",
+          "vuln_count": 2072
+        },
+        {
+          "attack_vector": "本地权限利用 (AV:L)",
+          "vuln_count": 410
+        },
+        {
+          "attack_vector": "邻接网络利用 (AV:A)",
+          "vuln_count": 28
+        },
+        {
+          "attack_vector": "物理接触利用 (AV:P)",
+          "vuln_count": 7
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "name": "各修复处置策略覆盖统计",
+      "hops": 1,
+      "category": "统计聚合",
+      "cypher": "MATCH (v:Vulnerability)-[:MITIGATED_BY]->(m:Mitigation) RETURN m.name AS mitigation, m.action_type AS action_type, count(v) AS vuln_count ORDER BY vuln_count DESC",
+      "status": "ok",
+      "row_count": 5,
+      "rows": [
+        {
+          "mitigation": "应用厂商官方安全更新或升级至已修复版本",
+          "action_type": "vendor_patch",
+          "vuln_count": 1250
+        },
+        {
+          "mitigation": "参照官方安全公告与补丁链接执行版本修复与验证",
+          "action_type": "advisory_patch",
+          "vuln_count": 634
+        },
+        {
+          "mitigation": "按厂商安全通告及时升级补丁并遵循 CISA 风险优先修补指令",
+          "action_type": "mandatory_patch",
+          "vuln_count": 581
+        },
+        {
+          "mitigation": "实施访问控制限制、关闭高危服务端口或配置临时缓解策略",
+          "action_type": "access_mitigation",
+          "vuln_count": 29
+        },
+        {
+          "mitigation": "下线停用受影响生命周期终止产品",
+          "action_type": "eol_decommission",
+          "vuln_count": 23
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "name": "受漏洞影响最严重的产品 Top 10",
+      "hops": 1,
+      "category": "单跳聚合",
+      "cypher": "MATCH (v:Vulnerability)-[:AFFECTS_PRODUCT]->(p:Product) RETURN p.name AS product, p.vendor_name AS vendor, count(v) AS vuln_count ORDER BY vuln_count DESC LIMIT 10",
+      "status": "ok",
+      "row_count": 10,
+      "rows": [
+        {
+          "product": "Microsoft Windows",
+          "vendor": "Microsoft",
+          "vuln_count": 177
+        },
+        {
+          "product": "Google Chrome",
+          "vendor": "Google",
+          "vuln_count": 71
+        },
+        {
+          "product": "Mozilla Firefox",
+          "vendor": "Mozilla",
+          "vuln_count": 59
+        },
+        {
+          "product": "Multiple Products",
+          "vendor": "Apple",
+          "vuln_count": 57
+        },
+        {
+          "product": "Thunderbird",
+          "vendor": "Mozilla",
+          "vuln_count": 47
+        },
+        {
+          "product": "Windows 10 Version 1809",
+          "vendor": "Microsoft",
+          "vuln_count": 42
+        },
+        {
+          "product": "Chromium V8",
+          "vendor": "Google",
+          "vuln_count": 41
+        },
+        {
+          "product": "Internet Explorer",
+          "vendor": "Microsoft",
+          "vuln_count": 36
+        },
+        {
+          "product": "Windows 10 Version 21H2",
+          "vendor": "Microsoft",
+          "vuln_count": 34
+        },
+        {
+          "product": "Linux Kernel",
+          "vendor": "Linux",
+          "vuln_count": 33
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "name": "[2跳] 厂商-产品-漏洞总体暴露面排名 Top 10",
+      "hops": 2,
+      "category": "多跳关联",
+      "cypher": "MATCH (v:Vulnerability)-[:AFFECTS_PRODUCT]->(p:Product)-[:DEVELOPED_BY]->(vn:Vendor) RETURN vn.name AS vendor, count(DISTINCT p) AS products, count(DISTINCT v) AS vulns ORDER BY vulns DESC LIMIT 10",
+      "status": "ok",
+      "row_count": 10,
+      "rows": [
+        {
+          "vendor": "Microsoft",
+          "products": 113,
+          "vulns": 396
+        },
+        {
+          "vendor": "Google",
+          "products": 37,
+          "vulns": 168
+        },
+        {
+          "vendor": "Cisco",
+          "products": 61,
+          "vulns": 106
+        },
+        {
+          "vendor": "Apple",
+          "products": 13,
+          "vulns": 99
+        },
+        {
+          "vendor": "Tenda",
+          "products": 22,
+          "vulns": 98
+        },
+        {
+          "vendor": "Adobe",
+          "products": 15,
+          "vulns": 84
+        },
+        {
+          "vendor": "Mozilla",
+          "products": 7,
+          "vulns": 67
+        },
+        {
+          "vendor": "Red Hat",
+          "products": 76,
+          "vulns": 59
+        },
+        {
+          "vendor": "D-Link",
+          "products": 45,
+          "vulns": 59
+        },
+        {
+          "vendor": "Ivanti",
+          "products": 29,
+          "vulns": 48
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "name": "[3跳] 勒索软件利用链：厂商 ← 产品 ← 勒索漏洞 → 根因弱点",
+      "hops": 3,
+      "category": "多跳关联",
+      "cypher": "MATCH (w:Weakness)<-[:HAS_WEAKNESS]-(v:Vulnerability {ransomware_use: 'Known'})-[:AFFECTS_PRODUCT]->(p:Product)-[:DEVELOPED_BY]->(vn:Vendor) RETURN vn.name AS vendor, p.name AS product, v.id AS cve, w.id AS cwe, v.cvss_score AS cvss ORDER BY v.cvss_score DESC LIMIT 12",
+      "status": "ok",
+      "row_count": 12,
+      "rows": [
+        {
+          "vendor": "Meta",
+          "product": "React Server Components",
+          "cve": "CVE-2025-55182",
+          "cwe": "CWE-502",
+          "cvss": 10
+        },
+        {
+          "vendor": "Fortra",
+          "product": "GoAnywhere MFT",
+          "cve": "CVE-2025-10035",
+          "cwe": "CWE-502",
+          "cvss": 10
+        },
+        {
+          "vendor": "SmarterTools",
+          "product": "SmarterMail",
+          "cve": "CVE-2025-52691",
+          "cwe": "CWE-434",
+          "cvss": 10
+        },
+        {
+          "vendor": "CyberPersons",
+          "product": "CyberPanel",
+          "cve": "CVE-2024-51378",
+          "cwe": "CWE-78",
+          "cvss": 10
+        },
+        {
+          "vendor": "Fortra",
+          "product": "GoAnywhere MFT",
+          "cve": "CVE-2025-10035",
+          "cwe": "CWE-77",
+          "cvss": 10
+        },
+        {
+          "vendor": "cyberpanel",
+          "product": "cyberpanel",
+          "cve": "CVE-2024-51378",
+          "cwe": "CWE-78",
+          "cvss": 10
+        },
+        {
+          "vendor": "Meta",
+          "product": "react-server-dom-webpack",
+          "cve": "CVE-2025-55182",
+          "cwe": "CWE-502",
+          "cvss": 10
+        },
+        {
+          "vendor": "CyberPersons",
+          "product": "CyberPanel",
+          "cve": "CVE-2024-51378",
+          "cwe": "CWE-276",
+          "cvss": 10
+        },
+        {
+          "vendor": "Meta",
+          "product": "react-server-dom-parcel",
+          "cve": "CVE-2025-55182",
+          "cwe": "CWE-502",
+          "cvss": 10
+        },
+        {
+          "vendor": "SAP_SE",
+          "product": "SAP NetWeaver (Visual Composer development server)",
+          "cve": "CVE-2025-31324",
+          "cwe": "CWE-434",
+          "cvss": 10
+        },
+        {
+          "vendor": "SAP",
+          "product": "NetWeaver",
+          "cve": "CVE-2025-31324",
+          "cwe": "CWE-434",
+          "cvss": 10
+        },
+        {
+          "vendor": "Meta",
+          "product": "react-server-dom-turbopack",
+          "cve": "CVE-2025-55182",
+          "cwe": "CWE-502",
+          "cvss": 10
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "name": "[3跳] Microsoft 生态高危远程利用漏洞与弱点关联",
+      "hops": 3,
+      "category": "多跳关联",
+      "cypher": "MATCH (av:AttackVector {id: 'AV_NETWORK'})<-[:EXPLOITED_VIA]-(v:Vulnerability)-[:AFFECTS_PRODUCT]->(p:Product)-[:DEVELOPED_BY]->(vn:Vendor {name: 'Microsoft'}) WHERE v.cvss_score >= 8.5 RETURN v.id AS cve, p.name AS product, v.cvss_score AS cvss, v.kev_flag AS kev ORDER BY v.cvss_score DESC LIMIT 10",
+      "status": "ok",
+      "row_count": 10,
+      "rows": [
+        {
+          "cve": "CVE-2024-43468",
+          "product": "Configuration Manager",
+          "cvss": 9.8,
+          "kev": "YES"
+        },
+        {
+          "cve": "CVE-2025-59287",
+          "product": "Windows Server 2012",
+          "cvss": 9.8,
+          "kev": "YES"
+        },
+        {
+          "cve": "CVE-2024-43468",
+          "product": "Microsoft Configuration Manager",
+          "cvss": 9.8,
+          "kev": "YES"
+        },
+        {
+          "cve": "CVE-2025-59287",
+          "product": "Windows Server 2012 R2 (Server Core installation)",
+          "cvss": 9.8,
+          "kev": "YES"
+        },
+        {
+          "cve": "CVE-2025-53770",
+          "product": "SharePoint",
+          "cvss": 9.8,
+          "kev": "YES"
+        },
+        {
+          "cve": "CVE-2025-53770",
+          "product": "Microsoft SharePoint Enterprise Server 2016",
+          "cvss": 9.8,
+          "kev": "YES"
+        },
+        {
+          "cve": "CVE-2025-59287",
+          "product": "Windows Server 2012 (Server Core installation)",
+          "cvss": 9.8,
+          "kev": "YES"
+        },
+        {
+          "cve": "CVE-2025-53770",
+          "product": "Microsoft SharePoint Server 2019",
+          "cvss": 9.8,
+          "kev": "YES"
+        },
+        {
+          "cve": "CVE-2025-59287",
+          "product": "Microsoft Windows",
+          "cvss": 9.8,
+          "kev": "YES"
+        },
+        {
+          "cve": "CVE-2025-59287",
+          "product": "Windows Server 2012 R2",
+          "cvss": 9.8,
+          "kev": "YES"
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "name": "[3跳] 同产品同根因共现漏洞家族分析（CO_AFFECTS 链路）",
+      "hops": 3,
+      "category": "多跳关联",
+      "cypher": "MATCH (v1:Vulnerability)-[c:CO_AFFECTS]->(v2:Vulnerability)-[:AFFECTS_PRODUCT]->(p:Product)-[:DEVELOPED_BY]->(vn:Vendor) RETURN vn.name AS vendor, c.shared_product AS product, c.shared_cwe AS cwe, v1.id AS cve1, v2.id AS cve2 LIMIT 12",
+      "status": "ok",
+      "row_count": 12,
+      "rows": [
+        {
+          "vendor": "Adobe",
+          "product": "Acrobat and Reader",
+          "cwe": "CWE-119",
+          "cve1": "CVE-2007-5659",
+          "cve2": "CVE-2008-2992"
+        },
+        {
+          "vendor": "Adobe",
+          "product": "Acrobat and Reader",
+          "cwe": "CWE-119",
+          "cve1": "CVE-2008-2992",
+          "cve2": "CVE-2009-3459"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Microsoft Windows",
+          "cwe": "CWE-94",
+          "cve1": "CVE-2008-4250",
+          "cve2": "CVE-2014-4148"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Microsoft Office",
+          "cwe": "CWE-94",
+          "cve1": "CVE-2009-0238",
+          "cve2": "CVE-2009-0556"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Microsoft Office",
+          "cwe": "CWE-94",
+          "cve1": "CVE-2009-0556",
+          "cve2": "CVE-2009-0557"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Microsoft Office",
+          "cwe": "CWE-94",
+          "cve1": "CVE-2009-0557",
+          "cve2": "CVE-2012-1856"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Microsoft Office",
+          "cwe": "CWE-119",
+          "cve1": "CVE-2009-0563",
+          "cve2": "CVE-2010-3333"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Microsoft Windows",
+          "cwe": "CWE-20",
+          "cve1": "CVE-2009-1123",
+          "cve2": "CVE-2010-2568"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Cisco IOS XR",
+          "cwe": "CWE-20",
+          "cve1": "CVE-2009-2055",
+          "cve2": "CVE-2010-3035"
+        },
+        {
+          "vendor": "Adobe",
+          "product": "Acrobat and Reader",
+          "cwe": "CWE-119",
+          "cve1": "CVE-2009-3459",
+          "cve2": "CVE-2009-3953"
+        },
+        {
+          "vendor": "Adobe",
+          "product": "Acrobat and Reader",
+          "cwe": "CWE-119",
+          "cve1": "CVE-2009-3953",
+          "cve2": "CVE-2010-2883"
+        },
+        {
+          "vendor": "Microsoft",
+          "product": "Microsoft Windows",
+          "cwe": "CWE-264",
+          "cve1": "CVE-2010-0232",
+          "cve2": "CVE-2015-1769"
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "name": "[3跳] 跨厂商共享高危弱点（CWE-78 命令注入）暴露清单",
+      "hops": 3,
+      "category": "多跳关联",
+      "cypher": "MATCH (w:Weakness {id: 'CWE-78'})<-[:HAS_WEAKNESS]-(v:Vulnerability)-[:AFFECTS_PRODUCT]->(p:Product)-[:DEVELOPED_BY]->(vn:Vendor) RETURN vn.name AS vendor, count(DISTINCT v) AS cmd_inj_vulns, count(DISTINCT p) AS affected_products ORDER BY cmd_inj_vulns DESC LIMIT 10",
+      "status": "ok",
+      "row_count": 10,
+      "rows": [
+        {
+          "vendor": "D-Link",
+          "cmd_inj_vulns": 11,
+          "affected_products": 9
+        },
+        {
+          "vendor": "Zyxel",
+          "cmd_inj_vulns": 11,
+          "affected_products": 12
+        },
+        {
+          "vendor": "Ivanti",
+          "cmd_inj_vulns": 7,
+          "affected_products": 7
+        },
+        {
+          "vendor": "Palo Alto Networks",
+          "cmd_inj_vulns": 5,
+          "affected_products": 6
+        },
+        {
+          "vendor": "Red Hat",
+          "cmd_inj_vulns": 5,
+          "affected_products": 11
+        },
+        {
+          "vendor": "Mitel",
+          "cmd_inj_vulns": 4,
+          "affected_products": 1
+        },
+        {
+          "vendor": "Progress",
+          "cmd_inj_vulns": 4,
+          "affected_products": 4
+        },
+        {
+          "vendor": "Nagios",
+          "cmd_inj_vulns": 4,
+          "affected_products": 1
+        },
+        {
+          "vendor": "Cisco",
+          "cmd_inj_vulns": 4,
+          "affected_products": 4
+        },
+        {
+          "vendor": "Fortinet",
+          "cmd_inj_vulns": 3,
+          "affected_products": 2
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "name": "[4跳] 跨厂商风险传导：与 Cisco 共享相同弱点类型的关联厂商 Top 10",
+      "hops": 4,
+      "category": "多跳关联",
+      "cypher": "MATCH (vn1:Vendor {name: 'Cisco'})<-[:DEVELOPED_BY]-(:Product)<-[:AFFECTS_PRODUCT]-(:Vulnerability)-[:HAS_WEAKNESS]->(w:Weakness)<-[:HAS_WEAKNESS]-(:Vulnerability)-[:AFFECTS_PRODUCT]->(:Product)-[:DEVELOPED_BY]->(vn2:Vendor) WHERE vn2.name <> 'Cisco' RETURN vn2.name AS related_vendor, count(DISTINCT w) AS shared_cwe_types ORDER BY shared_cwe_types DESC LIMIT 10",
+      "status": "ok",
+      "row_count": 10,
+      "rows": [
+        {
+          "related_vendor": "Microsoft",
+          "shared_cwe_types": 17
+        },
+        {
+          "related_vendor": "Ivanti",
+          "shared_cwe_types": 15
+        },
+        {
+          "related_vendor": "Adobe",
+          "shared_cwe_types": 14
+        },
+        {
+          "related_vendor": "Fortinet",
+          "shared_cwe_types": 14
+        },
+        {
+          "related_vendor": "IBM",
+          "shared_cwe_types": 13
+        },
+        {
+          "related_vendor": "Red Hat",
+          "shared_cwe_types": 13
+        },
+        {
+          "related_vendor": "D-Link",
+          "shared_cwe_types": 12
+        },
+        {
+          "related_vendor": "Apache",
+          "shared_cwe_types": 11
+        },
+        {
+          "related_vendor": "SonicWall",
+          "shared_cwe_types": 11
+        },
+        {
+          "related_vendor": "Google",
+          "shared_cwe_types": 11
+        }
+      ]
+    }
+  ],
+  "shortest_path_ms_cisco": {
+    "found": true,
+    "hops": 6,
+    "source": "Microsoft",
+    "target": "Cisco",
+    "nodes": [
+      {
+        "id": "VND_5f532a3fc4",
+        "label": "Vendor",
+        "name": "Microsoft"
+      },
+      {
+        "id": "PRD_08316d9941",
+        "label": "Product",
+        "name": "Microsoft SMBv3"
+      },
+      {
+        "id": "CVE-2020-0796",
+        "label": "Vulnerability",
+        "name": "CVE-2020-0796"
+      },
+      {
+        "id": "CWE-119",
+        "label": "Weakness",
+        "name": "CWE-119: 内存缓冲区边界操作不当"
+      },
+      {
+        "id": "CVE-2017-6744",
+        "label": "Vulnerability",
+        "name": "CVE-2017-6744"
+      },
+      {
+        "id": "PRD_c961fdfe0d",
+        "label": "Product",
+        "name": "IOS Software"
+      },
+      {
+        "id": "VND_dfeaf10390",
+        "label": "Vendor",
+        "name": "Cisco"
+      }
+    ],
+    "edges": [
+      {
+        "source": "VND_5f532a3fc4",
+        "target": "PRD_08316d9941",
+        "rel": "DEVELOPED_BY"
+      },
+      {
+        "source": "PRD_08316d9941",
+        "target": "CVE-2020-0796",
+        "rel": "AFFECTS_PRODUCT"
+      },
+      {
+        "source": "CVE-2020-0796",
+        "target": "CWE-119",
+        "rel": "HAS_WEAKNESS"
+      },
+      {
+        "source": "CWE-119",
+        "target": "CVE-2017-6744",
+        "rel": "HAS_WEAKNESS"
+      },
+      {
+        "source": "CVE-2017-6744",
+        "target": "PRD_c961fdfe0d",
+        "rel": "AFFECTS_PRODUCT"
+      },
+      {
+        "source": "PRD_c961fdfe0d",
+        "target": "VND_dfeaf10390",
+        "rel": "DEVELOPED_BY"
+      }
+    ],
+    "path_steps": [
+      "Microsoft (Vendor) —[DEVELOPED_BY]— Microsoft SMBv3 (Product)",
+      "Microsoft SMBv3 (Product) —[AFFECTS_PRODUCT]— CVE-2020-0796 (Vulnerability)",
+      "CVE-2020-0796 (Vulnerability) —[HAS_WEAKNESS]— CWE-119: 内存缓冲区边界操作不当 (Weakness)",
+      "CWE-119: 内存缓冲区边界操作不当 (Weakness) —[HAS_WEAKNESS]— CVE-2017-6744 (Vulnerability)",
+      "CVE-2017-6744 (Vulnerability) —[AFFECTS_PRODUCT]— IOS Software (Product)",
+      "IOS Software (Product) —[DEVELOPED_BY]— Cisco (Vendor)"
+    ]
+  },
+  "centrality": {
+    "graph_nodes_analyzed": 4588,
+    "graph_edges_analyzed": 7586,
+    "top_vendors": [
+      {
+        "id": "VND_5f532a3fc4",
+        "name": "Microsoft",
+        "degree": 113,
+        "pagerank": 0.00613,
+        "betweenness": 0.05532
+      },
+      {
+        "id": "VND_e9bec114a2",
+        "name": "Red Hat",
+        "degree": 76,
+        "pagerank": 0.00427,
+        "betweenness": 0.04614
+      },
+      {
+        "id": "VND_dfeaf10390",
+        "name": "Cisco",
+        "degree": 61,
+        "pagerank": 0.00354,
+        "betweenness": 0.02774
+      },
+      {
+        "id": "VND_2d491e5227",
+        "name": "D-Link",
+        "degree": 45,
+        "pagerank": 0.0025,
+        "betweenness": 0.00709
+      },
+      {
+        "id": "VND_e757fd4fed",
+        "name": "IBM",
+        "degree": 35,
+        "pagerank": 0.00226,
+        "betweenness": 0.0139
+      },
+      {
+        "id": "VND_c822c1b638",
+        "name": "Google",
+        "degree": 37,
+        "pagerank": 0.00214,
+        "betweenness": 0.02254
+      },
+      {
+        "id": "VND_b6efd606d1",
+        "name": "Apache",
+        "degree": 26,
+        "pagerank": 0.00162,
+        "betweenness": 0.01573
+      },
+      {
+        "id": "VND_a189c633d9",
+        "name": "Oracle",
+        "degree": 23,
+        "pagerank": 0.00159,
+        "betweenness": 0.00616
+      }
+    ],
+    "top_products": [
+      {
+        "id": "PRD_ec9e6da700",
+        "name": "Microsoft Windows",
+        "degree": 178,
+        "pagerank": 0.00888,
+        "betweenness": 0.1649
+      },
+      {
+        "id": "PRD_5d4ff040ef",
+        "name": "Google Chrome",
+        "degree": 72,
+        "pagerank": 0.00358,
+        "betweenness": 0.0246
+      },
+      {
+        "id": "PRD_759ada10bf",
+        "name": "Multiple Products",
+        "degree": 58,
+        "pagerank": 0.00273,
+        "betweenness": 0.01362
+      },
+      {
+        "id": "PRD_5f23691e40",
+        "name": "Mozilla Firefox",
+        "degree": 60,
+        "pagerank": 0.00271,
+        "betweenness": 0.02853
+      },
+      {
+        "id": "PRD_d7eb0b8318",
+        "name": "Thunderbird",
+        "degree": 48,
+        "pagerank": 0.00212,
+        "betweenness": 0.01829
+      },
+      {
+        "id": "PRD_9d07334aa3",
+        "name": "Internet Explorer",
+        "degree": 37,
+        "pagerank": 0.00205,
+        "betweenness": 0.00953
+      },
+      {
+        "id": "PRD_296d40be84",
+        "name": "Flash Player",
+        "degree": 34,
+        "pagerank": 0.00202,
+        "betweenness": 0.0062
+      },
+      {
+        "id": "PRD_76f8995fa7",
+        "name": "Chromium V8",
+        "degree": 42,
+        "pagerank": 0.00201,
+        "betweenness": 0.00982
+      }
+    ],
+    "top_weaknesses": [
+      {
+        "id": "CWE-119",
+        "name": "CWE-119: 内存缓冲区边界操作不当",
+        "degree": 217,
+        "pagerank": 0.01011,
+        "betweenness": 0.09738
+      },
+      {
+        "id": "CWE-78",
+        "name": "CWE-78: 操作系统命令注入 (OS Command Injection)",
+        "degree": 158,
+        "pagerank": 0.0095,
+        "betweenness": 0.12325
+      },
+      {
+        "id": "CWE-20",
+        "name": "CWE-20: 输入验证不当 (Improper Input Validation)",
+        "degree": 139,
+        "pagerank": 0.00779,
+        "betweenness": 0.16323
+      },
+      {
+        "id": "CWE-787",
+        "name": "CWE-787: 越界写入 (Out-of-bounds Write)",
+        "degree": 147,
+        "pagerank": 0.00728,
+        "betweenness": 0.08785
+      },
+      {
+        "id": "CWE-416",
+        "name": "CWE-416: 释放后重用 (Use After Free)",
+        "degree": 138,
+        "pagerank": 0.00688,
+        "betweenness": 0.05254
+      },
+      {
+        "id": "CWE-22",
+        "name": "CWE-22: 路径遍历漏洞 (Path Traversal)",
+        "degree": 104,
+        "pagerank": 0.0064,
+        "betweenness": 0.10378
+      },
+      {
+        "id": "CWE-94",
+        "name": "CWE-94: 代码注入漏洞 (Code Injection)",
+        "degree": 95,
+        "pagerank": 0.00564,
+        "betweenness": 0.09959
+      },
+      {
+        "id": "CWE-502",
+        "name": "CWE-502: 不可信数据反序列化 (Deserialization)",
+        "degree": 85,
+        "pagerank": 0.00513,
+        "betweenness": 0.08083
+      }
+    ]
+  },
+  "communities": {
+    "total_communities": 52,
+    "modularity": 0.7733,
+    "top_communities": [
+      {
+        "community_id": "C01",
+        "size": 396,
+        "vuln_count": 311,
+        "top_vendors": [
+          "Google",
+          "Apple",
+          "Arm Ltd"
+        ],
+        "top_products": [
+          "Google Chrome",
+          "Multiple Products",
+          "Chromium V8"
+        ],
+        "top_weaknesses": [
+          "CWE-416: 释放后重用 (Use After Free)",
+          "CWE-787: 越界写入 (Out-of-bounds Write)",
+          "CWE-843: 类型混淆 (Type Confusion)"
+        ],
+        "label": "Google / CWE-416 风险生态集群"
+      },
+      {
+        "community_id": "C02",
+        "size": 248,
+        "vuln_count": 158,
+        "top_vendors": [
+          "Microsoft",
+          "Parallels",
+          "HashiCorp"
+        ],
+        "top_products": [
+          "Microsoft Windows",
+          "Windows 10 Version 1809",
+          "Windows 10 Version 21H2"
+        ],
+        "top_weaknesses": [
+          "CWE-59: 链接解析不当 (Symlink Following)",
+          "CWE-693: CWE-693 安全弱点",
+          "CWE-822: CWE-822 安全弱点"
+        ],
+        "label": "Microsoft / CWE-59 风险生态集群"
+      },
+      {
+        "community_id": "C03",
+        "size": 241,
+        "vuln_count": 176,
+        "top_vendors": [
+          "Tenda",
+          "WebKitGTK",
+          "Trihedral"
+        ],
+        "top_products": [
+          "Tenda WH450",
+          "Tenda CH22",
+          "IOS and IOS XE Software"
+        ],
+        "top_weaknesses": [
+          "CWE-119: 内存缓冲区边界操作不当",
+          "CWE-121: 基于栈的缓冲区溢出",
+          "CWE-120: 经典缓冲区溢出 (Buffer Overflow)"
+        ],
+        "label": "Tenda / CWE-119 风险生态集群"
+      },
+      {
+        "community_id": "C04",
+        "size": 213,
+        "vuln_count": 120,
+        "top_vendors": [
+          "Cisco",
+          "Realtek",
+          "Pure Storage"
+        ],
+        "top_products": [
+          "IOS Software",
+          "Google Looker",
+          "Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)"
+        ],
+        "top_weaknesses": [
+          "CWE-20: 输入验证不当 (Improper Input Validation)",
+          "CWE-399: CWE-399 安全弱点",
+          "CWE-326: CWE-326 安全弱点"
+        ],
+        "label": "Cisco / CWE-20 风险生态集群"
+      },
+      {
+        "community_id": "C05",
+        "size": 204,
+        "vuln_count": 93,
+        "top_vendors": [
+          "Zyxel",
+          "GeoVision",
+          "QNAP"
+        ],
+        "top_products": [
+          "Mitel MiCollab",
+          "Multiple Firewalls",
+          "Nagios XI"
+        ],
+        "top_weaknesses": [
+          "CWE-78: 操作系统命令注入 (OS Command Injection)",
+          "CWE-138: CWE-138 安全弱点",
+          "CWE-88: CWE-88 安全弱点"
+        ],
+        "label": "Zyxel / CWE-78 风险生态集群"
+      },
+      {
+        "community_id": "C06",
+        "size": 193,
+        "vuln_count": 66,
+        "top_vendors": [
+          "Red Hat",
+          "OpenBSD",
+          "redhat-developer"
+        ],
+        "top_products": [
+          "Red Hat Enterprise Linux 10",
+          "Red Hat Enterprise Linux 8",
+          "Red Hat Enterprise Linux 7 Extended Lifecycle Support"
+        ],
+        "top_weaknesses": [
+          "CWE-755: CWE-755 安全弱点",
+          "CWE-266: CWE-266 安全弱点",
+          "CWE-824: CWE-824 安全弱点"
+        ],
+        "label": "Red Hat / CWE-755 风险生态集群"
+      }
+    ]
+  }
+}

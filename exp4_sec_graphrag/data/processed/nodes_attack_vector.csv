@@ -1,0 +1,5 @@
+﻿id,name,privileges_required,user_interaction,description
+AV_NETWORK,网络远程利用 (AV:N),NONE,NONE,攻击者可通过互联网或内网远程触发漏洞，无需物理接触或本地登录，暴露面最大
+AV_LOCAL,本地权限利用 (AV:L),LOW,NONE,攻击者需具备目标主机本地交互会话或诱骗用户本地执行恶意载荷
+AV_ADJACENT_NETWORK,邻接网络利用 (AV:A),NONE,NONE,攻击者需处于同一广播域、Wi-Fi 或局域网邻接网段发起利用
+AV_PHYSICAL,物理接触利用 (AV:P),NONE,NONE,攻击者需物理接触硬件设备或接口方可触发利用

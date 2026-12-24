@@ -1,0 +1,1409 @@
+﻿id,name,vendor_name,vuln_count,description
+PRD_69efcb19c8,Quantum CatDV,Quantum,2,Quantum 旗下产品/组件：Quantum CatDV
+PRD_1408ca6773,Movable Type,Six Apart,2,Six Apart 旗下产品/组件：Movable Type
+PRD_3930ae9420,ServiceNow AI Platform,ServiceNow,1,ServiceNow 旗下产品/组件：ServiceNow AI Platform
+PRD_5be042fa4f,iOS and iPadOS,Apple,23,Apple 旗下产品/组件：iOS and iPadOS
+PRD_fddf8e30f5,Acronis Backup,Acronis,4,Acronis 旗下产品/组件：Acronis Backup
+PRD_d193a95374,Mitel MiCollab,Mitel,15,Mitel 旗下产品/组件：Mitel MiCollab
+PRD_cecbd303f3,MiCollab and MiVoice,Mitel,1,Mitel 旗下产品/组件：MiCollab and MiVoice
+PRD_5773bc8d22,Email Security Gateway (ESG),Barracuda Networks,1,Barracuda Networks 旗下产品/组件：Email Security Gateway (ESG)
+PRD_65a9e99315,Drupal Core,Drupal,8,Drupal 旗下产品/组件：Drupal Core
+PRD_11938e61da,Ping Identity PingAM,Ping Identity,1,Ping Identity 旗下产品/组件：Ping Identity PingAM
+PRD_759ada10bf,Multiple Products,Apple,57,Apple 旗下产品/组件：Multiple Products
+PRD_2f633b3d3e,Google Chromium,Google,8,Google 旗下产品/组件：Google Chromium
+PRD_5d4ff040ef,Google Chrome,Google,71,Google 旗下产品/组件：Google Chrome
+PRD_1873ddc018,NetWeaver AS ABAP and ABAP Platform,SAP,1,SAP 旗下产品/组件：NetWeaver AS ABAP and ABAP Platform
+PRD_657a1f1b13,Vercel Next.js,Vercel,2,Vercel 旗下产品/组件：Vercel Next.js
+PRD_b682d94d02,FileMaker Server,Claris,1,Claris 旗下产品/组件：FileMaker Server
+PRD_d96e5119ae,Service Provider Console,Veeam,2,Veeam 旗下产品/组件：Service Provider Console
+PRD_a39b7208fc,F5 BIG-IP,F5,5,F5 旗下产品/组件：F5 BIG-IP
+PRD_4148be83b2,Experience Manager,Adobe,1,Adobe 旗下产品/组件：Experience Manager
+PRD_afc10b374b,Adobe Experience Manager,Adobe,2,Adobe 旗下产品/组件：Adobe Experience Manager
+PRD_2d4a5db936,Portal and DXP,Liferay,3,Liferay 旗下产品/组件：Portal and DXP
+PRD_52fe6edce4,Liferay Portal,Liferay,4,Liferay 旗下产品/组件：Liferay Portal
+PRD_baff59bfad,Liferay DXP,Liferay,3,Liferay 旗下产品/组件：Liferay DXP
+PRD_4714f15469,Grafana,Grafana,2,Grafana 旗下产品/组件：Grafana
+PRD_0d77c24ab5,ADOdb,ADOdb,2,ADOdb 旗下产品/组件：ADOdb
+PRD_fb10f7b045,HTTP Server,Apache,5,Apache 旗下产品/组件：HTTP Server
+PRD_35b9b943d8,Apache HTTP Server,Apache,2,Apache 旗下产品/组件：Apache HTTP Server
+PRD_50ce33baa2,Argo Project Argo CD,Argo Project,1,Argo Project 旗下产品/组件：Argo Project Argo CD
+PRD_dcfcd1cdbd,argoproj argo-cd,argoproj,1,argoproj 旗下产品/组件：argoproj argo-cd
+PRD_4d2138d6bd,Apache Tomcat,Apache,8,Apache 旗下产品/组件：Apache Tomcat
+PRD_331c666ada,Multiple Firewalls,Zyxel,6,Zyxel 旗下产品/组件：Multiple Firewalls
+PRD_f85daf41ac,Fortinet FortiWeb,Fortinet,7,Fortinet 旗下产品/组件：Fortinet FortiWeb
+PRD_71df93e2d8,Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall T,Cisco,1,Cisco 旗下产品/组件：Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall T
+PRD_ec9e6da700,Microsoft Windows,Microsoft,177,Microsoft 旗下产品/组件：Microsoft Windows
+PRD_08fcc6bdbb,Workspace,ONLYOFFICE,1,ONLYOFFICE 旗下产品/组件：Workspace
+PRD_a7f5a9b3fa,VMware vCenter Server,Broadcom,2,Broadcom 旗下产品/组件：VMware vCenter Server
+PRD_2064a5c6b7,Vite,Vite,1,Vite 旗下产品/组件：Vite
+PRD_bfdb0a99ed,JetBrains TeamCity,JetBrains,7,JetBrains 旗下产品/组件：JetBrains TeamCity
+PRD_28822b5604,FortiAnalyzer and FortiManager,Fortinet,1,Fortinet 旗下产品/组件：FortiAnalyzer and FortiManager
+PRD_89b3f36a06,Palo Alto Networks PAN-OS,Palo Alto Networks,28,Palo Alto Networks 旗下产品/组件：Palo Alto Networks PAN-OS
+PRD_41e7b5056f,Meta Platforms WhatsApp,Meta Platforms,4,Meta Platforms 旗下产品/组件：Meta Platforms WhatsApp
+PRD_88c8bc85ec,Linux Kernel,Linux,34,Linux 旗下产品/组件：Linux Kernel
+PRD_fba39453ff,.NET Framework,Microsoft,4,Microsoft 旗下产品/组件：.NET Framework
+PRD_16baa6a1f6,BIG-IP APM,F5,2,F5 旗下产品/组件：BIG-IP APM
+PRD_6c9fc2740d,AI Guardrails and Red Team,F5,1,F5 旗下产品/组件：AI Guardrails and Red Team
+PRD_2e4a12093b,Secure Email Gateway,Cisco,3,Cisco 旗下产品/组件：Secure Email Gateway
+PRD_b474b1f9c9,Exchange Server,Microsoft,18,Microsoft 旗下产品/组件：Exchange Server
+PRD_496a3bce1f,Azure API Management (APIM),Microsoft,1,Microsoft 旗下产品/组件：Azure API Management (APIM)
+PRD_a26c28d5c7,TYPO3 CMS,TYPO3,1,TYPO3 旗下产品/组件：TYPO3 CMS
+PRD_fb5d56df0f,HTTP File Server (HFS),Rejetto,2,Rejetto 旗下产品/组件：HTTP File Server (HFS)
+PRD_a56b7d4ca3,GeoServer,OSGeo,4,OSGeo 旗下产品/组件：GeoServer
+PRD_4dca265480,Juniper Session Smart Conductor and Session Smart Router,Hewlett Packard Enterprise (HPE),1,Hewlett Packard Enterprise (HPE) 旗下产品/组件：Juniper Session Smart Conductor and Session Smart Router
+PRD_5305387df0,Xen Orchestra,Vates,1,Vates 旗下产品/组件：Xen Orchestra
+PRD_359bd9db2d,AK-SM 800A Series,Danfoss,3,Danfoss 旗下产品/组件：AK-SM 800A Series
+PRD_2863c3a271,AK-SM 8xxA Series,Danfoss,1,Danfoss 旗下产品/组件：AK-SM 8xxA Series
+PRD_7f044bff4e,Web Experimentation,Optimizely,1,Optimizely 旗下产品/组件：Web Experimentation
+PRD_afa9c1f485,Idunno AntiCsrf,Idunno,1,Idunno 旗下产品/组件：Idunno AntiCsrf
+PRD_e7809bbddd,MONAI Label,Project MONAI,1,Project MONAI 旗下产品/组件：MONAI Label
+PRD_480adff060,MailAssure,N-able,1,N-able 旗下产品/组件：MailAssure
+PRD_442637c615,Apache Roller,Apache,1,Apache 旗下产品/组件：Apache Roller
+PRD_2993782a98,VMware vCenter,Broadcom,2,Broadcom 旗下产品/组件：VMware vCenter
+PRD_83170cbc42,NetWeaver,SAP,11,SAP 旗下产品/组件：NetWeaver
+PRD_0a72b3aca2,SAP NetWeaver Enterprise Portal,SAP_SE,1,SAP_SE 旗下产品/组件：SAP NetWeaver Enterprise Portal
+PRD_037e246605,Expressway Series,Cisco,1,Cisco 旗下产品/组件：Expressway Series
+PRD_7802edbec4,DiskStation Manager (DSM),Synology,4,Synology 旗下产品/组件：DiskStation Manager (DSM)
+PRD_df8e6ea917,BeeStation OS (BSM),Synology,1,Synology 旗下产品/组件：BeeStation OS (BSM)
+PRD_0981e45300,BerriAI LiteLLM,BerriAI,4,BerriAI 旗下产品/组件：BerriAI LiteLLM
+PRD_e3a74cfead,Research Electronic Data Capture (REDCap),Vanderbilt University,1,Vanderbilt University 旗下产品/组件：Research Electronic Data Capture (REDCap)
+PRD_b58857b4d1,Apache Axis,Apache,1,Apache 旗下产品/组件：Apache Axis
+PRD_2978a1a7a4,Puppet Enterprise,Perforce,1,Perforce 旗下产品/组件：Puppet Enterprise
+PRD_54712eabc8,UnrealIRCd,UnrealIRCd,1,UnrealIRCd 旗下产品/组件：UnrealIRCd
+PRD_0b2859c0ea,Multiple Products,Check Point,3,Check Point 旗下产品/组件：Multiple Products
+PRD_52067d4408,Microsoft Office,Microsoft,30,Microsoft 旗下产品/组件：Microsoft Office
+PRD_52da4d43e9,Webtop Media Transcoder,Openwave Messaging Limited,1,Openwave Messaging Limited 旗下产品/组件：Webtop Media Transcoder
+PRD_2aba26c07f,BroadWorks,Cisco,1,Cisco 旗下产品/组件：BroadWorks
+PRD_b303881192,Multiple Products,Barracuda Networks,1,Barracuda Networks 旗下产品/组件：Multiple Products
+PRD_79d4b2cb6b,Barracuda Email Security Gateway (ESG),Barracuda Networks,1,Barracuda Networks 旗下产品/组件：Barracuda Email Security Gateway (ESG)
+PRD_7003b784c0,GPUStack,GPUStack,1,GPUStack 旗下产品/组件：GPUStack
+PRD_4887bd6d20,OpenBSD OpenSSH,OpenBSD,1,OpenBSD 旗下产品/组件：OpenBSD OpenSSH
+PRD_106a476427,FreeSwitch,SignalWire,1,SignalWire 旗下产品/组件：FreeSwitch
+PRD_c7957bd9ab,Aspera Faspex,IBM,2,IBM 旗下产品/组件：Aspera Faspex
+PRD_e847355824,SonicOS SSLVPN,SonicWall,1,SonicWall 旗下产品/组件：SonicOS SSLVPN
+PRD_5e3017ad6e,Apple Safari,Apple,7,Apple 旗下产品/组件：Apple Safari
+PRD_266e9fec41,Apple macOS,Apple,22,Apple 旗下产品/组件：Apple macOS
+PRD_755b887961,Apple tvOS,Apple,11,Apple 旗下产品/组件：Apple tvOS
+PRD_c26afb68db,WordPress Core,WordPress,4,WordPress 旗下产品/组件：WordPress Core
+PRD_c91f28a834,Connect Secure,Ivanti,6,Ivanti 旗下产品/组件：Connect Secure
+PRD_a76aa41a8e,Community Edition and Enterprise Edition,GitLab,2,GitLab 旗下产品/组件：Community Edition and Enterprise Edition
+PRD_4db7004bd8,Secure Firewall ASA Software and Cisco Secure FTD Software,Cisco,1,Cisco 旗下产品/组件：Secure Firewall ASA Software and Cisco Secure FTD Software
+PRD_3995f3bc35,VMware ESX,Broadcom,1,Broadcom 旗下产品/组件：VMware ESX
+PRD_79adaf6c97,Commerce and Magento,Adobe,4,Adobe 旗下产品/组件：Commerce and Magento
+PRD_0620c2b279,Google Brotli,Google,1,Google 旗下产品/组件：Google Brotli
+PRD_fefe8be1a9,PHP,PHP,8,PHP 旗下产品/组件：PHP
+PRD_842df7658f,VeloCloud Orchestrator,Arista,3,Arista 旗下产品/组件：VeloCloud Orchestrator
+PRD_61a1827789,Collabora Online – Built-in CODE Server,Collabora,1,Collabora 旗下产品/组件：Collabora Online – Built-in CODE Server
+PRD_e2a161e5d3,SiteGuard Server Edition,EG Secure Solutions,1,EG Secure Solutions 旗下产品/组件：SiteGuard Server Edition
+PRD_aaabce0f7d,Media Server,Plex,5,Plex 旗下产品/组件：Media Server
+PRD_beb987a474,Software Center,Siemens,1,Siemens 旗下产品/组件：Software Center
+PRD_54e36bf647,Remote Support,BeyondTrust,2,BeyondTrust 旗下产品/组件：Remote Support
+PRD_ba261b780d,Multiple Products,Fortinet,7,Fortinet 旗下产品/组件：Multiple Products
+PRD_39d99dbc7d,Fortinet FortiOS,Fortinet,17,Fortinet 旗下产品/组件：Fortinet FortiOS
+PRD_d7e1e3dcfc,FortiProxy,Fortinet,6,Fortinet 旗下产品/组件：FortiProxy
+PRD_f944928cb9,FortiSwitchManager,Fortinet,4,Fortinet 旗下产品/组件：FortiSwitchManager
+PRD_36bd0eb34b,Fortinet FortiPAM,Fortinet,2,Fortinet 旗下产品/组件：Fortinet FortiPAM
+PRD_71193d7a7d,Multiple Products,Atlassian,1,Atlassian 旗下产品/组件：Multiple Products
+PRD_3fb5e885db,AhsayCBS,Ahsay,2,Ahsay 旗下产品/组件：AhsayCBS
+PRD_8c459a4b0f,ISC BIND,ISC,1,ISC 旗下产品/组件：ISC BIND
+PRD_946ef45ae7,Apache Struts,Apache,6,Apache 旗下产品/组件：Apache Struts
+PRD_7ca2a0dc12,Strapi,Strapi,1,Strapi 旗下产品/组件：Strapi
+PRD_bc9ecacae3,ONLYOFFICE Docs,ONLYOFFICE,1,ONLYOFFICE 旗下产品/组件：ONLYOFFICE Docs
+PRD_434913726b,ProFTPD,ProFTPD,1,ProFTPD 旗下产品/组件：ProFTPD
+PRD_b939c7ec2e,NetScaler,Citrix,6,Citrix 旗下产品/组件：NetScaler
+PRD_852692272f,Zammad GmbH Zammad,Zammad GmbH,2,Zammad GmbH 旗下产品/组件：Zammad GmbH Zammad
+PRD_b44cfddc64,FortiMail,Fortinet,1,Fortinet 旗下产品/组件：FortiMail
+PRD_b4c0dac238,Catalyst SD-WAN Manager,Cisco,6,Cisco 旗下产品/组件：Catalyst SD-WAN Manager
+PRD_90d9937030,MikroTik RouterOS,MikroTik,6,MikroTik 旗下产品/组件：MikroTik RouterOS
+PRD_ebfb0d7663,SharePoint,Microsoft,10,Microsoft 旗下产品/组件：SharePoint
+PRD_7c7a93b4c7,Multiple Products,WSO2,2,WSO2 旗下产品/组件：Multiple Products
+PRD_18b10023c2,GS1900 Series Switches,Zyxel,1,Zyxel 旗下产品/组件：GS1900 Series Switches
+PRD_5e5171ed1a,Linux,Linux,8,Linux 旗下产品/组件：Linux
+PRD_d3cde0f48d,SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AB0),Siemens,1,Siemens 旗下产品/组件：SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AB0)
+PRD_91ab42074e,SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AC0),Siemens,1,Siemens 旗下产品/组件：SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AC0)
+PRD_dc05caa673,SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AB0),Siemens,1,Siemens 旗下产品/组件：SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AB0)
+PRD_675f3ad5ca,SIMATIC CN 4100,Siemens,1,Siemens 旗下产品/组件：SIMATIC CN 4100
+PRD_8006a42c00,Google Pixel,Google,3,Google 旗下产品/组件：Google Pixel
+PRD_16e6a2bcee,Identity Services Engine,Cisco,3,Cisco 旗下产品/组件：Identity Services Engine
+PRD_3ce0df6644,ScreenConnect,ConnectWise,8,ConnectWise 旗下产品/组件：ScreenConnect
+PRD_eef36e0c5d,Artifactory,JFrog,4,JFrog 旗下产品/组件：Artifactory
+PRD_ae494500c1,Fortinet FortiOS,Siemens,2,Siemens 旗下产品/组件：Fortinet FortiOS
+PRD_76f8995fa7,Chromium V8,Google,41,Google 旗下产品/组件：Chromium V8
+PRD_3cc0a5c6f6,Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewal,Cisco,1,Cisco 旗下产品/组件：Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewal
+PRD_f8955e1ee8,N-central,N-able,11,N-able 旗下产品/组件：N-central
+PRD_f8440ed047,Starlette,Kludex,1,Kludex 旗下产品/组件：Starlette
+PRD_740dfce104,Kestra OSS,Kestra,1,Kestra 旗下产品/组件：Kestra OSS
+PRD_ac2fb41242,Switchvox,Sangoma,1,Sangoma 旗下产品/组件：Switchvox
+PRD_72bfd51651,SMA1000 Appliances,SonicWall,5,SonicWall 旗下产品/组件：SMA1000 Appliances
+PRD_b94f19b080,PaperCut NG/MF,PaperCut,4,PaperCut 旗下产品/组件：PaperCut NG/MF
+PRD_6c31424ade,ownCloud,ownCloud,1,ownCloud 旗下产品/组件：ownCloud
+PRD_b691fac334,Ajax.NET Professional,Ajax.NET Professional,1,Ajax.NET Professional 旗下产品/组件：Ajax.NET Professional
+PRD_e52443f6ea,Red Hat Libuser,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Libuser
+PRD_51e2360220,Automatic Bug Reporting Tool,Red Hat,1,Red Hat 旗下产品/组件：Automatic Bug Reporting Tool
+PRD_c885f87b29,NetScaler ADC and NetScaler Gateway,Citrix,5,Citrix 旗下产品/组件：NetScaler ADC and NetScaler Gateway
+PRD_776e80f283,SQL Server,Microsoft,2,Microsoft 旗下产品/组件：SQL Server
+PRD_568175e596,Gitea,Gitea,1,Gitea 旗下产品/组件：Gitea
+PRD_6b54058972,HTTP Server and Oracle Weblogic Server Proxy Plug-in,Oracle,1,Oracle 旗下产品/组件：HTTP Server and Oracle Weblogic Server Proxy Plug-in
+PRD_4b111029d8,Zimbra Collaboration Suite (ZCS),Synacor,17,Synacor 旗下产品/组件：Zimbra Collaboration Suite (ZCS)
+PRD_c6f3645307,TrueConf Server,TrueConf,2,TrueConf 旗下产品/组件：TrueConf Server
+PRD_c4c2b8cefc,MLflow,MLflow,3,MLflow 旗下产品/组件：MLflow
+PRD_39dd5ba06c,Internet Key Exchange (IKE) Service Extensions,Microsoft,1,Microsoft 旗下产品/组件：Internet Key Exchange (IKE) Service Extensions
+PRD_7612067514,Ray-Project Ray,Ray-Project,2,Ray-Project 旗下产品/组件：Ray-Project Ray
+PRD_434477bb24,Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Def,Cisco,1,Cisco 旗下产品/组件：Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Def
+PRD_018c762b38,Windows Ancillary Function Driver for WinSock,Microsoft,1,Microsoft 旗下产品/组件：Windows Ancillary Function Driver for WinSock
+PRD_5071cf1bbd,Metabase,Metabase,2,Metabase 旗下产品/组件：Metabase
+PRD_4d4d4ccb80,LoadMaster,Progress,4,Progress 旗下产品/组件：LoadMaster
+PRD_edc6577cc7,IBM Langflow,IBM,1,IBM 旗下产品/组件：IBM Langflow
+PRD_38ea435e65,Secure Firewall Management Center (FMC),Cisco,2,Cisco 旗下产品/组件：Secure Firewall Management Center (FMC)
+PRD_22308b87a1,SmartConsole,Check Point,1,Check Point 旗下产品/组件：SmartConsole
+PRD_bc58aa3f5b,Langflow,Langflow,6,Langflow 旗下产品/组件：Langflow
+PRD_5840b115ab,DD-WRT,DD-WRT,1,DD-WRT 旗下产品/组件：DD-WRT
+PRD_7d041ae220,FortiSandbox,Fortinet,2,Fortinet 旗下产品/组件：FortiSandbox
+PRD_69ef611002,E-Business Suite,Oracle,4,Oracle 旗下产品/组件：E-Business Suite
+PRD_027ad271c0,KNX Protocol Connection Authorization Option 1,KNX Association,1,KNX Association 旗下产品/组件：KNX Protocol Connection Authorization Option 1
+PRD_e4c6c08e7f,Active Directory Federation Services,Microsoft,1,Microsoft 旗下产品/组件：Active Directory Federation Services
+PRD_4c9b5a57bc,SharePoint Server,Microsoft,5,Microsoft 旗下产品/组件：SharePoint Server
+PRD_16a845382f,Cisco IOS,Cisco,3,Cisco 旗下产品/组件：Cisco IOS
+PRD_6283ceef73,Balbooa Forms,Balbooa,1,Balbooa 旗下产品/组件：Balbooa Forms
+PRD_fef6ccbfd7,iCagenda,iCagenda,1,iCagenda 旗下产品/组件：iCagenda
+PRD_200ff468cb,SP Page Builder,JoomShaper,1,JoomShaper 旗下产品/组件：SP Page Builder
+PRD_c70f384d3b,Page Builder,Joomlack,1,Joomlack 旗下产品/组件：Page Builder
+PRD_a80d345426,ColdFusion,Adobe,17,Adobe 旗下产品/组件：ColdFusion
+PRD_bcc388d9d9,SimpleHelp,SimpleHelp,4,SimpleHelp 旗下产品/组件：SimpleHelp
+PRD_d468d287a0,Windchill and FlexPLM,PTC,1,PTC 旗下产品/组件：Windchill and FlexPLM
+PRD_31f57be0c0,Unified Communications Manager,Cisco,2,Cisco 旗下产品/组件：Unified Communications Manager
+PRD_54973f6fbd,Lantronix EDS5000,Lantronix,1,Lantronix 旗下产品/组件：Lantronix EDS5000
+PRD_8290d792d2,EDS5000 series,Lantronix,1,Lantronix 旗下产品/组件：EDS5000 series
+PRD_8e5ea83084,G520 series,Lantronix,1,Lantronix 旗下产品/组件：G520 series
+PRD_eeaf62e3b5,X300 series,Lantronix,1,Lantronix 旗下产品/组件：X300 series
+PRD_c858b0dbb9,E210 series,Lantronix,1,Lantronix 旗下产品/组件：E210 series
+PRD_6ad68424c3,Ubiquiti UniFi OS,Ubiquiti,3,Ubiquiti 旗下产品/组件：Ubiquiti UniFi OS
+PRD_38b0a271f0,Enterprise,Splunk,1,Splunk 旗下产品/组件：Enterprise
+PRD_0659462955,Joomla Content Editor,Widget Factory,1,Widget Factory 旗下产品/组件：Joomla Content Editor
+PRD_2d2b24120c,cPanel Plugin,LiteSpeed,2,LiteSpeed 旗下产品/组件：cPanel Plugin
+PRD_7209badd79,PeopleSoft Enterprise PeopleTools,Oracle,1,Oracle 旗下产品/组件：PeopleSoft Enterprise PeopleTools
+PRD_8ed8fba5ea,Ivanti Sentry,Ivanti,2,Ivanti 旗下产品/组件：Ivanti Sentry
+PRD_fe87beb4be,Extensible Operating System,Arista,1,Arista 旗下产品/组件：Extensible Operating System
+PRD_0478df54ba,Security Gateway,Check Point,1,Check Point 旗下产品/组件：Security Gateway
+PRD_cb18f97bce,SolarWinds Serv-U,SolarWinds,5,SolarWinds 旗下产品/组件：SolarWinds Serv-U
+PRD_1838c2320b,Mirasvit Full Page Cache Warmer,Mirasvit,1,Mirasvit 旗下产品/组件：Mirasvit Full Page Cache Warmer
+PRD_565f5994c3,Framework,Android,6,Android 旗下产品/组件：Framework
+PRD_8262ef6cd4,Google Android,Google,17,Google 旗下产品/组件：Google Android
+PRD_52daa34d74,WebLogic Server,Oracle,13,Oracle 旗下产品/组件：WebLogic Server
+PRD_76d9ab51cd,Nx Console,Nx,1,Nx 旗下产品/组件：Nx Console
+PRD_476b25786d,TanStack,TanStack,1,TanStack 旗下产品/组件：TanStack
+PRD_1d5eac3515,Daemon Tools Lite,Daemon,1,Daemon 旗下产品/组件：Daemon Tools Lite
+PRD_433f7724b2,Trend Micro Apex One,Trend Micro,2,Trend Micro 旗下产品/组件：Trend Micro Apex One
+PRD_8f47c751f3,Microsoft DirectX,Microsoft,1,Microsoft 旗下产品/组件：Microsoft DirectX
+PRD_1a5addc574,Acrobat and Reader,Adobe,13,Adobe 旗下产品/组件：Acrobat and Reader
+PRD_9d07334aa3,Internet Explorer,Microsoft,36,Microsoft 旗下产品/组件：Internet Explorer
+PRD_c317fecab1,Microsoft Defender,Microsoft,5,Microsoft 旗下产品/组件：Microsoft Defender
+PRD_44f7e03e8a,Microsoft,Microsoft,1,Microsoft 旗下产品/组件：Microsoft
+PRD_94ca4d605a,Catalyst SD-WAN,Cisco,1,Cisco 旗下产品/组件：Catalyst SD-WAN
+PRD_b00166e8f7,Endpoint Manager Mobile (EPMM),Ivanti,7,Ivanti 旗下产品/组件：Endpoint Manager Mobile (EPMM)
+PRD_837f47d726,cPanel & WHM and WP2 (WordPress Squared),WebPros,1,WebPros 旗下产品/组件：cPanel & WHM and WP2 (WordPress Squared)
+PRD_0a44f0c232,D-Link DIR-823X,D-Link,3,D-Link 旗下产品/组件：D-Link DIR-823X
+PRD_a94666fdf1,MagicINFO 9 Server,Samsung,4,Samsung 旗下产品/组件：MagicINFO 9 Server
+PRD_44635adb36,Marimo,Marimo,1,Marimo 旗下产品/组件：Marimo
+PRD_b7d6668778,Kentico Xperience,Kentico,1,Kentico 旗下产品/组件：Kentico Xperience
+PRD_bc05966ea8,Xperience,Kentico,4,Kentico 旗下产品/组件：Xperience
+PRD_484c5fc507,KACE Systems Management Appliance (SMA),Quest,1,Quest 旗下产品/组件：KACE Systems Management Appliance (SMA)
+PRD_edfaeb8949,Apache ActiveMQ,Apache,3,Apache 旗下产品/组件：Apache ActiveMQ
+PRD_ef80123008,Visual Basic for Applications (VBA),Microsoft,1,Microsoft 旗下产品/组件：Visual Basic for Applications (VBA)
+PRD_558ca42fc6,Windows 11 Version 24H2,Microsoft,3,Microsoft 旗下产品/组件：Windows 11 Version 24H2
+PRD_85d85fcda9,Windows 11 Version 25H2,Microsoft,1,Microsoft 旗下产品/组件：Windows 11 Version 25H2
+PRD_9926fa58f4,Windows Server 2025,Microsoft,3,Microsoft 旗下产品/组件：Windows Server 2025
+PRD_a11cf70280,Windows Server 2025 (Server Core installation),Microsoft,3,Microsoft 旗下产品/组件：Windows Server 2025 (Server Core installation)
+PRD_d66d8860ea,Adobe Acrobat,Adobe,1,Adobe 旗下产品/组件：Adobe Acrobat
+PRD_c5910bb543,FortiClient EMS,Fortinet,3,Fortinet 旗下产品/组件：FortiClient EMS
+PRD_285d47bf63,TrueConf Client,TrueConf,1,TrueConf 旗下产品/组件：TrueConf Client
+PRD_0b604dd7f3,Google Dawn,Google,1,Google 旗下产品/组件：Google Dawn
+PRD_0672d08046,Aquasecurity Trivy,Aquasecurity,1,Aquasecurity 旗下产品/组件：Aquasecurity Trivy
+PRD_374979120c,Craft CMS,Craft CMS,4,Craft CMS 旗下产品/组件：Craft CMS
+PRD_bc71b588e1,craftcms cms,craftcms,3,craftcms 旗下产品/组件：craftcms cms
+PRD_37f1edb5d2,Laravel Livewire,Laravel,1,Laravel 旗下产品/组件：Laravel Livewire
+PRD_415b959e28,livewire,livewire,1,livewire 旗下产品/组件：livewire
+PRD_e3dc9f8fdd,Apple visionOS,Apple,9,Apple 旗下产品/组件：Apple visionOS
+PRD_9695a93092,Collaboration,Zimbra,1,Zimbra 旗下产品/组件：Collaboration
+PRD_4271c1b5fb,Wing FTP Server,Wing FTP Server,2,Wing FTP Server 旗下产品/组件：Wing FTP Server
+PRD_8d74f0d3e1,Wing FTP Server,wftpserver,2,wftpserver 旗下产品/组件：Wing FTP Server
+PRD_8953d27a67,Google Skia,Google,1,Google 旗下产品/组件：Google Skia
+PRD_42b1379315,n8n,n8n,1,n8n 旗下产品/组件：n8n
+PRD_6c8eb2be98,n8n-io n8n,n8n-io,1,n8n-io 旗下产品/组件：n8n-io n8n
+PRD_7eb30e62c7,Workspace One UEM,Omnissa,1,Omnissa 旗下产品/组件：Workspace One UEM
+PRD_536d74ca8c,Web Help Desk,SolarWinds,10,SolarWinds 旗下产品/组件：Web Help Desk
+PRD_fd4e065330,Endpoint Manager (EPM),Ivanti,5,Ivanti 旗下产品/组件：Endpoint Manager (EPM)
+PRD_fc23919bb5,Multiple Products,Hikvision,1,Hikvision 旗下产品/组件：Multiple Products
+PRD_79fd9da7e4,Multiple Products,Rockwell,1,Rockwell 旗下产品/组件：Multiple Products
+PRD_ef4fa08efb,VMware Aria Operations,Broadcom,1,Broadcom 旗下产品/组件：VMware Aria Operations
+PRD_ca20822091,Multiple Chipsets,Qualcomm,11,Qualcomm 旗下产品/组件：Multiple Chipsets
+PRD_e9aca8aa7d,Cisco SD-WAN,Cisco,1,Cisco 旗下产品/组件：Cisco SD-WAN
+PRD_30b550822d,Catalyst SD-WAN Controller and Manager,Cisco,1,Cisco 旗下产品/组件：Catalyst SD-WAN Controller and Manager
+PRD_ccd5a6c6e0,Soliton Systems K.K FileZen,Soliton Systems K.K,1,Soliton Systems K.K 旗下产品/组件：Soliton Systems K.K FileZen
+PRD_35062de190,Roundcube Webmail,Roundcube,14,Roundcube 旗下产品/组件：Roundcube Webmail
+PRD_51e2564bf8,GitLab,GitLab,31,GitLab 旗下产品/组件：GitLab
+PRD_e8f4da7611,RecoverPoint for Virtual Machines (RP4VMs),Dell,1,Dell 旗下产品/组件：RecoverPoint for Virtual Machines (RP4VMs)
+PRD_79368bd76e,Zimbra Collaboration Suite,Synacor,1,Synacor 旗下产品/组件：Zimbra Collaboration Suite
+PRD_7b0d22125f,ThreatSonar Anti-Ransomware,TeamT5,2,TeamT5 旗下产品/组件：ThreatSonar Anti-Ransomware
+PRD_4f5a94c33c,Remote Support (RS) and Privileged Remote Access (PRA),BeyondTrust,1,BeyondTrust 旗下产品/组件：Remote Support (RS) and Privileged Remote Access (PRA)
+PRD_cc97b50539,Configuration Manager,Microsoft,1,Microsoft 旗下产品/组件：Configuration Manager
+PRD_2d9eeacb1b,Microsoft Configuration Manager,Microsoft,1,Microsoft 旗下产品/组件：Microsoft Configuration Manager
+PRD_8f66419932,Notepad++,Notepad++,1,Notepad++ 旗下产品/组件：Notepad++
+PRD_afef69fbe1,notepad-plus-plus,notepad-plus-plus,1,notepad-plus-plus 旗下产品/组件：notepad-plus-plus
+PRD_311573450e,React Native Community CLI,React Native Community,1,React Native Community 旗下产品/组件：React Native Community CLI
+PRD_d45413afbe,SmarterMail,SmarterTools,4,SmarterTools 旗下产品/组件：SmarterMail
+PRD_5ea7402361,Community and Enterprise Editions,GitLab,2,GitLab 旗下产品/组件：Community and Enterprise Editions
+PRD_ff71cdd32a,Sangoma FreePBX,Sangoma,3,Sangoma 旗下产品/组件：Sangoma FreePBX
+PRD_fbee461e75,filestore,FreePBX,1,FreePBX 旗下产品/组件：filestore
+PRD_8ea46387de,InetUtils,GNU,1,GNU 旗下产品/组件：InetUtils
+PRD_0cf2551005,Versa Concerto,Versa,2,Versa 旗下产品/组件：Versa Concerto
+PRD_aef7c787e1,Vitejs,Vite,1,Vite 旗下产品/组件：Vitejs
+PRD_3909b2561b,vitejs vite,vitejs,1,vitejs 旗下产品/组件：vitejs vite
+PRD_4bf53a04c7,eslint-config-prettier,Prettier,2,Prettier 旗下产品/组件：eslint-config-prettier
+PRD_c303c0f488,Gogs,Gogs,2,Gogs 旗下产品/组件：Gogs
+PRD_bd527eaf06,Hewlett Packard Enterprise (HPE) OneView,Hewlett Packard Enterprise (HPE),1,Hewlett Packard Enterprise (HPE) 旗下产品/组件：Hewlett Packard Enterprise (HPE) OneView
+PRD_d6d1063367,HPE OneView,Hewlett Packard Enterprise (HPE),1,Hewlett Packard Enterprise (HPE) 旗下产品/组件：HPE OneView
+PRD_719c3ab1dc,MongoDB and MongoDB Server,MongoDB,1,MongoDB 旗下产品/组件：MongoDB and MongoDB Server
+PRD_48adcdff41,MongoDB Server,MongoDB Inc.,1,MongoDB Inc. 旗下产品/组件：MongoDB Server
+PRD_7962d6cd80,DS-2105 Pro,Digiever,1,Digiever 旗下产品/组件：DS-2105 Pro
+PRD_80f746bef3,WatchGuard Firebox,WatchGuard,2,WatchGuard 旗下产品/组件：WatchGuard Firebox
+PRD_7b0098e949,Fireware OS,WatchGuard,6,WatchGuard 旗下产品/组件：Fireware OS
+PRD_fdff17e9c1,Live Update,ASUS,2,ASUS 旗下产品/组件：Live Update
+PRD_a442b6090e,SMA1000 appliance,SonicWall,1,SonicWall 旗下产品/组件：SMA1000 appliance
+PRD_b2bea0cebb,SonicWall SMA1000,SonicWall,2,SonicWall 旗下产品/组件：SonicWall SMA1000
+PRD_1e90cf5547,Multiple Products,Cisco,1,Cisco 旗下产品/组件：Multiple Products
+PRD_6aeae75e80,Cisco Secure Email,Cisco,1,Cisco 旗下产品/组件：Cisco Secure Email
+PRD_af781a1469,Cisco Secure Email and Web Manager,Cisco,1,Cisco 旗下产品/组件：Cisco Secure Email and Web Manager
+PRD_e7b13c1c55,CentreStack and Triofox,Gladinet,4,Gladinet 旗下产品/组件：CentreStack and Triofox
+PRD_a1f2db89b2,AirLink ALEOS,Sierra Wireless,1,Sierra Wireless 旗下产品/组件：AirLink ALEOS
+PRD_43c4dd4dde,geoserver,geoserver,2,geoserver 旗下产品/组件：geoserver
+PRD_d60cae9749,RARLAB WinRAR,RARLAB,5,RARLAB 旗下产品/组件：RARLAB WinRAR
+PRD_a53af8d476,Windows 10 Version 1809,Microsoft,42,Microsoft 旗下产品/组件：Windows 10 Version 1809
+PRD_64f5672cf0,Windows 10 Version 21H2,Microsoft,34,Microsoft 旗下产品/组件：Windows 10 Version 21H2
+PRD_b62d2aeadc,Windows 10 Version 22H2,Microsoft,9,Microsoft 旗下产品/组件：Windows 10 Version 22H2
+PRD_790c6af9bf,Windows 11 version 22H3,Microsoft,6,Microsoft 旗下产品/组件：Windows 11 version 22H3
+PRD_ce14583855,D-Link Routers,D-Link,1,D-Link 旗下产品/组件：D-Link Routers
+PRD_1d1796169f,ArrayOS AG,Array Networks,2,Array Networks 旗下产品/组件：ArrayOS AG
+PRD_5af4d91ced,React Server Components,Meta,1,Meta 旗下产品/组件：React Server Components
+PRD_fc9b7c0244,react-server-dom-webpack,Meta,1,Meta 旗下产品/组件：react-server-dom-webpack
+PRD_4e8d62f25d,react-server-dom-turbopack,Meta,1,Meta 旗下产品/组件：react-server-dom-turbopack
+PRD_e1e4d5ddb6,react-server-dom-parcel,Meta,1,Meta 旗下产品/组件：react-server-dom-parcel
+PRD_59beecd223,OpenPLC ScadaBR,OpenPLC,2,OpenPLC 旗下产品/组件：OpenPLC ScadaBR
+PRD_dae1402eb9,Fusion Middleware,Oracle,6,Oracle 旗下产品/组件：Fusion Middleware
+PRD_5a4ca0439f,Identity Manager,Oracle,1,Oracle 旗下产品/组件：Identity Manager
+PRD_eef4d02b3d,Siemens CADRA,Siemens,2,Siemens 旗下产品/组件：Siemens CADRA
+PRD_687edc60d1,Gladinet Triofox,Gladinet,1,Gladinet 旗下产品/组件：Gladinet Triofox
+PRD_4bfac3dcf8,TrioFox,TrioFox,1,TrioFox 旗下产品/组件：TrioFox
+PRD_61dac7243b,Mobile Devices,Samsung,13,Samsung 旗下产品/组件：Mobile Devices
+PRD_9da9d94ce1,Samsung Mobile Devices,Samsung,2,Samsung 旗下产品/组件：Samsung Mobile Devices
+PRD_1d57fd2f68,Control Web Panel,CWP,2,CWP 旗下产品/组件：Control Web Panel
+PRD_0aca3ce72b,CentOS Web Panel,centos-webpanel,1,centos-webpanel 旗下产品/组件：CentOS Web Panel
+PRD_b978c2713d,VMware Aria Operations and VMware Tools,Broadcom,1,Broadcom 旗下产品/组件：VMware Aria Operations and VMware Tools
+PRD_5dd2de3105,VCF operations,VMware,1,VMware 旗下产品/组件：VCF operations
+PRD_3f35c45166,VMware tools,VMware,2,VMware 旗下产品/组件：VMware tools
+PRD_b14f3011f0,VMware Aria Operations,VMware,1,VMware 旗下产品/组件：VMware Aria Operations
+PRD_f4a7457ce2,VMware Cloud Foundation,VMware,2,VMware 旗下产品/组件：VMware Cloud Foundation
+PRD_574f3a8ef8,XWiki Platform,XWiki,1,XWiki 旗下产品/组件：XWiki Platform
+PRD_2ebecf1e5e,xwiki-platform,xwiki,1,xwiki 旗下产品/组件：xwiki-platform
+PRD_73f0d12b27,DELMIA Apriso,Dassault Systèmes,6,Dassault Systèmes 旗下产品/组件：DELMIA Apriso
+PRD_b3494ccc8f,Adobe Commerce,Adobe,2,Adobe 旗下产品/组件：Adobe Commerce
+PRD_35d2b62f83,Windows Server 2012,Microsoft,1,Microsoft 旗下产品/组件：Windows Server 2012
+PRD_2ce5da8149,Windows Server 2012 (Server Core installation),Microsoft,1,Microsoft 旗下产品/组件：Windows Server 2012 (Server Core installation)
+PRD_234ba349b1,Windows Server 2012 R2,Microsoft,1,Microsoft 旗下产品/组件：Windows Server 2012 R2
+PRD_ffab62be47,Windows Server 2012 R2 (Server Core installation),Microsoft,1,Microsoft 旗下产品/组件：Windows Server 2012 R2 (Server Core installation)
+PRD_aabcee5390,LANSCOPE Endpoint Manager,Motex,1,Motex 旗下产品/组件：LANSCOPE Endpoint Manager
+PRD_ccc5b1dc65,Lanscope Endpoint Manager (On-Premises) (Client program (MR) and Detection agent,MOTEX Inc.,1,MOTEX Inc. 旗下产品/组件：Lanscope Endpoint Manager (On-Premises) (Client program (MR) and Detection agent
+PRD_9adc79725c,Xperience CMS,Kentico,2,Kentico 旗下产品/组件：Xperience CMS
+PRD_bf18328030,Windows 10 Version 1507,Microsoft,28,Microsoft 旗下产品/组件：Windows 10 Version 1507
+PRD_fe99b07ada,Windows 10 Version 1607,Microsoft,27,Microsoft 旗下产品/组件：Windows 10 Version 1607
+PRD_83e1a1ddbc,Oracle Configurator,Oracle,1,Oracle 旗下产品/组件：Oracle Configurator
+PRD_66d2d62542,Experience Manager (AEM) Forms,Adobe,1,Adobe 旗下产品/组件：Experience Manager (AEM) Forms
+PRD_4a38eb0cb2,IGEL OS,IGEL,1,IGEL 旗下产品/组件：IGEL OS
+PRD_1b8997b38a,Client View,SKYSEA,1,SKYSEA 旗下产品/组件：Client View
+PRD_5fa4144fab,Grafana Labs Grafana,Grafana Labs,2,Grafana Labs 旗下产品/组件：Grafana Labs Grafana
+PRD_2ba708021a,Multiple Products,Mozilla,1,Mozilla 旗下产品/组件：Multiple Products
+PRD_3a4134090a,Oracle Concurrent Processing,Oracle,1,Oracle 旗下产品/组件：Oracle Concurrent Processing
+PRD_3ef8377295,GNU Bash,GNU,1,GNU 旗下产品/组件：GNU Bash
+PRD_a92561b801,Jenkins,Jenkins,2,Jenkins 旗下产品/组件：Jenkins
+PRD_3e048427bd,Juniper ScreenOS,Juniper,1,Juniper 旗下产品/组件：Juniper ScreenOS
+PRD_678eac72e7,Meteobridge,Smartbedded,2,Smartbedded 旗下产品/组件：Meteobridge
+PRD_e37f943ce6,Sudo,Sudo,2,Sudo 旗下产品/组件：Sudo
+PRD_6e70756cf8,Sudo project Sudo,Sudo project,1,Sudo project 旗下产品/组件：Sudo project Sudo
+PRD_afe99f4635,Email Security Gateway,Libraesva,2,Libraesva 旗下产品/组件：Email Security Gateway
+PRD_fd029036d0,GoAnywhere MFT,Fortra,4,Fortra 旗下产品/组件：GoAnywhere MFT
+PRD_c3e4722c51,IOS and IOS XE,Cisco,4,Cisco 旗下产品/组件：IOS and IOS XE
+PRD_83fdc7e82d,Cisco IOS XE Software,Cisco,1,Cisco 旗下产品/组件：Cisco IOS XE Software
+PRD_2bdd0171d7,Cisco IOS XE Catalyst SD-WAN,Cisco,1,Cisco 旗下产品/组件：Cisco IOS XE Catalyst SD-WAN
+PRD_e84955ee52,Adminer,Adminer,1,Adminer 旗下产品/组件：Adminer
+PRD_6b914a8285,Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense,Cisco,2,Cisco 旗下产品/组件：Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense
+PRD_b21a04f831,Cisco Secure Firewall Adaptive Security Appliance (ASA) Software,Cisco,2,Cisco 旗下产品/组件：Cisco Secure Firewall Adaptive Security Appliance (ASA) Software
+PRD_6d8a6dfd9b,Cisco Secure Firewall Threat Defense (FTD) Software,Cisco,2,Cisco 旗下产品/组件：Cisco Secure Firewall Threat Defense (FTD) Software
+PRD_2015c6808d,Android Runtime,Android,1,Android 旗下产品/组件：Android Runtime
+PRD_c14c3591fc,Multiple Products,Sitecore,1,Sitecore 旗下产品/组件：Multiple Products
+PRD_346c1deadf,Experience Manager (XM),Sitecore,1,Sitecore 旗下产品/组件：Experience Manager (XM)
+PRD_2ed0496bec,Experience Platform (XP),Sitecore,1,Sitecore 旗下产品/组件：Experience Platform (XP)
+PRD_fcb264f61b,TL-WR841N,TP-Link,1,TP-Link 旗下产品/组件：TL-WR841N
+PRD_3e252c8385,Multiple Routers,TP-Link,2,TP-Link 旗下产品/组件：Multiple Routers
+PRD_a3d625258c,Archer C7(EU) V2,TP-Link,1,TP-Link 旗下产品/组件：Archer C7(EU) V2
+PRD_09751b4de1,TL-WR841N/ND(MS) V9,TP-Link,1,TP-Link 旗下产品/组件：TL-WR841N/ND(MS) V9
+PRD_c3eb6e3b66,TL-WA855RE,TP-Link,1,TP-Link 旗下产品/组件：TL-WA855RE
+PRD_ee9ad781bd,WhatsApp Desktop for Mac,Facebook,1,Facebook 旗下产品/组件：WhatsApp Desktop for Mac
+PRD_4c7586536a,WhatsApp Business for iOS,Facebook,1,Facebook 旗下产品/组件：WhatsApp Business for iOS
+PRD_9c9f083dd7,WhatsApp for iOS,Facebook,1,Facebook 旗下产品/组件：WhatsApp for iOS
+PRD_4450f9efd3,FreePBX endpoint,FreePBX,1,FreePBX 旗下产品/组件：FreePBX endpoint
+PRD_e3a0d65b85,NetScaler ADC,NetScaler,3,NetScaler 旗下产品/组件：NetScaler ADC
+PRD_2cca9ee7f4,NetScaler Gateway,NetScaler,3,NetScaler 旗下产品/组件：NetScaler Gateway
+PRD_e609ef4604,Git,Git,2,Git 旗下产品/组件：Git
+PRD_a70f4b3cf3,Session Recording,Citrix,2,Citrix 旗下产品/组件：Session Recording
+PRD_daa7cc3f80,Citrix Session Recording,Citrix,2,Citrix 旗下产品/组件：Citrix Session Recording
+PRD_284d4f017b,"iOS, iPadOS, and macOS",Apple,11,"Apple 旗下产品/组件：iOS, iPadOS, and macOS"
+PRD_13649d251c,Apple iPadOS,Apple,5,Apple 旗下产品/组件：Apple iPadOS
+PRD_b2c90cd8a6,Trend Micro Apex One,"Trend Micro, Inc.",1,"Trend Micro, Inc. 旗下产品/组件：Trend Micro Apex One"
+PRD_a5fac92d13,win.rar GmbH WinRAR,win.rar GmbH,1,win.rar GmbH 旗下产品/组件：win.rar GmbH WinRAR
+PRD_22ddbf55a1,DCS-2530L and DCS-2670L Devices,D-Link,2,D-Link 旗下产品/组件：DCS-2530L and DCS-2670L Devices
+PRD_0e5e7e13cd,D-Link DNR-322L,D-Link,1,D-Link 旗下产品/组件：D-Link DNR-322L
+PRD_248890c261,Cisco Identity Services Engine Software,Cisco,2,Cisco 旗下产品/组件：Cisco Identity Services Engine Software
+PRD_fbe0aef284,Cisco ISE Passive Identity Connector,Cisco,1,Cisco 旗下产品/组件：Cisco ISE Passive Identity Connector
+PRD_26d914e188,SysAid On-Prem,SysAid,4,SysAid 旗下产品/组件：SysAid On-Prem
+PRD_22de82b8c8,CrushFTP,CrushFTP,6,CrushFTP 旗下产品/组件：CrushFTP
+PRD_577fa51f3d,Microsoft SharePoint Enterprise Server 2016,Microsoft,4,Microsoft 旗下产品/组件：Microsoft SharePoint Enterprise Server 2016
+PRD_56a279d237,Microsoft SharePoint Server 2019,Microsoft,4,Microsoft 旗下产品/组件：Microsoft SharePoint Server 2019
+PRD_574bf7dc29,Microsoft SharePoint Server Subscription Edition,Microsoft,3,Microsoft 旗下产品/组件：Microsoft SharePoint Server Subscription Edition
+PRD_20d8afecae,NetScaler ADC and Gateway,Citrix,2,Citrix 旗下产品/组件：NetScaler ADC and Gateway
+PRD_1acdce029d,Ruby on Rails,Rails,3,Rails 旗下产品/组件：Ruby on Rails
+PRD_c7af6436b3,PHPMailer,PHP,1,PHP 旗下产品/组件：PHPMailer
+PRD_ac1f487da6,Multi-Router Looking Glass (MRLG),Looking Glass,1,Looking Glass 旗下产品/组件：Multi-Router Looking Glass (MRLG)
+PRD_ea0501589f,TeleMessage TM SGNL,TeleMessage,3,TeleMessage 旗下产品/组件：TeleMessage TM SGNL
+PRD_d43c275bcb,TeleMessage service,TeleMessage,2,TeleMessage 旗下产品/组件：TeleMessage service
+PRD_42a58f5bfd,DIR-859 Router,D-Link,2,D-Link 旗下产品/组件：DIR-859 Router
+PRD_d61b8ee1f9,D-Link DIR-859,D-Link,1,D-Link 旗下产品/组件：D-Link DIR-859
+PRD_7667aecdda,dir-859_firmware,dlink,1,dlink 旗下产品/组件：dir-859_firmware
+PRD_99e066e1f2,MegaRAC SPx,AMI,1,AMI 旗下产品/组件：MegaRAC SPx
+PRD_d117a62f48,MegaRAC-SPx,AMI,1,AMI 旗下产品/组件：MegaRAC-SPx
+PRD_5654621458,Wazuh Server,Wazuh,1,Wazuh 旗下产品/组件：Wazuh Server
+PRD_71cc993ab6,wazuh,wazuh,1,wazuh 旗下产品/组件：wazuh
+PRD_90e745143b,Erlang/OTP,Erlang,1,Erlang 旗下产品/组件：Erlang/OTP
+PRD_7ac504f0b8,erlang otp,erlang,1,erlang 旗下产品/组件：erlang otp
+PRD_66b1aea75e,Snapdragon,"Qualcomm, Inc.",4,"Qualcomm, Inc. 旗下产品/组件：Snapdragon"
+PRD_743bb42b71,ASUS Routers,ASUS,1,ASUS 旗下产品/组件：ASUS Routers
+PRD_3e70be047a,Craft CMS,Craft,1,Craft 旗下产品/组件：Craft CMS
+PRD_475220902e,RT-AX55 Routers,ASUS,1,ASUS 旗下产品/组件：RT-AX55 Routers
+PRD_0086c085d0,ZKTeco BioTime,ZKTeco,1,ZKTeco 旗下产品/组件：ZKTeco BioTime
+PRD_9de972512c,Output Messenger,Srimax,2,Srimax 旗下产品/组件：Output Messenger
+PRD_26f7027ae2,Email Server,MDaemon,2,MDaemon 旗下产品/组件：Email Server
+PRD_f320c833db,Endpoint Manager Mobile,Ivanti,5,Ivanti 旗下产品/组件：Endpoint Manager Mobile
+PRD_254e747676,SAP NetWeaver (Visual Composer development server),SAP_SE,2,SAP_SE 旗下产品/组件：SAP NetWeaver (Visual Composer development server)
+PRD_09067accb8,Vigor Routers,DrayTek,1,DrayTek 旗下产品/组件：Vigor Routers
+PRD_f219741f87,Vigor2960,DrayTek,1,DrayTek 旗下产品/组件：Vigor2960
+PRD_48f40fa443,Vigor300B,DrayTek,1,DrayTek 旗下产品/组件：Vigor300B
+PRD_72d6c26fcc,Fortinet FortiNDR,Fortinet,1,Fortinet 旗下产品/组件：Fortinet FortiNDR
+PRD_5fe5b42ddb,FortiCamera,Fortinet,1,Fortinet 旗下产品/组件：FortiCamera
+PRD_ebc729cc0b,FortiRecorder,Fortinet,1,Fortinet 旗下产品/组件：FortiRecorder
+PRD_e2b3e09d18,FortiVoice,Fortinet,1,Fortinet 旗下产品/组件：FortiVoice
+PRD_59029180e7,Windows 11 version 22H2,Microsoft,6,Microsoft 旗下产品/组件：Windows 11 version 22H2
+PRD_5d1b2e22cf,archiving backend,TeleMessage,1,TeleMessage 旗下产品/组件：archiving backend
+PRD_b5f4dba202,Multiple Devices,GeoVision,2,GeoVision 旗下产品/组件：Multiple Devices
+PRD_0c4fa94889,GeoVision GV-VS12,GeoVision,1,GeoVision 旗下产品/组件：GeoVision GV-VS12
+PRD_863738de41,GeoVision GV-VS11,GeoVision,1,GeoVision 旗下产品/组件：GeoVision GV-VS11
+PRD_454eedf5e3,GV-DSP_LPR_V3,GeoVision,1,GeoVision 旗下产品/组件：GV-DSP_LPR_V3
+PRD_5f368d780e,GVLX 4 V2,GeoVision,1,GeoVision 旗下产品/组件：GVLX 4 V2
+PRD_e1afe1e359,GV_DSP_LPR_V2,GeoVision,1,GeoVision 旗下产品/组件：GV_DSP_LPR_V2
+PRD_3d26862613,GV_IPCAMD_GV_BX1500,GeoVision,1,GeoVision 旗下产品/组件：GV_IPCAMD_GV_BX1500
+PRD_62ab1de0c0,GV_IPCAMD_GV_CB220,GeoVision,1,GeoVision 旗下产品/组件：GV_IPCAMD_GV_CB220
+PRD_f3728a6da3,GV_IPCAMD_GV_EBL1100,GeoVision,1,GeoVision 旗下产品/组件：GV_IPCAMD_GV_EBL1100
+PRD_f6ff01c98b,FreeType,FreeType,2,FreeType 旗下产品/组件：FreeType
+PRD_513fbb2df1,langflow-ai langflow,langflow-ai,1,langflow-ai 旗下产品/组件：langflow-ai langflow
+PRD_96855a0721,Command Center,Commvault,1,Commvault 旗下产品/组件：Command Center
+PRD_0797919cfb,Command Center Innovation Release,Commvault,1,Commvault 旗下产品/组件：Command Center Innovation Release
+PRD_d2c309ea9f,Yiiframework Yii,Yiiframework,2,Yiiframework 旗下产品/组件：Yiiframework Yii
+PRD_4db4c6b117,http_server,Apache,1,Apache 旗下产品/组件：http_server
+PRD_7834c384d5,netapp ontap_9,netapp,1,netapp 旗下产品/组件：netapp ontap_9
+PRD_842ba73761,SMA100 Appliances,SonicWall,3,SonicWall 旗下产品/组件：SMA100 Appliances
+PRD_f842ed3d9f,Brocade Fabric OS,Broadcom,1,Broadcom 旗下产品/组件：Brocade Fabric OS
+PRD_340755ee34,Fabric OS,Brocade,1,Brocade 旗下产品/组件：Fabric OS
+PRD_422aa38916,Active! Mail,Qualitia,1,Qualitia 旗下产品/组件：Active! Mail
+PRD_24ee2401e5,Active! mail 6,"QUALITIA CO., LTD.",1,"QUALITIA CO., LTD. 旗下产品/组件：Active! mail 6"
+PRD_845cd2d2f3,Web Server,Commvault,2,Commvault 旗下产品/组件：Web Server
+PRD_deeb2aef5c,CentreStack,Gladinet,2,Gladinet 旗下产品/组件：CentreStack
+PRD_36017d1593,"Connect Secure, Policy Secure, and ZTA Gateways",Ivanti,2,"Ivanti 旗下产品/组件：Connect Secure, Policy Secure, and ZTA Gateways"
+PRD_2b716253ef,Policy Secure,Ivanti,3,Ivanti 旗下产品/组件：Policy Secure
+PRD_15bb9f8b67,Neurons for ZTA gateways,Ivanti,3,Ivanti 旗下产品/组件：Neurons for ZTA gateways
+PRD_95611e1865,Smart Licensing Utility,Cisco,1,Cisco 旗下产品/组件：Smart Licensing Utility
+PRD_dcc2b201b1,Cisco Smart License Utility,Cisco,1,Cisco 旗下产品/组件：Cisco Smart License Utility
+PRD_bcc2798805,cisco_smart_license_utility,Cisco,1,Cisco 旗下产品/组件：cisco_smart_license_utility
+PRD_c3505f4380,Chromium Mojo,Google,2,Google 旗下产品/组件：Chromium Mojo
+PRD_d1ef76b151,CMS and Experience Platform (XP),Sitecore,2,Sitecore 旗下产品/组件：CMS and Experience Platform (XP)
+PRD_974275b8e2,action-setup GitHub Action,reviewdog,1,reviewdog 旗下产品/组件：action-setup GitHub Action
+PRD_49059ca8e1,reviewdog,reviewdog,1,reviewdog 旗下产品/组件：reviewdog
+PRD_be00c2f9f9,Backup and Replication,NAKIVO,1,NAKIVO 旗下产品/组件：Backup and Replication
+PRD_94c8c05a6b,Backup & Replication Director,NAKIVO,1,NAKIVO 旗下产品/组件：Backup & Replication Director
+PRD_ca0ab3d966,IC-7100 IP Camera,Edimax,2,Edimax 旗下产品/组件：IC-7100 IP Camera
+PRD_4c2f1ad7d7,changed-files GitHub Action,tj-actions,1,tj-actions 旗下产品/组件：changed-files GitHub Action
+PRD_101dbd1ebd,changed-files,tj-actions,1,tj-actions 旗下产品/组件：changed-files
+PRD_da299a27cd,FortiOS and FortiProxy,Fortinet,4,Fortinet 旗下产品/组件：FortiOS and FortiProxy
+PRD_0e7e1a4ec5,Juniper Junos OS,Juniper,8,Juniper 旗下产品/组件：Juniper Junos OS
+PRD_9bbdee27c4,Windows Server 2008 R2 Service Pack 1,Microsoft,1,Microsoft 旗下产品/组件：Windows Server 2008 R2 Service Pack 1
+PRD_5bd46b0614,Windows Server 2008 R2 Service Pack 1 (Server Core installation),Microsoft,1,Microsoft 旗下产品/组件：Windows Server 2008 R2 Service Pack 1 (Server Core installation)
+PRD_5b7c56b86b,Endpoint Manager,Ivanti,9,Ivanti 旗下产品/组件：Endpoint Manager
+PRD_138e0008b1,Advantive VeraCore,Advantive,4,Advantive 旗下产品/组件：Advantive VeraCore
+PRD_1219a7f997,"ESXi, Workstation, and Fusion",VMware,1,"VMware 旗下产品/组件：ESXi, Workstation, and Fusion"
+PRD_5cf43ac7ff,VMware ESXi,VMware,5,VMware 旗下产品/组件：VMware ESXi
+PRD_7fddbc1313,ESXi and Workstation,VMware,1,VMware 旗下产品/组件：ESXi and Workstation
+PRD_a20367e9c2,Workstation,VMware,1,VMware 旗下产品/组件：Workstation
+PRD_a7ed165d49,Telco Cloud Platform,VMware,1,VMware 旗下产品/组件：Telco Cloud Platform
+PRD_01554b9b82,SIMATIC S7-1500 TM MFP - GNU/Linux subsystem,Siemens,1,Siemens 旗下产品/组件：SIMATIC S7-1500 TM MFP - GNU/Linux subsystem
+PRD_b979365322,WhatsUp Gold,Progress,4,Progress 旗下产品/组件：WhatsUp Gold
+PRD_63b4065d1a,whatsup_gold,Progress,1,Progress 旗下产品/组件：whatsup_gold
+PRD_50077569c7,Pentaho Business Analytics (BA) Server,Hitachi Vantara,2,Hitachi Vantara 旗下产品/组件：Pentaho Business Analytics (BA) Server
+PRD_1e8ec1d1e4,Small Business RV Series Routers,Cisco,1,Cisco 旗下产品/组件：Small Business RV Series Routers
+PRD_5660564233,Partner Center,Microsoft,1,Microsoft 旗下产品/组件：Partner Center
+PRD_625803940f,Microsoft Partner Center,Microsoft,1,Microsoft 旗下产品/组件：Microsoft Partner Center
+PRD_e55b840211,Agile Product Lifecycle Management (PLM),Oracle,2,Oracle 旗下产品/组件：Agile Product Lifecycle Management (PLM)
+PRD_3122086730,Agile PLM Framework,Oracle,1,Oracle 旗下产品/组件：Agile PLM Framework
+PRD_fd21ff0e82,agile_plm_framework,Oracle,1,Oracle 旗下产品/组件：agile_plm_framework
+PRD_29c5207101,Power Pages,Microsoft,1,Microsoft 旗下产品/组件：Power Pages
+PRD_f04a38b7b3,Microsoft Power Pages,Microsoft,1,Microsoft 旗下产品/组件：Microsoft Power Pages
+PRD_2671ac74a3,Cloud NGFW,Palo Alto Networks,14,Palo Alto Networks 旗下产品/组件：Cloud NGFW
+PRD_4b69332f37,Prisma Access,Palo Alto Networks,10,Palo Alto Networks 旗下产品/组件：Prisma Access
+PRD_a94690e8ab,SonicWall SonicOS,SonicWall,5,SonicWall 旗下产品/组件：SonicWall SonicOS
+PRD_2e7b9b0511,SIP Phones,Mitel,1,Mitel 旗下产品/组件：SIP Phones
+PRD_d641537597,6940_sip_firmware,mitel,1,mitel 旗下产品/组件：6940_sip_firmware
+PRD_e29aa573ca,6905_sip_firmware,mitel,1,mitel 旗下产品/组件：6905_sip_firmware
+PRD_cef6621a09,6910_sip_firmware,mitel,1,mitel 旗下产品/组件：6910_sip_firmware
+PRD_b77d9eb529,6915_sip_firmware,mitel,1,mitel 旗下产品/组件：6915_sip_firmware
+PRD_a39f9a4bfe,DSL CPE Devices,Zyxel,2,Zyxel 旗下产品/组件：DSL CPE Devices
+PRD_4dc3ea714d,VMG4325-B10A firmware,Zyxel,3,Zyxel 旗下产品/组件：VMG4325-B10A firmware
+PRD_34dd281742,Cityworks,Trimble,2,Trimble 旗下产品/组件：Cityworks
+PRD_ef23e582c0,Cityworks (with office companion),Trimble,1,Trimble 旗下产品/组件：Cityworks (with office companion)
+PRD_63f0058b05,XG Firewall,Sophos,1,Sophos 旗下产品/组件：XG Firewall
+PRD_5075baec93,CyberoamOS,Sophos,1,Sophos 旗下产品/组件：CyberoamOS
+PRD_6942d8633f,Office Outlook,Microsoft,1,Microsoft 旗下产品/组件：Office Outlook
+PRD_47e3e1fc94,Microsoft 365 Apps for Enterprise,Microsoft,2,Microsoft 旗下产品/组件：Microsoft 365 Apps for Enterprise
+PRD_7d2cc3dd6d,Microsoft Office 2016,Microsoft,1,Microsoft 旗下产品/组件：Microsoft Office 2016
+PRD_08961a1499,Microsoft Office 2019,Microsoft,3,Microsoft 旗下产品/组件：Microsoft Office 2019
+PRD_648d30f240,Microsoft Office LTSC 2021,Microsoft,3,Microsoft 旗下产品/组件：Microsoft Office LTSC 2021
+PRD_a8e913d81e,Dante Discovery,Audinate,1,Audinate 旗下产品/组件：Dante Discovery
+PRD_58f6b9e5e9,7-Zip,7-Zip,4,7-Zip 旗下产品/组件：7-Zip
+PRD_27d16effea,PRTG Network Monitor,Paessler,2,Paessler 旗下产品/组件：PRTG Network Monitor
+PRD_2c416fe3de,Microsoft .NET Framework 4.8,Microsoft,1,Microsoft 旗下产品/组件：Microsoft .NET Framework 4.8
+PRD_afbf5a6e90,Microsoft .NET Framework 3.5 AND 4.8,Microsoft,1,Microsoft 旗下产品/组件：Microsoft .NET Framework 3.5 AND 4.8
+PRD_024732b1dd,Microsoft .NET Framework 3.5 AND 4.7.2,Microsoft,1,Microsoft 旗下产品/组件：Microsoft .NET Framework 3.5 AND 4.7.2
+PRD_f6fe6c75ca,Microsoft .NET Framework 4.6.2/4.7/4.7.1/4.7.2,Microsoft,1,Microsoft 旗下产品/组件：Microsoft .NET Framework 4.6.2/4.7/4.7.1/4.7.2
+PRD_c3a1929d94,Apache OFBiz,Apache,6,Apache 旗下产品/组件：Apache OFBiz
+PRD_c352ea32fa,JQuery,JQuery,1,JQuery 旗下产品/组件：JQuery
+PRD_0f31c00891,Controllers,Aviatrix,1,Aviatrix 旗下产品/组件：Controllers
+PRD_3ea5523838,Controller,Aviatrix,1,Aviatrix 旗下产品/组件：Controller
+PRD_48eab85986,Qlik Sense,Qlik,3,Qlik 旗下产品/组件：Qlik Sense
+PRD_26f9ee5be3,Privileged Remote Access (PRA) and Remote Support (RS),BeyondTrust,2,BeyondTrust 旗下产品/组件：Privileged Remote Access (PRA) and Remote Support (RS)
+PRD_8c5ecf4dd0,Remote Support(RS) & Privileged Remote Access(PRA),BeyondTrust,1,BeyondTrust 旗下产品/组件：Remote Support(RS) & Privileged Remote Access(PRA)
+PRD_b6ff689d1d,Acclaim Systems USAHERDS,Acclaim Systems,1,Acclaim Systems 旗下产品/组件：Acclaim Systems USAHERDS
+PRD_ad2b643443,Privileged Remote Access,BeyondTrust,2,BeyondTrust 旗下产品/组件：Privileged Remote Access
+PRD_a700077ffa,RLC-410W IP Camera,Reolink,1,Reolink 旗下产品/组件：RLC-410W IP Camera
+PRD_145c540a02,Multiple IP Cameras,Reolink,1,Reolink 旗下产品/组件：Multiple IP Cameras
+PRD_360ac4ab46,NVRmini2 Devices,NUUO,1,NUUO 旗下产品/组件：NVRmini2 Devices
+PRD_7af47aabf0,NVRmini Devices,NUUO,1,NUUO 旗下产品/组件：NVRmini Devices
+PRD_26d84a5c55,Multiple Products,Cleo,2,Cleo 旗下产品/组件：Multiple Products
+PRD_0fd44c8b4e,CyberPanel,CyberPersons,2,CyberPersons 旗下产品/组件：CyberPanel
+PRD_5ff5f62d2a,cyberpanel,cyberpanel,2,cyberpanel 旗下产品/组件：cyberpanel
+PRD_51f6ed0f81,ATP series firmware,Zyxel,2,Zyxel 旗下产品/组件：ATP series firmware
+PRD_a2191e4072,USG FLEX series firmware,Zyxel,2,Zyxel 旗下产品/组件：USG FLEX series firmware
+PRD_dc11a79c93,USG FLEX 50(W) series firmware,Zyxel,2,Zyxel 旗下产品/组件：USG FLEX 50(W) series firmware
+PRD_5395c4e770,USG20(W)-VPN series firmware,Zyxel,2,Zyxel 旗下产品/组件：USG20(W)-VPN series firmware
+PRD_8493505132,ProjectSend,ProjectSend,2,ProjectSend 旗下产品/组件：ProjectSend
+PRD_7ea1d82732,North Grid Proself,North Grid,1,North Grid 旗下产品/组件：North Grid Proself
+PRD_959b35ff6d,AG/vxAG ArrayOS,Array Networks,1,Array Networks 旗下产品/组件：AG/vxAG ArrayOS
+PRD_33148ecbbc,Oracle Agile PLM Framework,Oracle,1,Oracle 旗下产品/组件：Oracle Agile PLM Framework
+PRD_b6d906af62,vCenter Server,VMware,9,VMware 旗下产品/组件：vCenter Server
+PRD_6b74c003a8,vmware_center_server,Broadcom,1,Broadcom 旗下产品/组件：vmware_center_server
+PRD_4a81ded968,vmware_cloud_foundation,Broadcom,2,Broadcom 旗下产品/组件：vmware_cloud_foundation
+PRD_b7761518d9,vmware_vcenter_server,Broadcom,1,Broadcom 旗下产品/组件：vmware_vcenter_server
+PRD_5ccd263f85,paloaltonetworks pan-os,paloaltonetworks,2,paloaltonetworks 旗下产品/组件：paloaltonetworks pan-os
+PRD_22394a5bd7,Kemp LoadMaster,Progress,1,Progress 旗下产品/组件：Kemp LoadMaster
+PRD_6105ea5a1a,loadmaster,kemptechnologies,1,kemptechnologies 旗下产品/组件：loadmaster
+PRD_adf312695e,Expedition,Palo Alto Networks,9,Palo Alto Networks 旗下产品/组件：Expedition
+PRD_5e343ccfd3,Jira Server and Data Center,Atlassian,2,Atlassian 旗下产品/组件：Jira Server and Data Center
+PRD_fb713b7bff,Adaptive Security Appliance (ASA),Cisco,4,Cisco 旗下产品/组件：Adaptive Security Appliance (ASA)
+PRD_75439e8dcb,Windows Server 2019,Microsoft,11,Microsoft 旗下产品/组件：Windows Server 2019
+PRD_29e5684849,Nostromo nhttpd,Nostromo,1,Nostromo 旗下产品/组件：Nostromo nhttpd
+PRD_8ba9eb21cd,expedition,paloaltonetworks,1,paloaltonetworks 旗下产品/组件：expedition
+PRD_978fcb3e8f,PT30X-SDI/NDI Cameras,PTZOptics,2,PTZOptics 旗下产品/组件：PT30X-SDI/NDI Cameras
+PRD_17ed28a08b,PT30X-SDI,PTZOptics,2,PTZOptics 旗下产品/组件：PT30X-SDI
+PRD_2c4dafd049,PT30X-NDI,PTZOptics,2,PTZOptics 旗下产品/组件：PT30X-NDI
+PRD_df8e61e5ae,pt30x-sdi_firmware,ptzoptics,2,ptzoptics 旗下产品/组件：pt30x-sdi_firmware
+PRD_bebb2f029f,pt30x-ndi-xx-g2_firmware,ptzoptics,1,ptzoptics 旗下产品/组件：pt30x-ndi-xx-g2_firmware
+PRD_e5822e6fba,pt30x-ndi_firmware,ptzoptics,1,ptzoptics 旗下产品/组件：pt30x-ndi_firmware
+PRD_f7242aa5fc,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),Cisco,6,Cisco 旗下产品/组件：Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)
+PRD_bf3a294f9e,Cisco Adaptive Security Appliance (ASA) Software,Cisco,3,Cisco 旗下产品/组件：Cisco Adaptive Security Appliance (ASA) Software
+PRD_16960e422e,Cisco Firepower Threat Defense Software,Cisco,3,Cisco 旗下产品/组件：Cisco Firepower Threat Defense Software
+PRD_bd15027726,adaptive_security_appliance_software,Cisco,1,Cisco 旗下产品/组件：adaptive_security_appliance_software
+PRD_46ee8b131f,firepower_threat_defense_software,Cisco,3,Cisco 旗下产品/组件：firepower_threat_defense_software
+PRD_0ae7a08cd8,FortiManager,Fortinet,2,Fortinet 旗下产品/组件：FortiManager
+PRD_0fcaff6484,ScienceLogic SL1,ScienceLogic,2,ScienceLogic 旗下产品/组件：ScienceLogic SL1
+PRD_43eb9578ab,Backup & Replication,Veeam,4,Veeam 旗下产品/组件：Backup & Replication
+PRD_f6a15a8f48,Backup and Recovery,Veeam,1,Veeam 旗下产品/组件：Backup and Recovery
+PRD_f5f0aef626,backup_\&_replication,veeam,1,veeam 旗下产品/组件：backup_\&_replication
+PRD_46269d1dd4,webhelpdesk,SolarWinds,2,SolarWinds 旗下产品/组件：webhelpdesk
+PRD_5f23691e40,Mozilla Firefox,Mozilla,60,Mozilla 旗下产品/组件：Mozilla Firefox
+PRD_cefc987fdb,Firefox ESR,Mozilla,1,Mozilla 旗下产品/组件：Firefox ESR
+PRD_d7eb0b8318,Thunderbird,Mozilla,47,Mozilla 旗下产品/组件：Thunderbird
+PRD_d8ce360472,firefox_esr,Mozilla,1,Mozilla 旗下产品/组件：firefox_esr
+PRD_196eb5b412,Cloud Services Appliance (CSA),Ivanti,3,Ivanti 旗下产品/组件：Cloud Services Appliance (CSA)
+PRD_7699fd234e,CSA (Cloud Services Appliance),Ivanti,4,Ivanti 旗下产品/组件：CSA (Cloud Services Appliance)
+PRD_ed0306762d,endpoint_manager_cloud_services_appliance,Ivanti,3,Ivanti 旗下产品/组件：endpoint_manager_cloud_services_appliance
+PRD_98eeec1955,fastconnect_6700_firmware,Qualcomm,1,Qualcomm 旗下产品/组件：fastconnect_6700_firmware
+PRD_53205aadce,fastconnect_6800_firmware,Qualcomm,1,Qualcomm 旗下产品/组件：fastconnect_6800_firmware
+PRD_d6f1235b20,fastconnect_6900_firmware,Qualcomm,1,Qualcomm 旗下产品/组件：fastconnect_6900_firmware
+PRD_af651bd103,Ivanti EPM,Ivanti,1,Ivanti 旗下产品/组件：Ivanti EPM
+PRD_d0386a6644,endpoint_manager,Ivanti,1,Ivanti 旗下产品/组件：endpoint_manager
+PRD_48f3012c19,Commerce Cloud,SAP,1,SAP 旗下产品/组件：Commerce Cloud
+PRD_3bcb0c2a51,Multiple Vigor Routers,DrayTek,2,DrayTek 旗下产品/组件：Multiple Vigor Routers
+PRD_c644c05f40,DIR-820 Router,D-Link,1,D-Link 旗下产品/组件：DIR-820 Router
+PRD_f00617dc9f,Virtual Traffic Manager,Ivanti,1,Ivanti 旗下产品/组件：Virtual Traffic Manager
+PRD_e2db424679,Ivanti vTM,Ivanti,1,Ivanti 旗下产品/组件：Ivanti vTM
+PRD_0428b0fd32,virtual_traffic_manager,Ivanti,1,Ivanti 旗下产品/组件：virtual_traffic_manager
+PRD_f7ea18fcf9,ADF Faces,Oracle,1,Oracle 旗下产品/组件：ADF Faces
+PRD_5e6a2949e5,HugeGraph-Server,Apache,2,Apache 旗下产品/组件：HugeGraph-Server
+PRD_859bab9015,Apache HugeGraph-Server,Apache,1,Apache 旗下产品/组件：Apache HugeGraph-Server
+PRD_296d40be84,Flash Player,Adobe,33,Adobe 旗下产品/组件：Flash Player
+PRD_54553f328c,whatsupgold,Progress,1,Progress 旗下产品/组件：whatsupgold
+PRD_d6983ac6cb,Cloud Services Appliance,Ivanti,1,Ivanti 旗下产品/组件：Cloud Services Appliance
+PRD_5139599904,Publisher,Microsoft,1,Microsoft 旗下产品/组件：Publisher
+PRD_c82b5e3e36,Microsoft Publisher 2016,Microsoft,1,Microsoft 旗下产品/组件：Microsoft Publisher 2016
+PRD_a33e1d76bc,ImageMagick,ImageMagick,3,ImageMagick 旗下产品/组件：ImageMagick
+PRD_6924a88b16,WPS Office,Kingsoft,2,Kingsoft 旗下产品/组件：WPS Office
+PRD_d173557d8f,wps_office,kingsoft,1,kingsoft 旗下产品/组件：wps_office
+PRD_21c72e88a4,VigorConnect,DrayTek,2,DrayTek 旗下产品/组件：VigorConnect
+PRD_1d32eeb19a,Versa Director,Versa,2,Versa 旗下产品/组件：Versa Director
+PRD_97d583b321,versa_director,versa-networks,1,versa-networks 旗下产品/组件：versa_director
+PRD_a63e173648,IP Camera Firmware,Dahua,2,Dahua 旗下产品/组件：IP Camera Firmware
+PRD_db77f5c749,Jenkins Command Line Interface (CLI),Jenkins,1,Jenkins 旗下产品/组件：Jenkins Command Line Interface (CLI)
+PRD_b8ef880723,Windows Server 2019 (Server Core installation),Microsoft,9,Microsoft 旗下产品/组件：Windows Server 2019 (Server Core installation)
+PRD_eb678fb909,Windows Server 2022,Microsoft,8,Microsoft 旗下产品/组件：Windows Server 2022
+PRD_560a1531bc,Microsoft Project,Microsoft,1,Microsoft 旗下产品/组件：Microsoft Project
+PRD_3720b4a76e,Microsoft Project 2016,Microsoft,1,Microsoft 旗下产品/组件：Microsoft Project 2016
+PRD_c6dbea1656,Android Kernel,Android,5,Android 旗下产品/组件：Android Kernel
+PRD_6d3c3f530f,cloud_foundation,VMware,1,VMware 旗下产品/组件：cloud_foundation
+PRD_76311a55a7,Cyber Infrastructure (ACI),Acronis,1,Acronis 旗下产品/组件：Cyber Infrastructure (ACI)
+PRD_95847c3c5d,"Utah, Vancouver, and Washington DC Now Platform",ServiceNow,2,"ServiceNow 旗下产品/组件：Utah, Vancouver, and Washington DC Now Platform"
+PRD_38db186d2b,Now Platform,ServiceNow,2,ServiceNow 旗下产品/组件：Now Platform
+PRD_adfd1c3ab5,servicenow,servicenow,2,servicenow 旗下产品/组件：servicenow
+PRD_a574670610,Twilio Authy,Twilio,1,Twilio 旗下产品/组件：Twilio Authy
+PRD_d3103327cd,authy_2-factor_authentication,twilio,1,twilio 旗下产品/组件：authy_2-factor_authentication
+PRD_8845cdcb9b,Commerce and Magento Open Source,Adobe,2,Adobe 旗下产品/组件：Commerce and Magento Open Source
+PRD_4521bf1181,HTTP File Server,Rejetto,2,Rejetto 旗下产品/组件：HTTP File Server
+PRD_c8c0de30e4,http_file_server,rejetto,1,rejetto 旗下产品/组件：http_file_server
+PRD_bda9381a33,Windows 11 version 21H2,Microsoft,3,Microsoft 旗下产品/组件：Windows 11 version 21H2
+PRD_ede291936f,Windows 11 Version 23H2,Microsoft,1,Microsoft 旗下产品/组件：Windows 11 Version 23H2
+PRD_27f7192963,Cisco NX-OS,Cisco,2,Cisco 旗下产品/组件：Cisco NX-OS
+PRD_50f2a75064,Cisco NX-OS Software,Cisco,1,Cisco 旗下产品/组件：Cisco NX-OS Software
+PRD_e95a98a514,OSGeo JAI-EXT,OSGeo,1,OSGeo 旗下产品/组件：OSGeo JAI-EXT
+PRD_05bd38c64d,Telerik Report Server,Progress,3,Progress 旗下产品/组件：Telerik Report Server
+PRD_d0374c15d7,telerik_report_server,progress_software,1,progress_software 旗下产品/组件：telerik_report_server
+PRD_2dcffeb02a,Android Pixel,Android,4,Android 旗下产品/组件：Android Pixel
+PRD_193955fc47,php_group php,php_group,1,php_group 旗下产品/组件：php_group php
+PRD_5d519cfb10,Mali GPU Kernel Driver,Arm,2,Arm 旗下产品/组件：Mali GPU Kernel Driver
+PRD_914dcb170e,Bifrost GPU Kernel Driver,Arm Ltd,2,Arm Ltd 旗下产品/组件：Bifrost GPU Kernel Driver
+PRD_22ce9f9814,Valhall GPU Kernel Driver,Arm Ltd,5,Arm Ltd 旗下产品/组件：Valhall GPU Kernel Driver
+PRD_f3e6858c8b,bifrost_gpu_kernel_driver,arm,1,arm 旗下产品/组件：bifrost_gpu_kernel_driver
+PRD_cc5c7ff96d,valhall_gpu_kernel_driver,arm,1,arm 旗下产品/组件：valhall_gpu_kernel_driver
+PRD_387b4683d3,linux_kernel,Linux,1,Linux 旗下产品/组件：linux_kernel
+PRD_fd00358ae0,Quantum Security Gateways,Check Point,1,Check Point 旗下产品/组件：Quantum Security Gateways
+PRD_d4dce66d24,"Check Point Quantum Gateway, Spark Gateway and CloudGuard Network",checkpoint,1,"checkpoint 旗下产品/组件：Check Point Quantum Gateway, Spark Gateway and CloudGuard Network"
+PRD_13dcef7cca,quantum_security_gateway_firmware,checkpoint,1,checkpoint 旗下产品/组件：quantum_security_gateway_firmware
+PRD_603b37f922,cloudguard_network,checkpoint,1,checkpoint 旗下产品/组件：cloudguard_network
+PRD_d205d9639f,quantum_spark_appliances,checkpoint,1,checkpoint 旗下产品/组件：quantum_spark_appliances
+PRD_e82f22e54a,Justice AV Solutions Viewer,Justice AV Solutions,2,Justice AV Solutions 旗下产品/组件：Justice AV Solutions Viewer
+PRD_098ec43236,javs viewer,javs,1,javs 旗下产品/组件：javs viewer
+PRD_0c473b0742,Apache Flink,Apache,1,Apache 旗下产品/组件：Apache Flink
+PRD_8341ba4e0f,Mirth Connect,NextGen Healthcare,1,NextGen Healthcare 旗下产品/组件：Mirth Connect
+PRD_676fbed4e0,DIR-605 Router,D-Link,1,D-Link 旗下产品/组件：DIR-605 Router
+PRD_bb3aec3e0d,DIR-600 Router,D-Link,1,D-Link 旗下产品/组件：DIR-600 Router
+PRD_9e657033de,DWM Core Library,Microsoft,1,Microsoft 旗下产品/组件：DWM Core Library
+PRD_d1c9d33cd5,fedoraproject fedora,fedoraproject,1,fedoraproject 旗下产品/组件：fedoraproject fedora
+PRD_fb14707ca1,GitLab CE/EE,GitLab,1,GitLab 旗下产品/组件：GitLab CE/EE
+PRD_4f0d91a876,SmartScreen Prompt,Microsoft,1,Microsoft 旗下产品/组件：SmartScreen Prompt
+PRD_9ad3d75b44,Cisco asa,Cisco,2,Cisco 旗下产品/组件：Cisco asa
+PRD_8b38ee44a8,Multiple NAS Devices,D-Link,2,D-Link 旗下产品/组件：Multiple NAS Devices
+PRD_3e01a01c1d,D-Link DNS-320L,D-Link,2,D-Link 旗下产品/组件：D-Link DNS-320L
+PRD_032d00ff73,D-Link DNS-325,D-Link,2,D-Link 旗下产品/组件：D-Link DNS-325
+PRD_4d9f05389d,D-Link DNS-327L,D-Link,2,D-Link 旗下产品/组件：D-Link DNS-327L
+PRD_992555df6a,D-Link DNS-340L,D-Link,2,D-Link 旗下产品/组件：D-Link DNS-340L
+PRD_0ede53923d,Linear eMerge E3-Series,Nice,1,Nice 旗下产品/组件：Linear eMerge E3-Series
+PRD_4065dee5ab,Endpoint Manager Cloud Service Appliance (EPM CSA),Ivanti,1,Ivanti 旗下产品/组件：Endpoint Manager Cloud Service Appliance (EPM CSA)
+PRD_8c1d26ab10,Sunhillo SureLine,Sunhillo,1,Sunhillo 旗下产品/组件：Sunhillo SureLine
+PRD_d380f960e6,Streaming Service,Microsoft,1,Microsoft 旗下产品/组件：Streaming Service
+PRD_4c646a105c,Microsoft Exchange Server 2016 Cumulative Update 23,Microsoft,1,Microsoft 旗下产品/组件：Microsoft Exchange Server 2016 Cumulative Update 23
+PRD_4c9440cc4d,Microsoft Exchange Server 2019 Cumulative Update 13,Microsoft,1,Microsoft 旗下产品/组件：Microsoft Exchange Server 2019 Cumulative Update 13
+PRD_9e3939b667,Microsoft Exchange Server 2019 Cumulative Update 14,Microsoft,1,Microsoft 旗下产品/组件：Microsoft Exchange Server 2019 Cumulative Update 14
+PRD_df4276d6f3,"Connect Secure, Policy Secure, and Neurons",Ivanti,1,"Ivanti 旗下产品/组件：Connect Secure, Policy Secure, and Neurons"
+PRD_c21cf09148,Ivanti ICS,Ivanti,2,Ivanti 旗下产品/组件：Ivanti ICS
+PRD_dba27737a3,Ivanti IPS,Ivanti,2,Ivanti 旗下产品/组件：Ivanti IPS
+PRD_d0d62f5420,connect_secure,Ivanti,1,Ivanti 旗下产品/组件：connect_secure
+PRD_813ff9c4a0,policy_secure,Ivanti,1,Ivanti 旗下产品/组件：policy_secure
+PRD_b1f6316222,Confluence Data Center and Server,Atlassian,3,Atlassian 旗下产品/组件：Confluence Data Center and Server
+PRD_2c9c683a03,Endpoint Manager Mobile (EPMM) and MobileIron Core,Ivanti,1,Ivanti 旗下产品/组件：Endpoint Manager Mobile (EPMM) and MobileIron Core
+PRD_f1bbf537a3,Laravel Framework,Laravel,1,Laravel 旗下产品/组件：Laravel Framework
+PRD_61bd8c4e6a,Connect Secure and Policy Secure,Ivanti,2,Ivanti 旗下产品/组件：Connect Secure and Policy Secure
+PRD_f5260d1cf6,Joomla!,Joomla!,1,Joomla! 旗下产品/组件：Joomla!
+PRD_81c64142a2,DSL-2750B Devices,D-Link,1,D-Link 旗下产品/组件：DSL-2750B Devices
+PRD_cc19942f41,Apache Superset,Apache,1,Apache 旗下产品/组件：Apache Superset
+PRD_248250baea,Spreadsheet::ParseExcel,Spreadsheet::ParseExcel,1,Spreadsheet::ParseExcel 旗下产品/组件：Spreadsheet::ParseExcel
+PRD_2feeabd13a,Chromium WebRTC,Google,1,Google 旗下产品/组件：Chromium WebRTC
+PRD_e4674121a7,"AE1021, AE1021PE",FXC,1,"FXC 旗下产品/组件：AE1021, AE1021PE"
+PRD_75fd5a82f9,VioStor NVR,QNAP,1,QNAP 旗下产品/组件：VioStor NVR
+PRD_ef851bf789,Vision PLC and HMI,Unitronics,1,Unitronics 旗下产品/组件：Vision PLC and HMI
+PRD_3070c579f0,Chromium Skia,Google,2,Google 旗下产品/组件：Chromium Skia
+PRD_17af1e8dd0,ownCloud graphapi,ownCloud,1,ownCloud 旗下产品/组件：ownCloud graphapi
+PRD_3de885461a,GNU C Library,GNU,1,GNU 旗下产品/组件：GNU C Library
+PRD_23b9eaf537,Web Appliance,Sophos,1,Sophos 旗下产品/组件：Web Appliance
+PRD_1663eebc17,SysAid Server,SysAid,1,SysAid 旗下产品/组件：SysAid Server
+PRD_a8a8fa2911,Service Location Protocol (SLP),IETF,1,IETF 旗下产品/组件：Service Location Protocol (SLP)
+PRD_3e62e7d95a,BIG-IP Configuration Utility,F5,2,F5 旗下产品/组件：BIG-IP Configuration Utility
+PRD_ae1c0de7dc,Cisco IOS XE Web UI,Cisco,1,Cisco 旗下产品/组件：Cisco IOS XE Web UI
+PRD_03b4e60265,IOS XE Web UI,Cisco,1,Cisco 旗下产品/组件：IOS XE Web UI
+PRD_87876f20b3,Skype for Business,Microsoft,1,Microsoft 旗下产品/组件：Skype for Business
+PRD_36c66e77dc,Microsoft WordPad,Microsoft,1,Microsoft 旗下产品/组件：Microsoft WordPad
+PRD_52bd963b88,IETF HTTP/2,IETF,1,IETF 旗下产品/组件：IETF HTTP/2
+PRD_bec0303278,WS_FTP Server,Progress,1,Progress 旗下产品/组件：WS_FTP Server
+PRD_ce1cd325b7,Windows CNG Key Isolation Service,Microsoft,1,Microsoft 旗下产品/组件：Windows CNG Key Isolation Service
+PRD_f100ee0f43,Chromium libvpx,Google,1,Google 旗下产品/组件：Chromium libvpx
+PRD_1002a3d5e5,JBoss RichFaces Framework,Red Hat,1,Red Hat 旗下产品/组件：JBoss RichFaces Framework
+PRD_902e24f8bb,Apex One and Worry-Free Business Security,Trend Micro,1,Trend Micro 旗下产品/组件：Apex One and Worry-Free Business Security
+PRD_3714ae46b4,MinIO,MinIO,2,MinIO 旗下产品/组件：MinIO
+PRD_b1fe6967d3,Realtek SDK,Realtek,1,Realtek 旗下产品/组件：Realtek SDK
+PRD_888caa12a9,EMG2926 Routers,Zyxel,1,Zyxel 旗下产品/组件：EMG2926 Routers
+PRD_80da6473ba,Laravel Ignition,Laravel,1,Laravel 旗下产品/组件：Laravel Ignition
+PRD_ba07f27a8d,Adaptive Security Appliance and Firepower Threat Defense,Cisco,1,Cisco 旗下产品/组件：Adaptive Security Appliance and Firepower Threat Defense
+PRD_21afea72a5,Chromium WebP,Google,1,Google 旗下产品/组件：Chromium WebP
+PRD_1c56b919f2,Microsoft Word,Microsoft,4,Microsoft 旗下产品/组件：Microsoft Word
+PRD_0f8e223aa5,Streaming Service Proxy,Microsoft,1,Microsoft 旗下产品/组件：Streaming Service Proxy
+PRD_0b5ee10b60,"iOS, iPadOS, and watchOS",Apple,4,"Apple 旗下产品/组件：iOS, iPadOS, and watchOS"
+PRD_fb2ada5df7,Apache RocketMQ,Apache,1,Apache 旗下产品/组件：Apache RocketMQ
+PRD_6ad9c87534,Ignite Realtime Openfire,Ignite Realtime,1,Ignite Realtime 旗下产品/组件：Ignite Realtime Openfire
+PRD_26d726bd14,Content Collaboration,Citrix,1,Citrix 旗下产品/组件：Content Collaboration
+PRD_db60c013e4,.NET Core and Visual Studio,Microsoft,1,Microsoft 旗下产品/组件：.NET Core and Visual Studio
+PRD_e059404d5c,P660HN-T1A Routers,Zyxel,1,Zyxel 旗下产品/组件：P660HN-T1A Routers
+PRD_7f8bdca0bb,SolarView Compact,SolarView,1,SolarView 旗下产品/组件：SolarView Compact
+PRD_6fa6bfe7b9,Microsoft Outlook,Microsoft,1,Microsoft 旗下产品/组件：Microsoft Outlook
+PRD_32034f8aad,Netwrix Auditor,Netwrix,1,Netwrix 旗下产品/组件：Netwrix Auditor
+PRD_15531bea8f,Mali Graphics Processing Unit (GPU),Arm,6,Arm 旗下产品/组件：Mali Graphics Processing Unit (GPU)
+PRD_293c486749,DWL-2600AP Access Point,D-Link,1,D-Link 旗下产品/组件：DWL-2600AP Access Point
+PRD_0ddba2172e,Multiple Network-Attached Storage (NAS) Devices,Zyxel,2,Zyxel 旗下产品/组件：Multiple Network-Attached Storage (NAS) Devices
+PRD_5584b8e10a,Aria Operations for Networks,VMware,1,VMware 旗下产品/组件：Aria Operations for Networks
+PRD_79c299ea7d,"Firefox, Firefox ESR, and Thunderbird",Mozilla,1,"Mozilla 旗下产品/组件：Firefox, Firefox ESR, and Thunderbird"
+PRD_ae32104c31,Microsoft Win32k,Microsoft,25,Microsoft 旗下产品/组件：Microsoft Win32k
+PRD_5c1f0a17c8,FortiOS and FortiProxy SSL-VPN,Fortinet,1,Fortinet 旗下产品/组件：FortiOS and FortiProxy SSL-VPN
+PRD_cb3e80733d,MOVEit Transfer,Progress,2,Progress 旗下产品/组件：MOVEit Transfer
+PRD_ae589c56e5,Email Security Gateway (ESG) Appliance,Barracuda Networks,1,Barracuda Networks 旗下产品/组件：Email Security Gateway (ESG) Appliance
+PRD_fa0bc0994f,"IOS, IOS XR, and IOS XE",Cisco,1,"Cisco 旗下产品/组件：IOS, IOS XR, and IOS XE"
+PRD_3ec6ddf110,Multiple Products,Ruckus Wireless,1,Ruckus Wireless 旗下产品/组件：Multiple Products
+PRD_4fcd0f72ea,Red Hat Polkit,Red Hat,2,Red Hat 旗下产品/组件：Red Hat Polkit
+PRD_038d3ee50d,Jenkins User Interface (UI),Jenkins,1,Jenkins 旗下产品/组件：Jenkins User Interface (UI)
+PRD_2eab0de947,Java SE and JRockit,Oracle,1,Oracle 旗下产品/组件：Java SE and JRockit
+PRD_17f14aaf75,Archer AX21,TP-Link,1,TP-Link 旗下产品/组件：Archer AX21
+PRD_5c24105bf0,Apache Log4j2,Apache,2,Apache 旗下产品/组件：Apache Log4j2
+PRD_2fd5fcf6a3,PaperCut MF/NG,PaperCut,1,PaperCut 旗下产品/组件：PaperCut MF/NG
+PRD_f35e3b3da8,IOS and IOS XE Software,Cisco,14,Cisco 旗下产品/组件：IOS and IOS XE Software
+PRD_5cdfbe73e1,Novi Survey,Novi Survey,1,Novi Survey 旗下产品/组件：Novi Survey
+PRD_ff441edcc4,Backup Exec Agent,Veritas,3,Veritas 旗下产品/组件：Backup Exec Agent
+PRD_5307bf80e7,Samba,Samba,1,Samba 旗下产品/组件：Samba
+PRD_7d8a27da25,Cobalt Strike,Fortra,2,Fortra 旗下产品/组件：Cobalt Strike
+PRD_2a6f2a2dba,Chromium Network Service,Google,1,Google 旗下产品/组件：Chromium Network Service
+PRD_836125e20b,XStream,XStream,1,XStream 旗下产品/组件：XStream
+PRD_ea8f5b4733,ManageEngine,Zoho,6,Zoho 旗下产品/组件：ManageEngine
+PRD_d5a4fb81b2,Apache Spark,Apache,1,Apache 旗下产品/组件：Apache Spark
+PRD_3c90de2f2b,Teclib GLPI,Teclib,1,Teclib 旗下产品/组件：Teclib GLPI
+PRD_83b38b187c,AuUploader,ZK Framework,1,ZK Framework 旗下产品/组件：AuUploader
+PRD_fd9a111e6c,MiVoice Connect,Mitel,3,Mitel 旗下产品/组件：MiVoice Connect
+PRD_ffdc7b677d,Cacti,Cacti,1,Cacti 旗下产品/组件：Cacti
+PRD_d8243fef73,Ethernet Diagnostics Driver for Windows,Intel,1,Intel 旗下产品/组件：Ethernet Diagnostics Driver for Windows
+PRD_d3f46a9118,TerraMaster OS,TerraMaster,1,TerraMaster 旗下产品/组件：TerraMaster OS
+PRD_ffb6d9bb7c,Multiple Products,SugarCRM,1,SugarCRM 旗下产品/组件：Multiple Products
+PRD_11de06341f,User Interface (UI) for ASP.NET AJAX,Telerik,2,Telerik 旗下产品/组件：User Interface (UI) for ASP.NET AJAX
+PRD_bd581bb1af,JasperReports,TIBCO,2,TIBCO 旗下产品/组件：JasperReports
+PRD_4acbac911c,Apple iOS,Apple,8,Apple 旗下产品/组件：Apple iOS
+PRD_711f4770a2,Application Delivery Controller (ADC) and Gateway,Citrix,1,Citrix 旗下产品/组件：Application Delivery Controller (ADC) and Gateway
+PRD_acfed8ddd1,Chromium GPU,Google,1,Google 旗下产品/组件：Chromium GPU
+PRD_e2597bbb09,AnyConnect Secure,Cisco,2,Cisco 旗下产品/组件：AnyConnect Secure
+PRD_40b41fd3ab,Multiple Products,GIGABYTE,4,GIGABYTE 旗下产品/组件：Multiple Products
+PRD_a12b54302b,Windows COM+ Event System Service,Microsoft,1,Microsoft 旗下产品/组件：Windows COM+ Event System Service
+PRD_93803fcf67,Bitbucket Server and Data Center,Atlassian,1,Atlassian 旗下产品/组件：Bitbucket Server and Data Center
+PRD_1c65f34604,Sophos Firewall,Sophos,2,Sophos 旗下产品/组件：Sophos Firewall
+PRD_bcefb37be0,Apex One and Apex One as a Service,Trend Micro,1,Trend Micro 旗下产品/组件：Apex One and Apex One as a Service
+PRD_f09154689b,ACDB Audio Driver,Code Aurora,1,Code Aurora 旗下产品/组件：ACDB Audio Driver
+PRD_71aaf37ac9,Photo Station,QNAP,4,QNAP 旗下产品/组件：Photo Station
+PRD_3e9cc37976,D-Link DIR-820L,D-Link,1,D-Link 旗下产品/组件：D-Link DIR-820L
+PRD_37146cbd34,Multiple Routers,D-Link,3,D-Link 旗下产品/组件：Multiple Routers
+PRD_2b201df05a,FortiOS and FortiADC,Fortinet,1,Fortinet 旗下产品/组件：FortiOS and FortiADC
+PRD_ffeb146e49,Multiple Devices,NETGEAR,2,NETGEAR 旗下产品/组件：Multiple Devices
+PRD_6d7dfb9e3b,DIR-300 Router,D-Link,1,D-Link 旗下产品/组件：DIR-300 Router
+PRD_cc776c59b6,Android OS,Android,1,Android 旗下产品/组件：Android OS
+PRD_0273211726,dotCMS,dotCMS,2,dotCMS 旗下产品/组件：dotCMS
+PRD_2d13d2ab6c,Apache CouchDB,Apache,1,Apache 旗下产品/组件：Apache CouchDB
+PRD_826f5d9f93,Apache APISIX,Apache,1,Apache 旗下产品/组件：Apache APISIX
+PRD_ae8f244fee,Spring Cloud,VMware,1,VMware 旗下产品/组件：Spring Cloud
+PRD_0d589e9e30,WebRTC,WebRTC,1,WebRTC 旗下产品/组件：WebRTC
+PRD_163d6baf9b,DOPSoft 2,Delta Electronics,1,Delta Electronics 旗下产品/组件：DOPSoft 2
+PRD_adba276139,"iOS, macOS, watchOS",Apple,1,"Apple 旗下产品/组件：iOS, macOS, watchOS"
+PRD_35cc6862d7,Archive_Tar,PEAR,2,PEAR 旗下产品/组件：Archive_Tar
+PRD_fc33b54782,Multiple Products,SAP,1,SAP 旗下产品/组件：Multiple Products
+PRD_e3afac911c,iOS and macOS,Apple,4,Apple 旗下产品/组件：iOS and macOS
+PRD_7065165fcc,Chromium Intents,Google,2,Google 旗下产品/组件：Chromium Intents
+PRD_f9dc6c1e90,Active Directory,Microsoft,3,Microsoft 旗下产品/组件：Active Directory
+PRD_49508ef068,RARLAB UnRAR,RARLAB,1,RARLAB 旗下产品/组件：RARLAB UnRAR
+PRD_13a59bef3e,Confluence,Atlassian,1,Atlassian 旗下产品/组件：Confluence
+PRD_22129598ea,Chromium PopupBlocker,Google,1,Google 旗下产品/组件：Chromium PopupBlocker
+PRD_a3ee55e6ed,QNAP QTS,QNAP,1,QNAP 旗下产品/组件：QNAP QTS
+PRD_e369cbec9f,RV Series Routers,Cisco,1,Cisco 旗下产品/组件：RV Series Routers
+PRD_973dfcde33,XML Core Services,Microsoft,2,Microsoft 旗下产品/组件：XML Core Services
+PRD_aea0d3ddf2,Reader and Acrobat,Adobe,8,Adobe 旗下产品/组件：Reader and Acrobat
+PRD_119685b919,PowerPoint,Microsoft,2,Microsoft 旗下产品/组件：PowerPoint
+PRD_96913a2700,"Acrobat and Reader, Flash Player",Adobe,1,"Adobe 旗下产品/组件：Acrobat and Reader, Flash Player"
+PRD_ee909ef006,Confluence Server/Data Center,Atlassian,1,Atlassian 旗下产品/组件：Confluence Server/Data Center
+PRD_d2a12f3007,Oracle Solaris,Oracle,1,Oracle 旗下产品/组件：Oracle Solaris
+PRD_0bd4452ad5,Flash Player and AIR,Adobe,2,Adobe 旗下产品/组件：Flash Player and AIR
+PRD_b5761fcb67,Silverlight,Microsoft,3,Microsoft 旗下产品/组件：Silverlight
+PRD_ab05599471,Input Method Editor (IME) Japanese,Microsoft,1,Microsoft 旗下产品/组件：Input Method Editor (IME) Japanese
+PRD_b1fcb19a90,InfoSphere BigInsights,IBM,1,IBM 旗下产品/组件：InfoSphere BigInsights
+PRD_56a9f5c0a3,Java Runtime Environment (JRE),Oracle,4,Oracle 旗下产品/组件：Java Runtime Environment (JRE)
+PRD_b3173539df,Red Hat JBoss,Red Hat,2,Red Hat 旗下产品/组件：Red Hat JBoss
+PRD_b4a331e849,Network Attached Storage (NAS),QNAP,4,QNAP 旗下产品/组件：Network Attached Storage (NAS)
+PRD_b69bcbfc08,SMBv1 server,Microsoft,2,Microsoft 旗下产品/组件：SMBv1 server
+PRD_c12a37ea6e,Ghostscript,Artifex,1,Artifex 旗下产品/组件：Ghostscript
+PRD_eead0b21ed,Virtual System/Server Administrator (VSA),Kaseya,3,Kaseya 旗下产品/组件：Virtual System/Server Administrator (VSA)
+PRD_d4b27ab14e,Internet Explorer and Edge,Microsoft,1,Microsoft 旗下产品/组件：Internet Explorer and Edge
+PRD_6cfacd1115,Cisco IOS XR,Cisco,6,Cisco 旗下产品/组件：Cisco IOS XR
+PRD_b57ca05bcc,Update Notification Manager,Microsoft,1,Microsoft 旗下产品/组件：Update Notification Manager
+PRD_aa17f463e0,Chrome Blink,Google,1,Google 旗下产品/组件：Chrome Blink
+PRD_1166cb4e19,Chrome WebAudio,Google,1,Google 旗下产品/组件：Chrome WebAudio
+PRD_ecce2e8e6a,Firefox and Thunderbird,Mozilla,6,Mozilla 旗下产品/组件：Firefox and Thunderbird
+PRD_f0d47c0c04,WebKitGTK,WebKitGTK,1,WebKitGTK 旗下产品/组件：WebKitGTK
+PRD_4b972e08b8,Spring Cloud Gateway,VMware,1,VMware 旗下产品/组件：Spring Cloud Gateway
+PRD_2fe0d4e888,OpenSSL,OpenSSL,1,OpenSSL 旗下产品/组件：OpenSSL
+PRD_cd80ea2bb1,Script Security Plugin,Jenkins,1,Jenkins 旗下产品/组件：Script Security Plugin
+PRD_f7f17fd575,Multiple Products,VMware,3,VMware 旗下产品/组件：Multiple Products
+PRD_631f52c80d,Multiple Products,Crestron,1,Crestron 旗下产品/组件：Multiple Products
+PRD_92162ffe89,DNS-320 Storage Device,D-Link,1,D-Link 旗下产品/组件：DNS-320 Storage Device
+PRD_b52f9c700e,U.motion Builder,Schneider Electric,1,Schneider Electric 旗下产品/组件：U.motion Builder
+PRD_6fb60ffb6b,VTScada (formerly VTS),Trihedral,1,Trihedral 旗下产品/组件：VTScada (formerly VTS)
+PRD_19ca5e44ac,Web Studio,InduSoft,1,InduSoft 旗下产品/组件：Web Studio
+PRD_f4d65afc06,Ubiquiti AirOS,Ubiquiti,1,Ubiquiti 旗下产品/组件：Ubiquiti AirOS
+PRD_877a729d40,OmniPCX Enterprise,Alcatel,1,Alcatel 旗下产品/组件：OmniPCX Enterprise
+PRD_00d2826019,Workspace ONE Access and Identity Manager,VMware,1,VMware 旗下产品/组件：Workspace ONE Access and Identity Manager
+PRD_ed7e6e9319,Firebox and XTM,WatchGuard,1,WatchGuard 旗下产品/组件：Firebox and XTM
+PRD_5eeeb462dd,Checkbox Survey,Checkbox,1,Checkbox 旗下产品/组件：Checkbox Survey
+PRD_0df20fa4ca,QNAP Network-Attached Storage (NAS),QNAP,1,QNAP 旗下产品/组件：QNAP Network-Attached Storage (NAS)
+PRD_b54ae6e272,HTTP Protocol Stack,Microsoft,1,Microsoft 旗下产品/组件：HTTP Protocol Stack
+PRD_ca926edca1,Spring Framework,VMware,1,VMware 旗下产品/组件：Spring Framework
+PRD_8ffc4d898e,Apex Central,Trend Micro,1,Trend Micro 旗下产品/组件：Apex Central
+PRD_bf2e58f3c0,dbutil Driver,Dell,1,Dell 旗下产品/组件：dbutil Driver
+PRD_a4ce4c1bf3,Gigabit Passive Optical Network (GPON) Routers,Dasan,2,Dasan 旗下产品/组件：Gigabit Passive Optical Network (GPON) Routers
+PRD_c62622fe5d,Debian-specific Redis Servers,Redis,1,Redis 旗下产品/组件：Debian-specific Redis Servers
+PRD_a1363c13ce,Confluence Server,Atlassian,1,Atlassian 旗下产品/组件：Confluence Server
+PRD_8efefd3e06,Secure Remote Access (SRA),SonicWall,1,SonicWall 旗下产品/组件：Secure Remote Access (SRA)
+PRD_0afa084cfa,SonicWall SMA100,SonicWall,2,SonicWall 旗下产品/组件：SonicWall SMA100
+PRD_3301267c16,DirectX Graphics Kernel (DXGKRNL),Microsoft,2,Microsoft 旗下产品/组件：DirectX Graphics Kernel (DXGKRNL)
+PRD_0dc7ba53bc,Edge and Internet Explorer,Microsoft,2,Microsoft 旗下产品/组件：Edge and Internet Explorer
+PRD_55a8a5c063,Microsoft Edge,Microsoft,2,Microsoft 旗下产品/组件：Microsoft Edge
+PRD_ecdb2394af,Client-Server Run-time Subsystem (CSRSS),Microsoft,1,Microsoft 旗下产品/组件：Client-Server Run-time Subsystem (CSRSS)
+PRD_7f931f4a00,Oracle Java SE,Oracle,7,Oracle 旗下产品/组件：Oracle Java SE
+PRD_5f83dafa21,Ancillary Function Driver (afd.sys),Microsoft,1,Microsoft 旗下产品/组件：Ancillary Function Driver (afd.sys)
+PRD_5c42c643b5,Firebox and XTM Appliances,WatchGuard,1,WatchGuard 旗下产品/组件：Firebox and XTM Appliances
+PRD_95834123ab,"MiCollab, MiVoice Business Express",Mitel,1,"Mitel 旗下产品/组件：MiCollab, MiVoice Business Express"
+PRD_3fee47f84d,Sitecore XP,Sitecore,1,Sitecore 旗下产品/组件：Sitecore XP
+PRD_7df2dd217c,ShareFile,Citrix,1,Citrix 旗下产品/组件：ShareFile
+PRD_d6ee6de4f4,DIR-610 Devices,D-Link,1,D-Link 旗下产品/组件：DIR-610 Devices
+PRD_fac9ceef74,OpenSMTPD,OpenBSD,1,OpenBSD 旗下产品/组件：OpenSMTPD
+PRD_756e724de5,Spring Cloud Configuration (Config) Server,VMware,1,VMware 旗下产品/组件：Spring Cloud Configuration (Config) Server
+PRD_2233efcf56,Sophos SG UTM,Sophos,1,Sophos 旗下产品/组件：Sophos SG UTM
+PRD_acb39060f0,QNAP Helpdesk,QNAP,1,QNAP 旗下产品/组件：QNAP Helpdesk
+PRD_2d9a5b7de2,Apache Kylin,Apache,1,Apache 旗下产品/组件：Apache Kylin
+PRD_61178618fe,BI Publisher (Formerly XML Publisher),Oracle,1,Oracle 旗下产品/组件：BI Publisher (Formerly XML Publisher)
+PRD_82fccf0b47,Webmin,Webmin,1,Webmin 旗下产品/组件：Webmin
+PRD_751081caae,SD-WAN and NetScaler,Citrix,2,Citrix 旗下产品/组件：SD-WAN and NetScaler
+PRD_e195e0342c,FastCGI Process Manager (FPM),PHP,1,PHP 旗下产品/组件：FastCGI Process Manager (FPM)
+PRD_5cbcd07b09,Matrix Project Plugin,Jenkins,1,Jenkins 旗下产品/组件：Matrix Project Plugin
+PRD_6ddee55edf,Graphics Device Interface (GDI),Microsoft,2,Microsoft 旗下产品/组件：Graphics Device Interface (GDI)
+PRD_6b608f8d3a,Internet Explorer Scripting Engine,Microsoft,1,Microsoft 旗下产品/组件：Internet Explorer Scripting Engine
+PRD_b1e9fc0909,SD-WAN Edge,VMware,1,VMware 旗下产品/组件：SD-WAN Edge
+PRD_3dedfe6e80,LG N1A1 NAS,LG,1,LG 旗下产品/组件：LG N1A1 NAS
+PRD_71014b1771,Spring Data Commons,VMware,1,VMware 旗下产品/组件：Spring Data Commons
+PRD_79e6943f7a,KACE System Management Appliance,Quest,1,Quest 旗下产品/组件：KACE System Management Appliance
+PRD_0fe7b6426e,Secure Access Control System (ACS),Cisco,1,Cisco 旗下产品/组件：Secure Access Control System (ACS)
+PRD_126f844c4a,VPN Routers,Cisco,1,Cisco 旗下产品/组件：VPN Routers
+PRD_f34fa91e0b,DGN2200 Devices,NETGEAR,1,NETGEAR 旗下产品/组件：DGN2200 Devices
+PRD_361eb73bf5,"NetScaler SD-WAN Enterprise, CloudBridge Virtual WAN, and XenMobile Server",Citrix,1,"Citrix 旗下产品/组件：NetScaler SD-WAN Enterprise, CloudBridge Virtual WAN, and XenMobile Server"
+PRD_c64a62b235,Wireless Access Point (WAP) Devices,NETGEAR,1,NETGEAR 旗下产品/组件：Wireless Access Point (WAP) Devices
+PRD_ed3ffa4aa0,DCS-930L Devices,D-Link,1,D-Link 旗下产品/组件：DCS-930L Devices
+PRD_130631e92a,WNR2000v5 Router,NETGEAR,1,NETGEAR 旗下产品/组件：WNR2000v5 Router
+PRD_0ed8f519f0,Unified Data Protection (UDP),Arcserve,1,Arcserve 旗下产品/组件：Unified Data Protection (UDP)
+PRD_c2c19c4c57,Multiple Archer Devices,TP-Link,1,TP-Link 旗下产品/组件：Multiple Archer Devices
+PRD_23d400d7f0,Elasticsearch,Elastic,2,Elastic 旗下产品/组件：Elasticsearch
+PRD_b6c113d09d,Multiple Devices,D-Link,1,D-Link 旗下产品/组件：Multiple Devices
+PRD_262ae1efb6,Prime Data Center Network Manager (DCNM),Cisco,1,Cisco 旗下产品/组件：Prime Data Center Network Manager (DCNM)
+PRD_33dca5b632,Kerberos Key Distribution Center (KDC),Microsoft,1,Microsoft 旗下产品/组件：Kerberos Key Distribution Center (KDC)
+PRD_6adc27e79d,DSL-2760U,D-Link,1,D-Link 旗下产品/组件：DSL-2760U
+PRD_021361a5db,"ProCurve Manager (PCM), PCM+, Identity Driven Manager (IDM), and Application Lif",Hewlett Packard (HP),1,"Hewlett Packard (HP) 旗下产品/组件：ProCurve Manager (PCM), PCM+, Identity Driven Manager (IDM), and Application Lif"
+PRD_9418f15cfc,Exim,Exim,3,Exim 旗下产品/组件：Exim
+PRD_3e63a9c234,phpMyAdmin,phpMyAdmin,1,phpMyAdmin 旗下产品/组件：phpMyAdmin
+PRD_592d059ef7,OpenView Network Node Manager,Hewlett Packard (HP),1,Hewlett Packard (HP) 旗下产品/组件：OpenView Network Node Manager
+PRD_5f250c0f44,Task Scheduler,Microsoft,1,Microsoft 旗下产品/组件：Task Scheduler
+PRD_0e9f9d9ffa,vCenter Server and Cloud Foundation,VMware,1,VMware 旗下产品/组件：vCenter Server and Cloud Foundation
+PRD_2f2a1e4e8b,Pulse Connect Secure,Pulse Secure,1,Pulse Secure 旗下产品/组件：Pulse Connect Secure
+PRD_fe5f8de228,Wireless Router DGN2200,NETGEAR,1,NETGEAR 旗下产品/组件：Wireless Router DGN2200
+PRD_650af8a7d7,Multiple Routers,NETGEAR,1,NETGEAR 旗下产品/组件：Multiple Routers
+PRD_ccaeada1ae,Adobe BlazeDS,Adobe,1,Adobe 旗下产品/组件：Adobe BlazeDS
+PRD_43de7793ca,"Small Business RV160, RV260, RV340, and RV345 Series Routers",Cisco,5,"Cisco 旗下产品/组件：Small Business RV160, RV260, RV340, and RV345 Series Routers"
+PRD_1f9cf56c87,Treck TCP/IP stack IPv6,Treck TCP/IP stack,1,Treck TCP/IP stack 旗下产品/组件：Treck TCP/IP stack IPv6
+PRD_7da569a7cc,Exim Internet Mailer,Exim,1,Exim 旗下产品/组件：Exim Internet Mailer
+PRD_b4af20790a,Small Business RV320 and RV325 Dual Gigabit WAN VPN Routers,Cisco,1,Cisco 旗下产品/组件：Small Business RV320 and RV325 Dual Gigabit WAN VPN Routers
+PRD_1303fb5e06,Microsoft Excel,Microsoft,3,Microsoft 旗下产品/组件：Microsoft Excel
+PRD_d0f30e6218,ChakraCore scripting engine,ChakraCore,1,ChakraCore 旗下产品/组件：ChakraCore scripting engine
+PRD_c961fdfe0d,IOS Software,Cisco,10,Cisco 旗下产品/组件：IOS Software
+PRD_fd34865173,"IOS, XR, and XE Software",Cisco,2,"Cisco 旗下产品/组件：IOS, XR, and XE Software"
+PRD_d9b5723e1c,IOS XE Software,Cisco,2,Cisco 旗下产品/组件：IOS XE Software
+PRD_b34e39fde8,IOS Software and Cisco IOS XE Software,Cisco,3,Cisco 旗下产品/组件：IOS Software and Cisco IOS XE Software
+PRD_1c7d3d4a86,Catalyst 4500 Series Switches and Cisco Catalyst 4500-X Series Switches,Cisco,1,Cisco 旗下产品/组件：Catalyst 4500 Series Switches and Cisco Catalyst 4500-X Series Switches
+PRD_10a31586b8,Malware Protection Engine,Microsoft,1,Microsoft 旗下产品/组件：Malware Protection Engine
+PRD_3132a47e60,Catalyst 6800 Series Switches,Cisco,1,Cisco 旗下产品/组件：Catalyst 6800 Series Switches
+PRD_f772ea174e,SIMATIC CP,Siemens,1,Siemens 旗下产品/组件：SIMATIC CP
+PRD_74fdb28f73,ATM Font Driver,Microsoft,1,Microsoft 旗下产品/组件：ATM Font Driver
+PRD_cb29e8020e,Adobe Reader,Adobe,1,Adobe 旗下产品/组件：Adobe Reader
+PRD_095455bc6e,Java SE JDK and JRE,Oracle,1,Oracle 旗下产品/组件：Java SE JDK and JRE
+PRD_66e099a762,Forefront Threat Management Gateway (TMG),Microsoft,1,Microsoft 旗下产品/组件：Forefront Threat Management Gateway (TMG)
+PRD_71517a84f8,VirtualBox,Oracle,1,Oracle 旗下产品/组件：VirtualBox
+PRD_59046e28c4,Zimbra Collaborate Suite (ZCS),Synacor,1,Synacor 旗下产品/组件：Zimbra Collaborate Suite (ZCS)
+PRD_a5291fc134,Zabbix Frontend,Zabbix,2,Zabbix 旗下产品/组件：Zabbix Frontend
+PRD_be5c6bd1ac,Chromium Animation,Google,1,Google 旗下产品/组件：Chromium Animation
+PRD_d2dffafcda,PHPUnit,PHPUnit,1,PHPUnit 旗下产品/组件：PHPUnit
+PRD_88d9e25681,Graphics Component,Microsoft,1,Microsoft 旗下产品/组件：Graphics Component
+PRD_08316d9941,Microsoft SMBv3,Microsoft,1,Microsoft 旗下产品/组件：Microsoft SMBv3
+PRD_09cff3bd85,Jenkins Stapler Web Framework,Jenkins,1,Jenkins 旗下产品/组件：Jenkins Stapler Web Framework
+PRD_59c9437d33,Apache Struts 1,Apache,2,Apache 旗下产品/组件：Apache Struts 1
+PRD_b039018ba1,Microsoft SMBv1,Microsoft,2,Microsoft 旗下产品/组件：Microsoft SMBv1
+PRD_fe932c99dd,DIR-645 Router,D-Link,1,D-Link 旗下产品/组件：DIR-645 Router
+PRD_41f9a15e1b,Microsoft HTTP.sys,Microsoft,1,Microsoft 旗下产品/组件：Microsoft HTTP.sys
+PRD_7d6586ff9f,Apple OS X,Apple,2,Apple 旗下产品/组件：Apple OS X
+PRD_d0b752bf00,Grandstream UCM6200,Grandstream,1,Grandstream 旗下产品/组件：Grandstream UCM6200
+PRD_a62c722674,"Active Management Technology (AMT), Small Business Technology (SBT), and Standar",Intel,1,"Intel 旗下产品/组件：Active Management Technology (AMT), Small Business Technology (SBT), and Standar"
+PRD_f56f5501b3,Bourne-Again Shell (Bash),GNU,2,GNU 旗下产品/组件：Bourne-Again Shell (Bash)
+PRD_0be313ea35,Apache Struts 2,Apache,1,Apache 旗下产品/组件：Apache Struts 2
+PRD_cc9a328933,October CMS,October CMS,1,October CMS 旗下产品/组件：October CMS
+PRD_086fda640d,Nagios XI,Nagios,4,Nagios 旗下产品/组件：Nagios XI
+PRD_097a302762,Aviatrix Controller,Aviatrix,1,Aviatrix 旗下产品/组件：Aviatrix Controller
+PRD_021749d6ea,vRealize Operations Manager API,VMware,1,VMware 旗下产品/组件：vRealize Operations Manager API
+PRD_71788e1405,System Information Library for Node.JS,Npm package,1,Npm package 旗下产品/组件：System Information Library for Node.JS
+PRD_36d9835055,BIG-IP Traffic Management Microkernel,F5,1,F5 旗下产品/组件：BIG-IP Traffic Management Microkernel
+PRD_64c9fb4916,Intelligence Enterprise Edition,Oracle,1,Oracle 旗下产品/组件：Intelligence Enterprise Edition
+PRD_3641f61383,Apache Airflow,Apache,1,Apache 旗下产品/组件：Apache Airflow
+PRD_f4d021f7bd,Airflow's Experimental API,Apache,1,Apache 旗下产品/组件：Airflow's Experimental API
+PRD_ac97ec6f6f,Security cameras web server,Hikvision,1,Hikvision 旗下产品/组件：Security cameras web server
+PRD_cba73b5c33,Chrome Media,Google,1,Google 旗下产品/组件：Chrome Media
+PRD_1abb6110c0,WinVerifyTrust function,Microsoft,1,Microsoft 旗下产品/组件：WinVerifyTrust function
+PRD_36b2ac05fc,Mail Transfer Agent (MTA),Exim,1,Exim 旗下产品/组件：Mail Transfer Agent (MTA)
+PRD_624e10bcb8,WebSphere Application Server and Server Hypervisor Edition,IBM,1,IBM 旗下产品/组件：WebSphere Application Server and Server Hypervisor Edition
+PRD_e6cba15040,Primefaces Application,Primetek,1,Primetek 旗下产品/组件：Primefaces Application
+PRD_a95706791c,Elastic Kibana,Elastic,1,Elastic 旗下产品/组件：Elastic Kibana
+PRD_4a15d43b56,"WARP, IPVPN, and MPVPN software",FatPipe,1,"FatPipe 旗下产品/组件：WARP, IPVPN, and MPVPN software"
+PRD_c1bc4b7c8b,Desktop Central,Zoho,1,Zoho 旗下产品/组件：Desktop Central
+PRD_97bc7c9286,Jungle Software Development Kit (SDK),Realtek,1,Realtek 旗下产品/组件：Jungle Software Development Kit (SDK)
+PRD_890f7a07cf,Nexus Repository Manager,Sonatype,1,Sonatype 旗下产品/组件：Nexus Repository Manager
+PRD_8d017195a2,Apache Solr,Apache,2,Apache 旗下产品/组件：Apache Solr
+PRD_9db3ea671c,Embedthis GoAhead,Embedthis,1,Embedthis 旗下产品/组件：Embedthis GoAhead
+PRD_9a7f5c865d,JBoss Application Server,Red Hat,1,Red Hat 旗下产品/组件：JBoss Application Server
+PRD_8d82819490,JBoss Seam 2,Red Hat,1,Red Hat 旗下产品/组件：JBoss Seam 2
+PRD_84de913fe2,Fuel CMS,Fuel CMS,1,Fuel CMS 旗下产品/组件：Fuel CMS
+PRD_d37d567b8b,Pi-hole AdminLTE,Pi-hole,1,Pi-hole 旗下产品/组件：Pi-hole AdminLTE
+PRD_14871b0bdc,mongo-express,MongoDB,1,MongoDB 旗下产品/组件：mongo-express
+PRD_22705c4e41,"Snapdragon Auto, Snapdragon Compute, Snapdragon Connectivity, Snapdragon Consume",Qualcomm,1,"Qualcomm 旗下产品/组件：Snapdragon Auto, Snapdragon Compute, Snapdragon Connectivity, Snapdragon Consume"
+PRD_53099a9ec6,ManageEngine ServiceDesk Plus (SDP),Zoho,1,Zoho 旗下产品/组件：ManageEngine ServiceDesk Plus (SDP)
+PRD_0d2385ff8b,Apache,Apache,1,Apache 旗下产品/组件：Apache
+PRD_20087aa8d2,ManageEngine ServiceDesk Plus (SDP) / SupportCenter Plus,Zoho,1,Zoho 旗下产品/组件：ManageEngine ServiceDesk Plus (SDP) / SupportCenter Plus
+PRD_bc9126579b,Perl Exiftool,Perl,1,Perl 旗下产品/组件：Perl Exiftool
+PRD_1b1db7d3bb,Microsoft Exchange,Microsoft,1,Microsoft 旗下产品/组件：Microsoft Exchange
+PRD_df05118eff,Accellion FTA,Accellion,4,Accellion 旗下产品/组件：Accellion FTA
+PRD_7846c8d136,Cameras and Network Video Recorder (NVR),Amcrest,1,Amcrest 旗下产品/组件：Cameras and Network Video Recorder (NVR)
+PRD_af62516a82,Multiple Chipsets,MediaTek,1,MediaTek 旗下产品/组件：Multiple Chipsets
+PRD_a9d66e9fa4,Apache Shiro,Apache,1,Apache 旗下产品/组件：Apache Shiro
+PRD_29e47e2244,Buffalo Firmware,Arcadyan,1,Arcadyan 旗下产品/组件：Buffalo Firmware
+PRD_fa9861296d,Trusted Firmware,Arm,1,Arm 旗下产品/组件：Trusted Firmware
+PRD_881a36923a,Confluence Server and Data Center,Atlassian,2,Atlassian 旗下产品/组件：Confluence Server and Data Center
+PRD_7318841689,Crowd and Crowd Data Center,Atlassian,1,Atlassian 旗下产品/组件：Crowd and Crowd Data Center
+PRD_890a3932c6,Confluence Server and Data Server,Atlassian,1,Atlassian 旗下产品/组件：Confluence Server and Data Server
+PRD_c216cb88a5,BillQuick Web Suite,BQE,1,BQE 旗下产品/组件：BillQuick Web Suite
+PRD_6788df43c4,HyperFlex HX,Cisco,2,Cisco 旗下产品/组件：HyperFlex HX
+PRD_cc4bc02174,Cisco IP Phones,Cisco,1,Cisco 旗下产品/组件：Cisco IP Phones
+PRD_87f109f15f,Small Business RV320 and RV325 Routers,Cisco,1,Cisco 旗下产品/组件：Small Business RV320 and RV325 Routers
+PRD_f3744654c1,StoreFront Server,Citrix,1,Citrix 旗下产品/组件：StoreFront Server
+PRD_1b37d1dcab,"Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance",Citrix,4,"Citrix 旗下产品/组件：Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance"
+PRD_2124423d04,Workspace Application and Receiver for Windows,Citrix,1,Citrix 旗下产品/组件：Workspace Application and Receiver for Windows
+PRD_baf981a53b,DIR-825 R1 Devices,D-Link,1,D-Link 旗下产品/组件：DIR-825 R1 Devices
+PRD_cfa74e40d7,DNS-320 Device,D-Link,1,D-Link 旗下产品/组件：DNS-320 Device
+PRD_78106a86de,DotNetNuke (DNN),DotNetNuke (DNN),3,DotNetNuke (DNN) 旗下产品/组件：DotNetNuke (DNN)
+PRD_0387ecd690,Desktop Community Edition,Docker,1,Docker 旗下产品/组件：Desktop Community Edition
+PRD_564ceb0d58,EyesOfNetwork,EyesOfNetwork,2,EyesOfNetwork 旗下产品/组件：EyesOfNetwork
+PRD_9a8710a402,BIG-IP and BIG-IQ Centralized Management,F5,1,F5 旗下产品/组件：BIG-IP and BIG-IQ Centralized Management
+PRD_7679016ba8,Access Management (AM),ForgeRock,1,ForgeRock 旗下产品/组件：Access Management (AM)
+PRD_721615ca34,Chrome for Android UI,Google,1,Google 旗下产品/组件：Chrome for Android UI
+PRD_940b5744e7,Chrome FreeType,Google,1,Google 旗下产品/组件：Chrome FreeType
+PRD_4bfecb912b,Chromium Indexed DB API,Google,1,Google 旗下产品/组件：Chromium Indexed DB API
+PRD_3aa95c6caa,Chromium Portals,Google,1,Google 旗下产品/组件：Chromium Portals
+PRD_fdee2e6b53,Chromium WebGL,Google,1,Google 旗下产品/组件：Chromium WebGL
+PRD_d98f68854c,Chromium Blink,Google,2,Google 旗下产品/组件：Chromium Blink
+PRD_4ca3ced856,Data Risk Manager,IBM,3,IBM 旗下产品/组件：Data Risk Manager
+PRD_0ac20ed7f5,Planning Analytics,IBM,1,IBM 旗下产品/组件：Planning Analytics
+PRD_fdea7d448f,MobileIron Multiple Products,Ivanti,1,Ivanti 旗下产品/组件：MobileIron Multiple Products
+PRD_9780b22740,McAfee Total Protection (MTP),McAfee,1,McAfee 旗下产品/组件：McAfee Total Protection (MTP)
+PRD_052083ae54,Micro Focus Access Manager,Micro Focus,1,Micro Focus 旗下产品/组件：Micro Focus Access Manager
+PRD_3114372b29,Operation Bridge Reporter (OBR),Micro Focus,1,Micro Focus 旗下产品/组件：Operation Bridge Reporter (OBR)
+PRD_21126ecee6,Open Management Infrastructure (OMI),Microsoft,4,Microsoft 旗下产品/组件：Open Management Infrastructure (OMI)
+PRD_8d56ade211,Enhanced Cryptographic Provider,Microsoft,2,Microsoft 旗下产品/组件：Enhanced Cryptographic Provider
+PRD_7d7231f60d,Internet Information Services (IIS),Microsoft,1,Microsoft 旗下产品/组件：Internet Information Services (IIS)
+PRD_258a32751a,Remote Desktop Services,Microsoft,1,Microsoft 旗下产品/组件：Remote Desktop Services
+PRD_f95ad4f1ab,Hyper-V RemoteFX,Microsoft,1,Microsoft 旗下产品/组件：Hyper-V RemoteFX
+PRD_290c3764bd,Microsoft MSHTML,Microsoft,2,Microsoft 旗下产品/组件：Microsoft MSHTML
+PRD_b84528577f,MSCOMCTL.OCX,Microsoft,1,Microsoft 旗下产品/组件：MSCOMCTL.OCX
+PRD_ed87dcecf8,Office and WordPad,Microsoft,1,Microsoft 旗下产品/组件：Office and WordPad
+PRD_12d725c325,Microsoft Netlogon,Microsoft,1,Microsoft 旗下产品/组件：Microsoft Netlogon
+PRD_54cf8707b6,".NET Framework, SharePoint, Visual Studio",Microsoft,1,"Microsoft 旗下产品/组件：.NET Framework, SharePoint, Visual Studio"
+PRD_7d70c0d35e,JGS516PE Devices,NETGEAR,1,NETGEAR 旗下产品/组件：JGS516PE Devices
+PRD_44305e7ad8,WF2419 Devices,Netis,1,Netis 旗下产品/组件：WF2419 Devices
+PRD_70e7c13119,Multiple Products,Oracle,1,Oracle 旗下产品/组件：Multiple Products
+PRD_84a48388ea,Solaris and Zettabyte File System (ZFS),Oracle,1,Oracle 旗下产品/组件：Solaris and Zettabyte File System (ZFS)
+PRD_764f0001b6,PlaySMS,PlaySMS,1,PlaySMS 旗下产品/组件：PlaySMS
+PRD_7f11c3d44c,Telerik UI for ASP.NET AJAX,Progress,1,Progress 旗下产品/组件：Telerik UI for ASP.NET AJAX
+PRD_bf215b08cd,Pulse Connect Secure,Ivanti,7,Ivanti 旗下产品/组件：Pulse Connect Secure
+PRD_852c7b4db4,Pulse Connect Secure and Pulse Policy Secure,Ivanti,1,Ivanti 旗下产品/组件：Pulse Connect Secure and Pulse Policy Secure
+PRD_6428a2c239,rConfig,rConfig,1,rConfig 旗下产品/组件：rConfig
+PRD_1ecdd68a0a,AP-Router SDK,Realtek,1,Realtek 旗下产品/组件：AP-Router SDK
+PRD_e82e1eea97,SaltStack Salt,SaltStack,3,SaltStack 旗下产品/组件：SaltStack Salt
+PRD_2fd28363b0,Customer Relationship Management (CRM),SAP,1,SAP 旗下产品/组件：Customer Relationship Management (CRM)
+PRD_6d31e80f12,Solution Manager,SAP,1,SAP 旗下产品/组件：Solution Manager
+PRD_2adf771abb,Toolbox Browser,SIMalliance,1,SIMalliance 旗下产品/组件：Toolbox Browser
+PRD_53cdc56080,SolarWinds Orion,SolarWinds,1,SolarWinds 旗下产品/组件：SolarWinds Orion
+PRD_0fa17f3cd1,Virtualization Manager,SolarWinds,1,SolarWinds 旗下产品/组件：Virtualization Manager
+PRD_ddebfdae80,Nexus Repository,Sonatype,1,Sonatype 旗下产品/组件：Nexus Repository
+PRD_01c02b8c37,SonicWall Email Security,SonicWall,3,SonicWall 旗下产品/组件：SonicWall Email Security
+PRD_951d31616e,SSLVPN SMA100,SonicWall,1,SonicWall 旗下产品/组件：SSLVPN SMA100
+PRD_b6fe1bc9e5,Sophos SFOS,Sophos,1,Sophos 旗下产品/组件：Sophos SFOS
+PRD_27bdb3347f,Enhanced Multimedia Router (EMR),Sumavision,1,Sumavision 旗下产品/组件：Enhanced Multimedia Router (EMR)
+PRD_839bdea150,Symantec Messaging Gateway,Symantec,1,Symantec 旗下产品/组件：Symantec Messaging Gateway
+PRD_105f8b7444,TeamViewer Desktop,TeamViewer,1,TeamViewer 旗下产品/组件：TeamViewer Desktop
+PRD_43f3f08df4,ASP.NET AJAX and Sitefinity,Progress,1,Progress 旗下产品/组件：ASP.NET AJAX and Sitefinity
+PRD_2296e77fe3,AC11 Router,Tenda,1,Tenda 旗下产品/组件：AC11 Router
+PRD_c9375568d5,AC1900 Router AC15 Model,Tenda,1,Tenda 旗下产品/组件：AC1900 Router AC15 Model
+PRD_41bcd88c3e,"AC7, AC9, and AC10 Routers",Tenda,1,"Tenda 旗下产品/组件：AC7, AC9, and AC10 Routers"
+PRD_440accd133,ThinkPHP noneCms,ThinkPHP,1,ThinkPHP 旗下产品/组件：ThinkPHP noneCms
+PRD_d233b0fa09,ThinkPHP,ThinkPHP,1,ThinkPHP 旗下产品/组件：ThinkPHP
+PRD_9c811c2737,OfficeScan,Trend Micro,1,Trend Micro 旗下产品/组件：OfficeScan
+PRD_428ebabc8f,Apex One and OfficeScan,Trend Micro,2,Trend Micro 旗下产品/组件：Apex One and OfficeScan
+PRD_843ed65957,"Apex One, OfficeScan and Worry-Free Business Security Agents",Trend Micro,1,"Trend Micro 旗下产品/组件：Apex One, OfficeScan and Worry-Free Business Security Agents"
+PRD_3be993bb56,"Apex One, OfficeScan, and Worry-Free Business Security",Trend Micro,1,"Trend Micro 旗下产品/组件：Apex One, OfficeScan, and Worry-Free Business Security"
+PRD_329b2557bd,"Apex One, Apex One as a Service, and Worry-Free Business Security",Trend Micro,2,"Trend Micro 旗下产品/组件：Apex One, Apex One as a Service, and Worry-Free Business Security"
+PRD_3932b0b343,NVMS-1000,TVT,1,TVT 旗下产品/组件：NVMS-1000
+PRD_71a563e80e,Unraid,Unraid,2,Unraid 旗下产品/组件：Unraid
+PRD_5050504b49,vBulletin,vBulletin,2,vBulletin 旗下产品/组件：vBulletin
+PRD_98aa83963b,VMware ESXi and Horizon DaaS,VMware,1,VMware 旗下产品/组件：VMware ESXi and Horizon DaaS
+PRD_ad38095696,File Manager Plugin,WordPress,1,WordPress 旗下产品/组件：File Manager Plugin
+PRD_d2ae93fa44,Snap Creek Duplicator Plugin,WordPress,1,WordPress 旗下产品/组件：Snap Creek Duplicator Plugin
+PRD_c1eec7dc10,Social Warfare Plugin,WordPress,1,WordPress 旗下产品/组件：Social Warfare Plugin
+PRD_0ea3021ef2,Device Management,Yealink,1,Yealink 旗下产品/组件：Device Management
+PRD_2103ec5404,Multiple Products,Zyxel,1,Zyxel 旗下产品/组件：Multiple Products
+PRD_349d5c8890,Remote Full Client,TeamViewer,1,TeamViewer 旗下产品/组件：Remote Full Client
+PRD_3da5b2814a,Remote Host,TeamViewer,1,TeamViewer 旗下产品/组件：Remote Host
+PRD_9361406233,Palo Alto Networks Panorama,Palo Alto Networks,3,Palo Alto Networks 旗下产品/组件：Palo Alto Networks Panorama
+PRD_6fe7348206,PAN-OS OpenConfig Plugin,Palo Alto Networks,1,Palo Alto Networks 旗下产品/组件：PAN-OS OpenConfig Plugin
+PRD_2bb03da918,GlobalProtect App,Palo Alto Networks,4,Palo Alto Networks 旗下产品/组件：GlobalProtect App
+PRD_2908e1dfed,GlobalProtect UWP App,Palo Alto Networks,4,Palo Alto Networks 旗下产品/组件：GlobalProtect UWP App
+PRD_fc02fc29a9,Prisma Access Browser,Palo Alto Networks,1,Palo Alto Networks 旗下产品/组件：Prisma Access Browser
+PRD_9c2773a823,Storage Virtualize,IBM,2,IBM 旗下产品/组件：Storage Virtualize
+PRD_d0bc107557,Security Verify Access,IBM,1,IBM 旗下产品/组件：Security Verify Access
+PRD_5c30c0d5ba,Aspera Shares,IBM,1,IBM 旗下产品/组件：Aspera Shares
+PRD_9f4d6c7d98,watsonx Orchestrate Cartridge for IBM Cloud Pak for Data,IBM,1,IBM 旗下产品/组件：watsonx Orchestrate Cartridge for IBM Cloud Pak for Data
+PRD_387cc5b0e4,Red Hat Enterprise Linux 10,Red Hat,17,Red Hat 旗下产品/组件：Red Hat Enterprise Linux 10
+PRD_c6a5a115b1,Red Hat Enterprise Linux 6,Red Hat,8,Red Hat 旗下产品/组件：Red Hat Enterprise Linux 6
+PRD_d99bb4d779,Red Hat Enterprise Linux 7,Red Hat,8,Red Hat 旗下产品/组件：Red Hat Enterprise Linux 7
+PRD_9a985afebb,Red Hat Enterprise Linux 8,Red Hat,15,Red Hat 旗下产品/组件：Red Hat Enterprise Linux 8
+PRD_50b5dae56f,Secure Access Client for Windows,Citrix,1,Citrix 旗下产品/组件：Secure Access Client for Windows
+PRD_bfcd1071ec,WSO2 Identity Server,WSO2,6,WSO2 旗下产品/组件：WSO2 Identity Server
+PRD_baa4093f7d,WSO2 Carbon OAuth,WSO2,1,WSO2 旗下产品/组件：WSO2 Carbon OAuth
+PRD_8b42c44d01,EcoStruxure Process Expert,Schneider Electric,1,Schneider Electric 旗下产品/组件：EcoStruxure Process Expert
+PRD_637987515c,EcoStruxure Process Expert for AVEVA System Platform,Schneider Electric,1,Schneider Electric 旗下产品/组件：EcoStruxure Process Expert for AVEVA System Platform
+PRD_e397882fee,Progress® Telerik® UI for WinForms,Progress,1,Progress 旗下产品/组件：Progress® Telerik® UI for WinForms
+PRD_831f7381c9,Tenda AC6,Tenda,2,Tenda 旗下产品/组件：Tenda AC6
+PRD_ef553ba76c,Tenda AC8,Tenda,3,Tenda 旗下产品/组件：Tenda AC8
+PRD_dda2a5a84e,Tenda AC10,Tenda,2,Tenda 旗下产品/组件：Tenda AC10
+PRD_089dbabf2d,Tenda AC18,Tenda,10,Tenda 旗下产品/组件：Tenda AC18
+PRD_4e6e56c757,Tenda AC15,Tenda,6,Tenda 旗下产品/组件：Tenda AC15
+PRD_523a1cd549,Dassault Systèmes 3DSwymer,Dassault Systèmes,4,Dassault Systèmes 旗下产品/组件：Dassault Systèmes 3DSwymer
+PRD_d88b31d9b5,ENOVIA Collaborative Industry Innovator,Dassault Systèmes,12,Dassault Systèmes 旗下产品/组件：ENOVIA Collaborative Industry Innovator
+PRD_d9b8189beb,Collaborative Industry Innovator,Dassault Systèmes,1,Dassault Systèmes 旗下产品/组件：Collaborative Industry Innovator
+PRD_c914eb1381,Red Hat Enterprise Linux 7 Extended Lifecycle Support,Red Hat,9,Red Hat 旗下产品/组件：Red Hat Enterprise Linux 7 Extended Lifecycle Support
+PRD_1df721ac66,Red Hat Enterprise Linux 8.2 Advanced Update Support,Red Hat,6,Red Hat 旗下产品/组件：Red Hat Enterprise Linux 8.2 Advanced Update Support
+PRD_916b28aa87,Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support,Red Hat,3,Red Hat 旗下产品/组件：Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support
+PRD_a44c95605d,Samsung rLottie,Samsung,1,Samsung 旗下产品/组件：Samsung rLottie
+PRD_a5af56fba5,Neoverse-N2,Arm,1,Arm 旗下产品/组件：Neoverse-N2
+PRD_7effa485eb,Neoverse-V3AE,Arm,1,Arm 旗下产品/组件：Neoverse-V3AE
+PRD_0f149c37b5,Neoverse-V3,Arm,1,Arm 旗下产品/组件：Neoverse-V3
+PRD_3e14eda7e2,Neoverse-V2,Arm,1,Arm 旗下产品/组件：Neoverse-V2
+PRD_cd627550e9,Tensorflow,Google,1,Google 旗下产品/组件：Tensorflow
+PRD_075955e9f3,Fast Datapath for Red Hat Enterprise Linux 8,Red Hat,1,Red Hat 旗下产品/组件：Fast Datapath for Red Hat Enterprise Linux 8
+PRD_c3be7609f1,Fast Datapath for Red Hat Enterprise Linux 9,Red Hat,1,Red Hat 旗下产品/组件：Fast Datapath for Red Hat Enterprise Linux 9
+PRD_56b22e2edb,Red Hat OpenShift Container Platform 4,Red Hat,3,Red Hat 旗下产品/组件：Red Hat OpenShift Container Platform 4
+PRD_59901be150,Red Hat Enterprise Linux 9,Red Hat,6,Red Hat 旗下产品/组件：Red Hat Enterprise Linux 9
+PRD_15f594d1bc,APM Server,Elastic,1,Elastic 旗下产品/组件：APM Server
+PRD_cdf2c2eafc,curl,curl,1,curl 旗下产品/组件：curl
+PRD_7997a0b432,RUGGEDCOM RST2428P,Siemens,1,Siemens 旗下产品/组件：RUGGEDCOM RST2428P
+PRD_3dc13970cf,SCALANCE XC-300/XR-300/XC-400/XR-500WG/XR-500 family,Siemens,1,Siemens 旗下产品/组件：SCALANCE XC-300/XR-300/XC-400/XR-500WG/XR-500 family
+PRD_4429a11492,SCALANCE XCH328,Siemens,1,Siemens 旗下产品/组件：SCALANCE XCH328
+PRD_13b49bc347,OpenShift Service Mesh 2,Red Hat,1,Red Hat 旗下产品/组件：OpenShift Service Mesh 2
+PRD_9cb8810a89,Pentaho Data Integration & Analytics,Hitachi Vantara,1,Hitachi Vantara 旗下产品/组件：Pentaho Data Integration & Analytics
+PRD_11cdbde89c,ENOVIA Product Engineering Specialist,Dassault Systèmes,1,Dassault Systèmes 旗下产品/组件：ENOVIA Product Engineering Specialist
+PRD_5edada0cce,ENOVIA Change Manager,Dassault Systèmes,1,Dassault Systèmes 旗下产品/组件：ENOVIA Change Manager
+PRD_49cb14cb55,SOLIDWORKS eDrawings,Dassault Systèmes,1,Dassault Systèmes 旗下产品/组件：SOLIDWORKS eDrawings
+PRD_f5efd025be,Privilege Management for Windows,BeyondTrust,1,BeyondTrust 旗下产品/组件：Privilege Management for Windows
+PRD_47a120ed92,Symantec Diagnostic Tool,Symantec,1,Symantec 旗下产品/组件：Symantec Diagnostic Tool
+PRD_0443fcfcaa,InfoSphere Information Server,IBM,2,IBM 旗下产品/组件：InfoSphere Information Server
+PRD_70cf7b8418,IBM MQ,IBM,1,IBM 旗下产品/组件：IBM MQ
+PRD_2953402dff,Application Integration,Google,1,Google 旗下产品/组件：Application Integration
+PRD_e5ccd23753,D-Link DIR-825,D-Link,2,D-Link 旗下产品/组件：D-Link DIR-825
+PRD_b26f4d0b79,Tenda AC20,Tenda,7,Tenda 旗下产品/组件：Tenda AC20
+PRD_f5e737301e,WSO2 Identity Server as Key Manager,WSO2,3,WSO2 旗下产品/组件：WSO2 Identity Server as Key Manager
+PRD_046a155f10,WSO2 Open Banking IAM,WSO2,7,WSO2 旗下产品/组件：WSO2 Open Banking IAM
+PRD_c7784465d2,WSO2 Carbon SCIM Common Component,WSO2,1,WSO2 旗下产品/组件：WSO2 Carbon SCIM Common Component
+PRD_828f61fe4f,AP6 Series Wireless Access Points,Sophos,1,Sophos 旗下产品/组件：AP6 Series Wireless Access Points
+PRD_5094cc1ce6,Progress Flowmon,Progress,2,Progress 旗下产品/组件：Progress Flowmon
+PRD_21d433bc4a,Arm C1-Ultra,Arm,1,Arm 旗下产品/组件：Arm C1-Ultra
+PRD_408965db1e,C1-Premium,Arm,1,Arm 旗下产品/组件：C1-Premium
+PRD_0189bc1cdf,Neoverse V3,Arm,1,Arm 旗下产品/组件：Neoverse V3
+PRD_5f2f9bdcf5,Neoverse V3AE,Arm,1,Arm 旗下产品/组件：Neoverse V3AE
+PRD_1267af1bfc,Digiever DS-1200,Digiever,2,Digiever 旗下产品/组件：Digiever DS-1200
+PRD_359b582620,DS-2100 Pro,Digiever,2,Digiever 旗下产品/组件：DS-2100 Pro
+PRD_5a396d00ae,DS-2100 Pro+,Digiever,2,Digiever 旗下产品/组件：DS-2100 Pro+
+PRD_ba476bcd25,DS-2100 UHD,Digiever,2,Digiever 旗下产品/组件：DS-2100 UHD
+PRD_d1e098bb36,Tenda AC1206,Tenda,1,Tenda 旗下产品/组件：Tenda AC1206
+PRD_fa5a616509,Tenda AC9,Tenda,1,Tenda 旗下产品/组件：Tenda AC9
+PRD_a3c1d59fdb,WSO2 Carbon MagicLink Authenticator Module,WSO2,2,WSO2 旗下产品/组件：WSO2 Carbon MagicLink Authenticator Module
+PRD_f7eb8cce11,DELMIA Factory Resource Manager,Dassault Systèmes,2,Dassault Systèmes 旗下产品/组件：DELMIA Factory Resource Manager
+PRD_1f9da53962,ENOVIA Product Manager,Dassault Systèmes,1,Dassault Systèmes 旗下产品/组件：ENOVIA Product Manager
+PRD_4b0f60fb09,DELMIA Service Process Engineer,Dassault Systèmes,1,Dassault Systèmes 旗下产品/组件：DELMIA Service Process Engineer
+PRD_53ffcc876d,ENOVIA Specification Manager,Dassault Systèmes,1,Dassault Systèmes 旗下产品/组件：ENOVIA Specification Manager
+PRD_550a5dd12e,ASCO 5310 Single-Channel Remote Annunciator,Schneider Electric,4,Schneider Electric 旗下产品/组件：ASCO 5310 Single-Channel Remote Annunciator
+PRD_7cfbdae5fc,ASCO 5350 Eight Channel Remote Annunciator,Schneider Electric,4,Schneider Electric 旗下产品/组件：ASCO 5350 Eight Channel Remote Annunciator
+PRD_8a240c82ae,WSO2 API Manager,WSO2,8,WSO2 旗下产品/组件：WSO2 API Manager
+PRD_ee5b617a84,WSO2 API Control Plane,WSO2,4,WSO2 旗下产品/组件：WSO2 API Control Plane
+PRD_40676f4439,WSO2 Open Banking AM,WSO2,6,WSO2 旗下产品/组件：WSO2 Open Banking AM
+PRD_65a460f9cc,The Foreman Foreman,The Foreman,1,The Foreman 旗下产品/组件：The Foreman Foreman
+PRD_00f133cc84,Red Hat Satellite 6.15 for RHEL 8,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Satellite 6.15 for RHEL 8
+PRD_42f86ee78b,Red Hat Satellite 6.16 for RHEL 8,Red Hat,2,Red Hat 旗下产品/组件：Red Hat Satellite 6.16 for RHEL 8
+PRD_f05a4c144b,Red Hat Satellite 6.16 for RHEL 9,Red Hat,2,Red Hat 旗下产品/组件：Red Hat Satellite 6.16 for RHEL 9
+PRD_3e803d756f,Docker Desktop,Docker,2,Docker 旗下产品/组件：Docker Desktop
+PRD_d3c7809630,DataDirect Connect for JDBC for Amazon Redshift,Progress,2,Progress 旗下产品/组件：DataDirect Connect for JDBC for Amazon Redshift
+PRD_784f961c99,DataDirect Connect for JDBC for Apache Cassandra,Progress,2,Progress 旗下产品/组件：DataDirect Connect for JDBC for Apache Cassandra
+PRD_3f70e3acbd,DataDirect Connect for JDBC for Hive,Progress,2,Progress 旗下产品/组件：DataDirect Connect for JDBC for Hive
+PRD_fc5ea9695f,DataDirect Connect for JDBC for Apache Impala,Progress,2,Progress 旗下产品/组件：DataDirect Connect for JDBC for Apache Impala
+PRD_87233be135,opendatahub-operator,opendatahub-io,1,opendatahub-io 旗下产品/组件：opendatahub-operator
+PRD_ceafee00f1,Red Hat OpenShift AI 2.16,Red Hat,1,Red Hat 旗下产品/组件：Red Hat OpenShift AI 2.16
+PRD_5adee9ec76,Red Hat OpenShift AI 2.19,Red Hat,1,Red Hat 旗下产品/组件：Red Hat OpenShift AI 2.19
+PRD_70b0067ba1,Red Hat OpenShift AI 2.21,Red Hat,1,Red Hat 旗下产品/组件：Red Hat OpenShift AI 2.21
+PRD_aa4c94a394,D-Link DCS-935L,D-Link,1,D-Link 旗下产品/组件：D-Link DCS-935L
+PRD_a4dcb37031,Web Designer,Google,1,Google 旗下产品/组件：Web Designer
+PRD_6126b436fb,D-Link DIR-513,D-Link,1,D-Link 旗下产品/组件：D-Link DIR-513
+PRD_5c182b77cd,Tenda AC23,Tenda,5,Tenda 旗下产品/组件：Tenda AC23
+PRD_a62736cfb4,Tenda AC21,Tenda,5,Tenda 旗下产品/组件：Tenda AC21
+PRD_03872f4329,Unified Infrastructure Management,Broadcom,1,Broadcom 旗下产品/组件：Unified Infrastructure Management
+PRD_41c2dcd85a,Multicluster Global Hub,Red Hat,1,Red Hat 旗下产品/组件：Multicluster Global Hub
+PRD_4e3ee1e972,OpenShift Serverless,Red Hat,1,Red Hat 旗下产品/组件：OpenShift Serverless
+PRD_783c7bfd12,Red Hat Advanced Cluster Management for Kubernetes 2,Red Hat,3,Red Hat 旗下产品/组件：Red Hat Advanced Cluster Management for Kubernetes 2
+PRD_eb5fe1f008,Red Hat Ansible Automation Platform 2,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Ansible Automation Platform 2
+PRD_7e4752e79a,Personal Communications,IBM,1,IBM 旗下产品/组件：Personal Communications
+PRD_e99454d60c,Tapo C500 V1 Wi-Fi Camera,TP-Link,1,TP-Link 旗下产品/组件：Tapo C500 V1 Wi-Fi Camera
+PRD_375dd279ad,Tapo C500 V2 Wi-Fi Camera,TP-Link,1,TP-Link 旗下产品/组件：Tapo C500 V2 Wi-Fi Camera
+PRD_97edb9beed,Red Hat Satellite 6.17 for RHEL 9,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Satellite 6.17 for RHEL 9
+PRD_9df35b5530,Satellite Client 6 for RHEL 8,Red Hat,1,Red Hat 旗下产品/组件：Satellite Client 6 for RHEL 8
+PRD_b9807638e8,Tapo D230S1 V1.20,TP-Link,1,TP-Link 旗下产品/组件：Tapo D230S1 V1.20
+PRD_57e93f1923,DHP-W310AV,D-Link,1,D-Link 旗下产品/组件：DHP-W310AV
+PRD_4a01575f51,WSO2 Micro Integrator,WSO2,1,WSO2 旗下产品/组件：WSO2 Micro Integrator
+PRD_cc804d9023,WSO2 Enterprise Integrator,WSO2,1,WSO2 旗下产品/组件：WSO2 Enterprise Integrator
+PRD_5d287e0a58,WSO2 Universal Gateway,WSO2,4,WSO2 旗下产品/组件：WSO2 Universal Gateway
+PRD_cb46d51da3,Tenda CH22,Tenda,18,Tenda 旗下产品/组件：Tenda CH22
+PRD_c0757e2d09,feast-dev/feast,feast-dev,1,feast-dev 旗下产品/组件：feast-dev/feast
+PRD_e8ac87c84b,Red Hat OpenShift AI 2.25,Red Hat,3,Red Hat 旗下产品/组件：Red Hat OpenShift AI 2.25
+PRD_ef57687fd0,Red Hat OpenShift AI (RHOAI),Red Hat,6,Red Hat 旗下产品/组件：Red Hat OpenShift AI (RHOAI)
+PRD_44743a6047,Pentaho Data Integration and Analytics,Hitachi Vantara,1,Hitachi Vantara 旗下产品/组件：Pentaho Data Integration and Analytics
+PRD_00ed4e5e5b,Acronis True Image,Acronis,1,Acronis 旗下产品/组件：Acronis True Image
+PRD_816109c6e1,Acronis True Image for Western Digital,Acronis,1,Acronis 旗下产品/组件：Acronis True Image for Western Digital
+PRD_95d26091f6,Acronis True Image for SanDisk,Acronis,1,Acronis 旗下产品/组件：Acronis True Image for SanDisk
+PRD_b963909d1f,Acronis True Image OEM,Acronis,1,Acronis 旗下产品/组件：Acronis True Image OEM
+PRD_2165fb6f52,Security Director Policy Enforcer,Juniper,1,Juniper 旗下产品/组件：Security Director Policy Enforcer
+PRD_4c20bc488a,WSO2 Identity Application Management Component,WSO2,1,WSO2 旗下产品/组件：WSO2 Identity Application Management Component
+PRD_889c0b5b10,ISC Kea,ISC,1,ISC 旗下产品/组件：ISC Kea
+PRD_137ed4e071,DI-7100G C1,D-Link,2,D-Link 旗下产品/组件：DI-7100G C1
+PRD_6fb638f4df,Storage Scale,IBM,1,IBM 旗下产品/组件：Storage Scale
+PRD_11f6dc3efa,Red Hat Lightspeed (formerly Insights) for Runtimes 1.0,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Lightspeed (formerly Insights) for Runtimes 1.0
+PRD_e890fe467a,Red Hat Runtimes Inventory Operator,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Runtimes Inventory Operator
+PRD_536cb306a5,DI-7001 MINI,D-Link,1,D-Link 旗下产品/组件：DI-7001 MINI
+PRD_a5d2a2aa7e,Red Hat build of Keycloak 26.0,Red Hat,1,Red Hat 旗下产品/组件：Red Hat build of Keycloak 26.0
+PRD_e642f8acc7,Red Hat build of Keycloak 26.0.16,Red Hat,1,Red Hat 旗下产品/组件：Red Hat build of Keycloak 26.0.16
+PRD_05da00f2a1,Red Hat build of Keycloak 26.2,Red Hat,1,Red Hat 旗下产品/组件：Red Hat build of Keycloak 26.2
+PRD_5df38d8324,Red Hat build of Keycloak 26.2.10,Red Hat,1,Red Hat 旗下产品/组件：Red Hat build of Keycloak 26.2.10
+PRD_ca4bbbf72d,D-Link DIR-852,D-Link,2,D-Link 旗下产品/组件：D-Link DIR-852
+PRD_927e0b1c82,ConnectWise Automate,ConnectWise,2,ConnectWise 旗下产品/组件：ConnectWise Automate
+PRD_217239ad5b,Tenda AC7,Tenda,6,Tenda 旗下产品/组件：Tenda AC7
+PRD_69cf7a1ff4,grafana-image-renderer,Grafana,1,Grafana 旗下产品/组件：grafana-image-renderer
+PRD_7a67c7d472,Tenda W12,Tenda,1,Tenda 旗下产品/组件：Tenda W12
+PRD_f316e12244,PowerChute™ Serial Shutdown,Schneider Electric,2,Schneider Electric 旗下产品/组件：PowerChute™ Serial Shutdown
+PRD_e76d2d89b9,Atlas SQL ODBC driver,MongoDB,1,MongoDB 旗下产品/组件：Atlas SQL ODBC driver
+PRD_a155fdea6c,TL-WR940N V6,TP-Link,1,TP-Link 旗下产品/组件：TL-WR940N V6
+PRD_b1da5f1dcf,Rust Driver,MongoDB,1,MongoDB 旗下产品/组件：Rust Driver
+PRD_7d23b237f0,EcoStruxure™ Power Monitoring Expert (PME),Schneider Electric,1,Schneider Electric 旗下产品/组件：EcoStruxure™ Power Monitoring Expert (PME)
+PRD_8940b5e719,EcoStruxure™ Power Operation (EPO) Advanced Reporting and Dashboards Module,Schneider Electric,1,Schneider Electric 旗下产品/组件：EcoStruxure™ Power Operation (EPO) Advanced Reporting and Dashboards Module
+PRD_9cd7ca4d8e,Acronis Cyber Protect 17,Acronis,1,Acronis 旗下产品/组件：Acronis Cyber Protect 17
+PRD_dd9e8cf0e9,Acronis Cyber Protect Cloud Agent,Acronis,2,Acronis 旗下产品/组件：Acronis Cyber Protect Cloud Agent
+PRD_53e5fe9430,Malware Remover,QNAP,1,QNAP 旗下产品/组件：Malware Remover
+PRD_3ffb97b1e6,B460 series,ASUS,1,ASUS 旗下产品/组件：B460 series
+PRD_8d368eb998,B560 series,ASUS,1,ASUS 旗下产品/组件：B560 series
+PRD_0ca2709039,B660 series,ASUS,1,ASUS 旗下产品/组件：B660 series
+PRD_263b456279,B760 series,ASUS,1,ASUS 旗下产品/组件：B760 series
+PRD_715afeae5e,ASUS Router,ASUS,2,ASUS 旗下产品/组件：ASUS Router
+PRD_d54cc621df,CivicTheme Design System,Drupal,1,Drupal 旗下产品/组件：CivicTheme Design System
+PRD_e84da7eacc,BI Connector ODBC driver,MongoDB,1,MongoDB 旗下产品/组件：BI Connector ODBC driver
+PRD_7bb84627b8,GNOME libsoup,GNOME,1,GNOME 旗下产品/组件：GNOME libsoup
+PRD_c82defbd00,Red Hat Enterprise Linux 10.0 Extended Update Support,Red Hat,5,Red Hat 旗下产品/组件：Red Hat Enterprise Linux 10.0 Extended Update Support
+PRD_bc780c2cfa,Identity Server,WSO2,1,WSO2 旗下产品/组件：Identity Server
+PRD_5bc3964e43,Google Looker,Google,7,Google 旗下产品/组件：Google Looker
+PRD_7b73ad4133,Tenda O3,Tenda,6,Tenda 旗下产品/组件：Tenda O3
+PRD_690f0aaa95,Looker Studio,Google,3,Google 旗下产品/组件：Looker Studio
+PRD_7081800839,Now Assist AI Agents,ServiceNow,1,ServiceNow 旗下产品/组件：Now Assist AI Agents
+PRD_912cc22ff9,Virtual Agent API,ServiceNow,1,ServiceNow 旗下产品/组件：Virtual Agent API
+PRD_04211b4e61,Simple OAuth (OAuth2) & OpenID Connect,Drupal,1,Drupal 旗下产品/组件：Simple OAuth (OAuth2) & OpenID Connect
+PRD_b1f574b2ee,Red Hat Build of Apache Camel 4.8 for Quarkus 3.15,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Build of Apache Camel 4.8 for Quarkus 3.15
+PRD_9056ecec8e,Red Hat build of Quarkus 3.15.3.SP1,Red Hat,1,Red Hat 旗下产品/组件：Red Hat build of Quarkus 3.15.3.SP1
+PRD_088689d750,Red Hat build of Quarkus 3.8.6.SP3,Red Hat,1,Red Hat 旗下产品/组件：Red Hat build of Quarkus 3.8.6.SP3
+PRD_fb2d8e8d2b,Red Hat build of Apache Camel 4.14.4 for Spring Boot 3.5.11,Red Hat,1,Red Hat 旗下产品/组件：Red Hat build of Apache Camel 4.14.4 for Spring Boot 3.5.11
+PRD_f2e2d98d82,Red Hat JBoss Enterprise Application Platform 7.1 EUS for RHEL 7,Red Hat,1,Red Hat 旗下产品/组件：Red Hat JBoss Enterprise Application Platform 7.1 EUS for RHEL 7
+PRD_725b1d39b0,Red Hat JBoss Enterprise Application Platform 7.3 EUS for RHEL 7,Red Hat,1,Red Hat 旗下产品/组件：Red Hat JBoss Enterprise Application Platform 7.3 EUS for RHEL 7
+PRD_91db9b7f7a,Red Hat JBoss Enterprise Application Platform 7.4.24,Red Hat,1,Red Hat 旗下产品/组件：Red Hat JBoss Enterprise Application Platform 7.4.24
+PRD_54da807cd7,Red Hat OpenShift Dev Spaces (RHOSDS) 3.22,Red Hat,1,Red Hat 旗下产品/组件：Red Hat OpenShift Dev Spaces (RHOSDS) 3.22
+PRD_b2cec83e10,Red Hat OpenShift Dev Spaces (RHOSDS) 3.23,Red Hat,1,Red Hat 旗下产品/组件：Red Hat OpenShift Dev Spaces (RHOSDS) 3.23
+PRD_c6c06cdf9b,Red Hat OpenShift Dev Spaces (RHOSDS) 3.24,Red Hat,1,Red Hat 旗下产品/组件：Red Hat OpenShift Dev Spaces (RHOSDS) 3.24
+PRD_66417fe1ec,Tenda A15,Tenda,1,Tenda 旗下产品/组件：Tenda A15
+PRD_3e33e1a547,Simcenter Femap,Siemens,1,Siemens 旗下产品/组件：Simcenter Femap
+PRD_fbf2f3e731,BeeStation OS,Synology,1,Synology 旗下产品/组件：BeeStation OS
+PRD_6bbeea3438,Fedora Linux,Fedora Project,1,Fedora Project 旗下产品/组件：Fedora Linux
+PRD_34a58f53dd,WSO2 Traffic Manager,WSO2,3,WSO2 旗下产品/组件：WSO2 Traffic Manager
+PRD_b23760ab8d,IBM Concert,IBM,1,IBM 旗下产品/组件：IBM Concert
+PRD_09e32e93ad,ruby-mqtt,Nicholas J Humfrey,1,Nicholas J Humfrey 旗下产品/组件：ruby-mqtt
+PRD_08ed9025c1,Red Hat Satellite 6,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Satellite 6
+PRD_cc32d445db,ASUS ASCI,ASUS,1,ASUS 旗下产品/组件：ASUS ASCI
+PRD_06dae60260,Google ChromeOS,Google,1,Google 旗下产品/组件：Google ChromeOS
+PRD_a912b01fef,NETGEAR R6260,NETGEAR,1,NETGEAR 旗下产品/组件：NETGEAR R6260
+PRD_45596ee2f3,NETGEAR R6850,NETGEAR,1,NETGEAR 旗下产品/组件：NETGEAR R6850
+PRD_bc998486ec,NETGEAR RAX30,NETGEAR,1,NETGEAR 旗下产品/组件：NETGEAR RAX30
+PRD_2edb705fc2,NETGEAR RAXE300,NETGEAR,1,NETGEAR 旗下产品/组件：NETGEAR RAXE300
+PRD_c8884a8f5e,DGN2200v4,NETGEAR,1,NETGEAR 旗下产品/组件：DGN2200v4
+PRD_1ea264bf93,NETGEAR RS700,NETGEAR,1,NETGEAR 旗下产品/组件：NETGEAR RS700
+PRD_914dcd5c59,NETGEAR RAX54Sv2,NETGEAR,1,NETGEAR 旗下产品/组件：NETGEAR RAX54Sv2
+PRD_389179fa81,NETGEAR RAX41v2,NETGEAR,1,NETGEAR 旗下产品/组件：NETGEAR RAX41v2
+PRD_2bf4fae41d,NETGEAR RAX50,NETGEAR,1,NETGEAR 旗下产品/组件：NETGEAR RAX50
+PRD_d25c24c0e3,Dialogflow CX,Google,1,Google 旗下产品/组件：Dialogflow CX
+PRD_f21df09554,IBM Licensing Operator,IBM,1,IBM 旗下产品/组件：IBM Licensing Operator
+PRD_d646970205,"Extension ""Modules""",TYPO3,1,"TYPO3 旗下产品/组件：Extension ""Modules"""
+PRD_a415e88c7d,nodemailer,nodemailer,2,nodemailer 旗下产品/组件：nodemailer
+PRD_e771553e27,Red Hat Ceph Storage 8.1,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Ceph Storage 8.1
+PRD_9c8eecdfaf,Red Hat Developer Hub 1.9,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Developer Hub 1.9
+PRD_77e0379420,Business Automation Workflow containers,IBM,1,IBM 旗下产品/组件：Business Automation Workflow containers
+PRD_4ce8ebe95d,Business Automation Workflow traditional,IBM,1,IBM 旗下产品/组件：Business Automation Workflow traditional
+PRD_20f55458de,Aspera Orchestrator,IBM,3,IBM 旗下产品/组件：Aspera Orchestrator
+PRD_e357e183b5,D-Link DIR-816L,D-Link,4,D-Link 旗下产品/组件：D-Link DIR-816L
+PRD_2ee29fb901,CICS TX Standard,IBM,3,IBM 旗下产品/组件：CICS TX Standard
+PRD_9c1ea8c683,CICS TX Advanced,IBM,3,IBM 旗下产品/组件：CICS TX Advanced
+PRD_2b80e887bc,Google Apigee-X,Google,1,Google 旗下产品/组件：Google Apigee-X
+PRD_5021246e4b,D-Link DWR-M920,D-Link,11,D-Link 旗下产品/组件：D-Link DWR-M920
+PRD_43262c2e8c,D-Link DWR-M921,D-Link,2,D-Link 旗下产品/组件：D-Link DWR-M921
+PRD_9d54efcab6,D-Link DWR-M960,D-Link,2,D-Link 旗下产品/组件：D-Link DWR-M960
+PRD_d6ddd576a8,D-Link DWR-M961,D-Link,1,D-Link 旗下产品/组件：D-Link DWR-M961
+PRD_0493d3efce,D-Link DIR-822K,D-Link,7,D-Link 旗下产品/组件：D-Link DIR-822K
+PRD_5dccf94347,ASUS Business Manager,ASUS,1,ASUS 旗下产品/组件：ASUS Business Manager
+PRD_f0477ab155,Common Cryptographic Architecture,IBM,1,IBM 旗下产品/组件：Common Cryptographic Architecture
+PRD_cab6b88c6c,IBM 4769 Developers Toolkit,IBM,1,IBM 旗下产品/组件：IBM 4769 Developers Toolkit
+PRD_f6ce0e8d91,Aspera Console,IBM,1,IBM 旗下产品/组件：Aspera Console
+PRD_db5b9eb2cd,NUUO Camera,NUUO,1,NUUO 旗下产品/组件：NUUO Camera
+PRD_88203ef0d0,VX800v v1.0,TP-Link,1,TP-Link 旗下产品/组件：VX800v v1.0
+PRD_dea53ea423,Apigee hybrid Javacallout policy,Google,1,Google 旗下产品/组件：Apigee hybrid Javacallout policy
+PRD_4a92e54521,Google Cloud SecOps SOAR,Google,1,Google 旗下产品/组件：Google Cloud SecOps SOAR
+PRD_69100560d2,Multi Tenant LoadMaster,Progress,1,Progress 旗下产品/组件：Multi Tenant LoadMaster
+PRD_77e027d43f,webkitgtk,The WebKitGTK Team,2,The WebKitGTK Team 旗下产品/组件：webkitgtk
+PRD_255a3a1108,IBM CPDS,IBM,1,IBM 旗下产品/组件：IBM CPDS
+PRD_783508f347,DCS-F5614-L1,D-Link,1,D-Link 旗下产品/组件：DCS-F5614-L1
+PRD_4158836c13,Keylime Project keylime,Keylime Project,1,Keylime Project 旗下产品/组件：Keylime Project keylime
+PRD_9fbd54cc49,DataStage on Cloud Pak,IBM,1,IBM 旗下产品/组件：DataStage on Cloud Pak
+PRD_2eaa88be82,DataStage on Cloud Pak for Data,IBM,1,IBM 旗下产品/组件：DataStage on Cloud Pak for Data
+PRD_898c05c344,OpenShift Pipelines,Red Hat,2,Red Hat 旗下产品/组件：OpenShift Pipelines
+PRD_a1d510746d,Flowmon ADS,Progress,1,Progress 旗下产品/组件：Flowmon ADS
+PRD_ce607ba086,EcoStruxure Power Build Rapsody,Schneider Electric,1,Schneider Electric 旗下产品/组件：EcoStruxure Power Build Rapsody
+PRD_969894e0ca,Storage Protect Server,IBM,1,IBM 旗下产品/组件：Storage Protect Server
+PRD_077522b610,ISC BIND 9,ISC,1,ISC 旗下产品/组件：ISC BIND 9
+PRD_494e0fb355,Red Hat Hardened Images,Red Hat,3,Red Hat 旗下产品/组件：Red Hat Hardened Images
+PRD_db3fd7f0f1,gitops-operator,redhat-developer,1,redhat-developer 旗下产品/组件：gitops-operator
+PRD_46a14f558b,Red Hat OpenShift GitOps 1.16,Red Hat,1,Red Hat 旗下产品/组件：Red Hat OpenShift GitOps 1.16
+PRD_738a2c1671,Red Hat OpenShift GitOps 1.17,Red Hat,1,Red Hat 旗下产品/组件：Red Hat OpenShift GitOps 1.17
+PRD_7abfb6dfe1,Red Hat OpenShift GitOps 1.18,Red Hat,1,Red Hat 旗下产品/组件：Red Hat OpenShift GitOps 1.18
+PRD_6bcd3f0204,EcoStruxure™ Process Expert,Schneider Electric,1,Schneider Electric 旗下产品/组件：EcoStruxure™ Process Expert
+PRD_32ac47ad4e,EcoStruxure™ Process Expert for AVEVA System Platform,Schneider Electric,1,Schneider Electric 旗下产品/组件：EcoStruxure™ Process Expert for AVEVA System Platform
+PRD_cce48d9889,Juniper Apstra,Juniper,1,Juniper 旗下产品/组件：Juniper Apstra
+PRD_30b4bc02a1,API Connect,IBM,1,IBM 旗下产品/组件：API Connect
+PRD_6dafe8af28,Symantec Web Security Services Agent,Broadcom,1,Broadcom 旗下产品/组件：Symantec Web Security Services Agent
+PRD_77f8a0c522,EX3510-B0 firmware,Zyxel,1,Zyxel 旗下产品/组件：EX3510-B0 firmware
+PRD_3cf1211ab0,EX3301-T0 firmware,Zyxel,1,Zyxel 旗下产品/组件：EX3301-T0 firmware
+PRD_74044e97ec,EcoStruxure™ IT Data Center Expert (Formerly known as StruxureWare Data Center E,Schneider Electric,1,Schneider Electric 旗下产品/组件：EcoStruxure™ IT Data Center Expert (Formerly known as StruxureWare Data Center E
+PRD_fd77215f37,Login Time Restriction,Drupal,1,Drupal 旗下产品/组件：Login Time Restriction
+PRD_e6645359d8,nltk/nltk,nltk,1,nltk 旗下产品/组件：nltk/nltk
+PRD_10c4f75032,OpenShift Lightspeed,Red Hat,1,Red Hat 旗下产品/组件：OpenShift Lightspeed
+PRD_344208b2fc,Red Hat Ansible Automation Platform 2.5 for RHEL 8,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Ansible Automation Platform 2.5 for RHEL 8
+PRD_d3311e7b31,Red Hat Ansible Automation Platform 2.5 for RHEL 9,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Ansible Automation Platform 2.5 for RHEL 9
+PRD_3ff1ca42a6,Red Hat Ansible Automation Platform 2.6 for RHEL 9,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Ansible Automation Platform 2.6 for RHEL 9
+PRD_b3ce85adf5,Red Hat Ansible Automation Platform 2.5,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Ansible Automation Platform 2.5
+PRD_6d8e155a3f,Qiskit SDK,IBM,1,IBM 旗下产品/组件：Qiskit SDK
+PRD_d1486cc990,Sterling B2B Integrator,IBM,1,IBM 旗下产品/组件：Sterling B2B Integrator
+PRD_b60b1d5c8e,Security Verify Directory,IBM,1,IBM 旗下产品/组件：Security Verify Directory
+PRD_febc513027,Sterling Connect:Direct for UNIX Container,IBM,1,IBM 旗下产品/组件：Sterling Connect:Direct for UNIX Container
+PRD_d612f23d51,mlflow/mlflow,mlflow,4,mlflow 旗下产品/组件：mlflow/mlflow
+PRD_c59ea35f1f,Tapo C200,TP-Link,1,TP-Link 旗下产品/组件：Tapo C200
+PRD_b9070df105,Tapo C100 v5,TP Link Systems Inc.,1,TP Link Systems Inc. 旗下产品/组件：Tapo C100 v5
+PRD_437b94499f,Tapo C425 v1.2,TP Link Systems Inc.,1,TP Link Systems Inc. 旗下产品/组件：Tapo C425 v1.2
+PRD_72cdc4c0e4,RHEL-9-CNV-4.19,Red Hat,1,Red Hat 旗下产品/组件：RHEL-9-CNV-4.19
+PRD_09ebe6b3e3,Red Hat OpenShift Virtualization 4,Red Hat,1,Red Hat 旗下产品/组件：Red Hat OpenShift Virtualization 4
+PRD_315e4ec8d7,Acquia Content Hub,Drupal,1,Drupal 旗下产品/组件：Acquia Content Hub
+PRD_93452cc13a,TP-Link Tapo App,TP-Link,1,TP-Link 旗下产品/组件：TP-Link Tapo App
+PRD_f1c29d2212,Qt,Qt,1,Qt 旗下产品/组件：Qt
+PRD_6e8d79fd9d,Delphix Continuous Compliance,Perforce,1,Perforce 旗下产品/组件：Delphix Continuous Compliance
+PRD_e8287b84fd,DIR-860LB1,D-Link,1,D-Link 旗下产品/组件：DIR-860LB1
+PRD_88093df942,DIR-868LB1,D-Link,1,D-Link 旗下产品/组件：DIR-868LB1
+PRD_4f9611089b,Tenda WH450,Tenda,21,Tenda 旗下产品/组件：Tenda WH450
+PRD_991c2a9ff0,C2 Identity Edge Server,Synology,1,Synology 旗下产品/组件：C2 Identity Edge Server
+PRD_b54b1d5aec,NGINX Ingress Controller,F5,1,F5 旗下产品/组件：NGINX Ingress Controller
+PRD_b1c01a8a3e,TP-Link WA850RE,TP-Link,2,TP-Link 旗下产品/组件：TP-Link WA850RE
+PRD_b55fdedadc,Cloud Pak for Data,IBM,2,IBM 旗下产品/组件：Cloud Pak for Data
+PRD_5393a43b60,Archer MR600 v5.0,TP-Link,1,TP-Link 旗下产品/组件：Archer MR600 v5.0
+PRD_7eae50afa8,Legion of the Bouncy Castle Inc. BC-JAVA,Legion of the Bouncy Castle Inc.,1,Legion of the Bouncy Castle Inc. 旗下产品/组件：Legion of the Bouncy Castle Inc. BC-JAVA
+PRD_f5548cc134,Red Hat AMQ Broker 7.12.7,Red Hat,1,Red Hat 旗下产品/组件：Red Hat AMQ Broker 7.12.7
+PRD_2ba664b8df,Red Hat AMQ Broker 7.13.5,Red Hat,1,Red Hat 旗下产品/组件：Red Hat AMQ Broker 7.13.5
+PRD_de5e1b1ca7,Red Hat AMQ Broker 7.14.1,Red Hat,1,Red Hat 旗下产品/组件：Red Hat AMQ Broker 7.14.1
+PRD_4a4a879ac3,HTTP Client Manager,Drupal,1,Drupal 旗下产品/组件：HTTP Client Manager
+PRD_fd8d3aeecb,Red Hat Ceph Storage 8,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Ceph Storage 8
+PRD_c71ddd947d,Red Hat Developer Hub 1,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Developer Hub 1
+PRD_c9868dc9a5,D-Link DIR-605,D-Link,1,D-Link 旗下产品/组件：D-Link DIR-605
+PRD_4727cebf84,Red Hat Directory Server 11.5 E4S for RHEL 8,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Directory Server 11.5 E4S for RHEL 8
+PRD_c52d58bddf,Red Hat Directory Server 11.7 E4S for RHEL 8,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Directory Server 11.7 E4S for RHEL 8
+PRD_c60225cf66,Red Hat Directory Server 11.9 for RHEL 8,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Directory Server 11.9 for RHEL 8
+PRD_414ac1c63e,Red Hat Directory Server 12.2 E4S for RHEL 9,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Directory Server 12.2 E4S for RHEL 9
+PRD_c7f0468889,WebSphere Application Server Liberty,IBM,1,IBM 旗下产品/组件：WebSphere Application Server Liberty
+PRD_4618c69beb,Tenda FH1201,Tenda,2,Tenda 旗下产品/组件：Tenda FH1201
+PRD_3b65bc8f67,Tenda FH1206,Tenda,1,Tenda 旗下产品/组件：Tenda FH1206
+PRD_2808626adc,Archer AXE75 v1.6,TP-Link,1,TP-Link 旗下产品/组件：Archer AXE75 v1.6
+PRD_2074a64abf,GIMP,GIMP,1,GIMP 旗下产品/组件：GIMP
+PRD_9c9d6fd716,Red Hat Enterprise Linux 9.0 Update Services for SAP Solutions,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Enterprise Linux 9.0 Update Services for SAP Solutions
+PRD_f462d7ecdd,Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions,Red Hat,1,Red Hat 旗下产品/组件：Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions
+PRD_922cb9521a,Trimble SketchUp,Trimble,1,Trimble 旗下产品/组件：Trimble SketchUp
+PRD_3b7558cce4,DVP-12SE11T,Delta Electronics,2,Delta Electronics 旗下产品/组件：DVP-12SE11T
+PRD_7df75995ea,D-Link DIR-600,D-Link,1,D-Link 旗下产品/组件：D-Link DIR-600
+PRD_2deb928168,Tenda AC10U,Tenda,1,Tenda 旗下产品/组件：Tenda AC10U
+PRD_874a13c817,Xilinx Run Time (XRT),AMD,2,AMD 旗下产品/组件：Xilinx Run Time (XRT)
+PRD_ff2acf272d,AMD EPYC™ 7003 Series Processors,AMD,1,AMD 旗下产品/组件：AMD EPYC™ 7003 Series Processors
+PRD_4713551c9d,AMD EPYC™ 7002 Series Processors,AMD,1,AMD 旗下产品/组件：AMD EPYC™ 7002 Series Processors
+PRD_a210dee9e8,AMD EPYC™ 7001 Series Processors,AMD,1,AMD 旗下产品/组件：AMD EPYC™ 7001 Series Processors
+PRD_ac06cf96b1,AMD Ryzen™ 3000 Series Desktop Processors,AMD,1,AMD 旗下产品/组件：AMD Ryzen™ 3000 Series Desktop Processors
+PRD_3027293b0e,AMD Ryzen™ AI Software,AMD,1,AMD 旗下产品/组件：AMD Ryzen™ AI Software
+PRD_67463766a1,Arm 5th Gen GPU Architecture Kernel Driver,Arm Ltd,4,Arm Ltd 旗下产品/组件：Arm 5th Gen GPU Architecture Kernel Driver
+PRD_e92f3d8be0,"AMD Ryzen™ 7035 Series Processors with Radeon™ Graphics (formerly codenamed ""Rem",AMD,1,"AMD 旗下产品/组件：AMD Ryzen™ 7035 Series Processors with Radeon™ Graphics (formerly codenamed ""Rem"
+PRD_8facb2aba8,AMD Ryzen™ 7040 Series Mobile Processors with Radeon™ Graphics (formerly codenam,AMD,1,AMD 旗下产品/组件：AMD Ryzen™ 7040 Series Mobile Processors with Radeon™ Graphics (formerly codenam
+PRD_65c852f9db,AMD Ryzen™ 8040 Series Mobile Processors with Radeon™ Graphics (formerly codenam,AMD,1,AMD 旗下产品/组件：AMD Ryzen™ 8040 Series Mobile Processors with Radeon™ Graphics (formerly codenam
+PRD_f161615a67,"AMD Ryzen™ 6000 Series Processors with Radeon™ Graphics (formerly codenamed ""Rem",AMD,1,"AMD 旗下产品/组件：AMD Ryzen™ 6000 Series Processors with Radeon™ Graphics (formerly codenamed ""Rem"
+PRD_a82059de10,AMD EPYC™ 9005 Series Processors,AMD,1,AMD 旗下产品/组件：AMD EPYC™ 9005 Series Processors
+PRD_457aba638c,AMD Ryzen™ AI 300 Series Processors,AMD,1,AMD 旗下产品/组件：AMD Ryzen™ AI 300 Series Processors
+PRD_b43c63c505,AMD Ryzen™ 9000 Series Desktop Processors,AMD,1,AMD 旗下产品/组件：AMD Ryzen™ 9000 Series Desktop Processors
+PRD_0ea42b7bcd,AMD Ryzen™ 9000HX Series Processors,AMD,1,AMD 旗下产品/组件：AMD Ryzen™ 9000HX Series Processors
+PRD_c210dbcf6f,AMD Cloud Manageability Service,AMD,1,AMD 旗下产品/组件：AMD Cloud Manageability Service
+PRD_e78e56a1dc,Vivado Software,AMD,1,AMD 旗下产品/组件：Vivado Software
+PRD_513af77ee2,AMD Power Design Manager (PDM) Software Installer for Windows,AMD,1,AMD 旗下产品/组件：AMD Power Design Manager (PDM) Software Installer for Windows
+PRD_cdeb82cf3f,FlashArray,Pure Storage,1,Pure Storage 旗下产品/组件：FlashArray
+PRD_2226daea7f,FlashBlade,Pure Storage,1,Pure Storage 旗下产品/组件：FlashBlade
+PRD_67fe125ae5,SAP BusinessObjects Business Intelligence Platform,SAP_SE,1,SAP_SE 旗下产品/组件：SAP BusinessObjects Business Intelligence Platform
+PRD_bedeca45c5,SAP NetWeaver AS ABAP and ABAP Platform,SAP_SE,1,SAP_SE 旗下产品/组件：SAP NetWeaver AS ABAP and ABAP Platform
+PRD_0c5eea3bb7,SAP BusinessObjects Business Intelligence platform (Central Management Console),SAP_SE,1,SAP_SE 旗下产品/组件：SAP BusinessObjects Business Intelligence platform (Central Management Console)
+PRD_8d15c109b7,SAP NetWeaver AS for ABAP and ABAP Platform (Internet Communication Framework),SAP_SE,1,SAP_SE 旗下产品/组件：SAP NetWeaver AS for ABAP and ABAP Platform (Internet Communication Framework)
+PRD_e90511e8f7,SAP_SE SAPSetup,SAP_SE,1,SAP_SE 旗下产品/组件：SAP_SE SAPSetup
+PRD_7af3156bee,SAP NetWeaver Application Server for ABAP and ABAP Platform,SAP_SE,1,SAP_SE 旗下产品/组件：SAP NetWeaver Application Server for ABAP and ABAP Platform
+PRD_1b90303a09,MetaDefender Endpoint Security SDK,OPSWAT,1,OPSWAT 旗下产品/组件：MetaDefender Endpoint Security SDK
+PRD_aca0cee436,Zoom Workplace App for Linux,"Zoom Communications, Inc",1,"Zoom Communications, Inc 旗下产品/组件：Zoom Workplace App for Linux"
+PRD_c24e71f336,Zoom Workplace Apps for iOS,"Zoom Communications, Inc",1,"Zoom Communications, Inc 旗下产品/组件：Zoom Workplace Apps for iOS"
+PRD_90e7bb2983,Zoom Workplace Apps,"Zoom Communications, Inc",1,"Zoom Communications, Inc 旗下产品/组件：Zoom Workplace Apps"
+PRD_c7ddf5e7f6,Javo Core,javothemes,1,javothemes 旗下产品/组件：Javo Core
+PRD_36efc3abbf,WP Foodbakery,Chimpstudio,2,Chimpstudio 旗下产品/组件：WP Foodbakery
+PRD_c058b304be,danswer-ai/danswer,danswer-ai,1,danswer-ai 旗下产品/组件：danswer-ai/danswer
+PRD_fba74da272,langgenius/dify,langgenius,1,langgenius 旗下产品/组件：langgenius/dify
+PRD_c9ae7c4903,gradio-app/gradio,gradio-app,1,gradio-app 旗下产品/组件：gradio-app/gradio
+PRD_a423ade630,aimhubio/aim,aimhubio,2,aimhubio 旗下产品/组件：aimhubio/aim
+PRD_dc2de53c73,Online Shoe Store,code-projects,1,code-projects 旗下产品/组件：Online Shoe Store
+PRD_e3e8022879,School Faculty Scheduling System,Campcodes,1,Campcodes 旗下产品/组件：School Faculty Scheduling System
+PRD_8094fee6dd,Project Management System,Codezips,1,Codezips 旗下产品/组件：Project Management System
+PRD_ee5c3df0b3,HCL Software iNotes,HCL Software,1,HCL Software 旗下产品/组件：HCL Software iNotes
+PRD_0583c916ce,HCL DevOps Deploy / HCL Launch,HCL Software,1,HCL Software 旗下产品/组件：HCL DevOps Deploy / HCL Launch
+PRD_e120d1799a,HCL Software Compass,HCL Software,1,HCL Software 旗下产品/组件：HCL Software Compass
+PRD_4d850565b1,Migrate OS to SSD,Paragon Software,1,Paragon Software 旗下产品/组件：Migrate OS to SSD
+PRD_6e216d67f2,Disk Wiper,Paragon Software,1,Paragon Software 旗下产品/组件：Disk Wiper
+PRD_c3b3aad756,Paragon Drive Copy,Paragon Software,1,Paragon Software 旗下产品/组件：Paragon Drive Copy
+PRD_9522f3c9de,Backup and Recovery,Paragon Software,2,Paragon Software 旗下产品/组件：Backup and Recovery
+PRD_41cace2d3e,Partition Manager,Paragon Software,1,Paragon Software 旗下产品/组件：Partition Manager
+PRD_8a6044189a,Hard Disk Manager,Paragon Software,1,Paragon Software 旗下产品/组件：Hard Disk Manager
+PRD_ac68b35f04,Drive Copy,Paragon Software,1,Paragon Software 旗下产品/组件：Drive Copy
+PRD_3dba74d028,OpenHarmony,OpenHarmony,2,OpenHarmony 旗下产品/组件：OpenHarmony
+PRD_66f72598cc,"Ultimate Member – User Profile, Registration, Login, Member Directory, Content R",ultimatemember,1,"ultimatemember 旗下产品/组件：Ultimate Member – User Profile, Registration, Login, Member Directory, Content R"
+PRD_dc5183e910,ollama/ollama,ollama,3,ollama 旗下产品/组件：ollama/ollama
+PRD_b085ec0782,WP Directorybox Manager,Chimpstudio,1,Chimpstudio 旗下产品/组件：WP Directorybox Manager
+PRD_30bb2bd2a6,Axis Communications AB AXIS OS,Axis Communications AB,4,Axis Communications AB 旗下产品/组件：Axis Communications AB AXIS OS
+PRD_b47d3f538a,ECT Platform,KaiYuanTong,1,KaiYuanTong 旗下产品/组件：ECT Platform
+PRD_6f67f1fa5f,berriai/litellm,berriai,1,berriai 旗下产品/组件：berriai/litellm
+PRD_7ed4cb237b,Cinema Seat Reservation System,code-projects,1,code-projects 旗下产品/组件：Cinema Seat Reservation System
+PRD_c6dd994d67,Swift ASN1,Swift Project,1,Swift Project 旗下产品/组件：Swift ASN1
+PRD_136e0a02fc,Admission Management System,code-projects,1,code-projects 旗下产品/组件：Admission Management System
+PRD_ee066b72da,My Security Account App API,Rapid Response Monitoring,1,Rapid Response Monitoring 旗下产品/组件：My Security Account App API
+PRD_28b257508a,NEC Corporation WG2600HS,NEC Corporation,1,NEC Corporation 旗下产品/组件：NEC Corporation WG2600HS
+PRD_52a9430771,NEC Corporation WF1200CR,NEC Corporation,1,NEC Corporation 旗下产品/组件：NEC Corporation WF1200CR
+PRD_395c817d6e,NEC Corporation WG1200CR,NEC Corporation,1,NEC Corporation 旗下产品/组件：NEC Corporation WG1200CR
+PRD_2137793bc1,NEC Corporation GB1200PE,NEC Corporation,1,NEC Corporation 旗下产品/组件：NEC Corporation GB1200PE
+PRD_bbe2446d3a,NEC Corporation WX1500HP,NEC Corporation,1,NEC Corporation 旗下产品/组件：NEC Corporation WX1500HP
+PRD_917eceb38a,NEC Corporation WX3600HP,NEC Corporation,1,NEC Corporation 旗下产品/组件：NEC Corporation WX3600HP
+PRD_153eebcf04,Iqonic Design WPBookit,Iqonic Design,1,Iqonic Design 旗下产品/组件：Iqonic Design WPBookit
+PRD_893c31abe6,BigAnt Server,BigAntSoft,1,BigAntSoft 旗下产品/组件：BigAnt Server
+PRD_b3b8147d88,Jupiter X Core,artbees,1,artbees 旗下产品/组件：Jupiter X Core
+PRD_d12b991bd4,Shared library,HashiCorp,1,HashiCorp 旗下产品/组件：Shared library
+PRD_9ec768c0e3,"Groundhogg — CRM, Newsletters, and Marketing Automation",trainingbusinesspros,1,"trainingbusinesspros 旗下产品/组件：Groundhogg — CRM, Newsletters, and Marketing Automation"
+PRD_ee9cbc2d6f,exelban stats,exelban,1,exelban 旗下产品/组件：exelban stats
+PRD_a5dfa1732a,KeyShot Viewer,Luxion,1,Luxion 旗下产品/组件：KeyShot Viewer
+PRD_edc5f7bcc8,Parallels Desktop,Parallels,1,Parallels 旗下产品/组件：Parallels Desktop
+PRD_d72d249ab1,EDF-G1002-BP Series,Moxa,1,Moxa 旗下产品/组件：EDF-G1002-BP Series
+PRD_6ccaabe900,EDR-810 Series,Moxa,1,Moxa 旗下产品/组件：EDR-810 Series
+PRD_fdfeaad270,EDR-8010 Series,Moxa,1,Moxa 旗下产品/组件：EDR-8010 Series
+PRD_4fb1f841c8,EDR-G9004 Series,Moxa,1,Moxa 旗下产品/组件：EDR-G9004 Series
+PRD_d35787ad27,Valmet DNA,Valmet,2,Valmet 旗下产品/组件：Valmet DNA
+PRD_b3ff163db6,bestinformed Web,Cordaware,1,Cordaware 旗下产品/组件：bestinformed Web
+PRD_199c94d867,bestinformed Infoclient,Cordaware,1,Cordaware 旗下产品/组件：bestinformed Infoclient
+PRD_a1f8843d92,AI Puffer – Your AI engine for WordPress (formerly AI Power),senols,2,senols 旗下产品/组件：AI Puffer – Your AI engine for WordPress (formerly AI Power)
+PRD_845b51d284,Linphone-Desktop,Belledonne Communications,1,Belledonne Communications 旗下产品/组件：Linphone-Desktop
+PRD_91bd1fce2f,eosphoros-ai/db-gpt,eosphoros-ai,1,eosphoros-ai 旗下产品/组件：eosphoros-ai/db-gpt
+PRD_9617f7f885,significant-gravitas/autogpt,significant-gravitas,1,significant-gravitas 旗下产品/组件：significant-gravitas/autogpt
+PRD_46f18bc058,NetVision Information airPASS,NetVision Information,3,NetVision Information 旗下产品/组件：NetVision Information airPASS
+PRD_0b7ecba653,Graphics DDK,Imagination Technologies,3,Imagination Technologies 旗下产品/组件：Graphics DDK
+PRD_47e5f15240,PMB platform,PMB Services,2,PMB Services 旗下产品/组件：PMB platform
+PRD_b1ec558a86,Invoice Ninja,Invoice Ninja,1,Invoice Ninja 旗下产品/组件：Invoice Ninja
+PRD_8deed4c03a,FactoryTalk® AssetCentre,Rockwell Automation,3,Rockwell Automation 旗下产品/组件：FactoryTalk® AssetCentre
+PRD_28fd01fff9,CP-XR-DE21-S Router,CP Plus,1,CP Plus 旗下产品/组件：CP-XR-DE21-S Router
+PRD_32fcf0a970,native-php-cms,Fanli2012,3,Fanli2012 旗下产品/组件：native-php-cms
+PRD_920e646a29,MultiVendorX – WooCommerce Multivendor Marketplace Solutions,wcmp,1,wcmp 旗下产品/组件：MultiVendorX – WooCommerce Multivendor Marketplace Solutions
+PRD_be1215fb61,WorkSpaces Client,Amazon,2,Amazon 旗下产品/组件：WorkSpaces Client
+PRD_f091bdddfd,AppStream 2.0 Client,Amazon,1,Amazon 旗下产品/组件：AppStream 2.0 Client
+PRD_09ca083016,DCV Client,Amazon,1,Amazon 旗下产品/组件：DCV Client
+PRD_7a24239b40,CrafterCMS,CrafterCMS,1,CrafterCMS 旗下产品/组件：CrafterCMS
+PRD_5449523a17,CloudVision Portal,Arista Networks,1,Arista Networks 旗下产品/组件：CloudVision Portal

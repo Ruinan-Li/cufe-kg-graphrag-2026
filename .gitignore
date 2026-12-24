@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Exclude large raw upstream archives (>10MB); reproducible download URLs are documented in README.md
+exp3_medical_kg/data/raw/IM_5000_33000.csv
+exp4_sec_graphrag/data/raw/CVE-*.json.xz
+exp3_medical_kg/data/kg/llm_cache.json
+exp4_sec_graphrag/data/eval/eval_50_checkpoint.json
+exp3_medical_kg/data/eval/ablation_checkpoint.json
+exp3_medical_kg/report_exp3.html
+exp4_sec_graphrag/report_exp4.html

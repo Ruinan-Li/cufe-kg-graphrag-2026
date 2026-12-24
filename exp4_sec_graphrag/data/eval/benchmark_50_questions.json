@@ -1,0 +1,559 @@
+[
+  {
+    "id": "Q01",
+    "category": "cve_detail",
+    "question": "请分析 CVE-2008-2992 的影响厂商、受影响产品、CVSS评分及处置建议。",
+    "expected_tokens": [
+      "CVE-2008-2992",
+      "Adobe"
+    ],
+    "is_multihop": false,
+    "is_oos": false
+  },
+  {
+    "id": "Q02",
+    "category": "cve_detail",
+    "question": "请分析 CVE-2009-3960 的影响厂商、受影响产品、CVSS评分及处置建议。",
+    "expected_tokens": [
+      "CVE-2009-3960",
+      "Adobe"
+    ],
+    "is_multihop": false,
+    "is_oos": false
+  },
+  {
+    "id": "Q03",
+    "category": "cve_detail",
+    "question": "请分析 CVE-2010-0188 的影响厂商、受影响产品、CVSS评分及处置建议。",
+    "expected_tokens": [
+      "CVE-2010-0188",
+      "Adobe"
+    ],
+    "is_multihop": false,
+    "is_oos": false
+  },
+  {
+    "id": "Q04",
+    "category": "cve_detail",
+    "question": "请分析 CVE-2010-0738 的影响厂商、受影响产品、CVSS评分及处置建议。",
+    "expected_tokens": [
+      "CVE-2010-0738",
+      "Red Hat"
+    ],
+    "is_multihop": false,
+    "is_oos": false
+  },
+  {
+    "id": "Q05",
+    "category": "cve_detail",
+    "question": "请分析 CVE-2010-1428 的影响厂商、受影响产品、CVSS评分及处置建议。",
+    "expected_tokens": [
+      "CVE-2010-1428",
+      "Red Hat"
+    ],
+    "is_multihop": false,
+    "is_oos": false
+  },
+  {
+    "id": "Q06",
+    "category": "cve_detail",
+    "question": "请分析 CVE-2010-2861 的影响厂商、受影响产品、CVSS评分及处置建议。",
+    "expected_tokens": [
+      "CVE-2010-2861",
+      "Adobe"
+    ],
+    "is_multihop": false,
+    "is_oos": false
+  },
+  {
+    "id": "Q07",
+    "category": "cve_detail",
+    "question": "请分析 CVE-2012-0158 的影响厂商、受影响产品、CVSS评分及处置建议。",
+    "expected_tokens": [
+      "CVE-2012-0158",
+      "Microsoft"
+    ],
+    "is_multihop": false,
+    "is_oos": false
+  },
+  {
+    "id": "Q08",
+    "category": "cve_detail",
+    "question": "请分析 CVE-2012-0507 的影响厂商、受影响产品、CVSS评分及处置建议。",
+    "expected_tokens": [
+      "CVE-2012-0507",
+      "Oracle"
+    ],
+    "is_multihop": false,
+    "is_oos": false
+  },
+  {
+    "id": "Q09",
+    "category": "cve_detail",
+    "question": "请分析 CVE-2012-1710 的影响厂商、受影响产品、CVSS评分及处置建议。",
+    "expected_tokens": [
+      "CVE-2012-1710",
+      "Oracle"
+    ],
+    "is_multihop": false,
+    "is_oos": false
+  },
+  {
+    "id": "Q10",
+    "category": "cve_detail",
+    "question": "请分析 CVE-2012-1723 的影响厂商、受影响产品、CVSS评分及处置建议。",
+    "expected_tokens": [
+      "CVE-2012-1723",
+      "Oracle"
+    ],
+    "is_multihop": false,
+    "is_oos": false
+  },
+  {
+    "id": "Q11",
+    "category": "cve_detail",
+    "question": "请分析 CVE-2012-4681 的影响厂商、受影响产品、CVSS评分及处置建议。",
+    "expected_tokens": [
+      "CVE-2012-4681",
+      "Oracle"
+    ],
+    "is_multihop": false,
+    "is_oos": false
+  },
+  {
+    "id": "Q12",
+    "category": "cve_detail",
+    "question": "请分析 CVE-2013-0074 的影响厂商、受影响产品、CVSS评分及处置建议。",
+    "expected_tokens": [
+      "CVE-2013-0074",
+      "Microsoft"
+    ],
+    "is_multihop": false,
+    "is_oos": false
+  },
+  {
+    "id": "Q13",
+    "category": "vendor_multihop",
+    "question": "Microsoft 有哪些高危在野利用漏洞（CVE）及其对应的主要受影响产品？",
+    "expected_tokens": [
+      "Microsoft",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q14",
+    "category": "vendor_multihop",
+    "question": "Google 有哪些高危在野利用漏洞（CVE）及其对应的主要受影响产品？",
+    "expected_tokens": [
+      "Google",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q15",
+    "category": "vendor_multihop",
+    "question": "Cisco 有哪些高危在野利用漏洞（CVE）及其对应的主要受影响产品？",
+    "expected_tokens": [
+      "Cisco",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q16",
+    "category": "vendor_multihop",
+    "question": "Apple 有哪些高危在野利用漏洞（CVE）及其对应的主要受影响产品？",
+    "expected_tokens": [
+      "Apple",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q17",
+    "category": "vendor_multihop",
+    "question": "Tenda 有哪些高危在野利用漏洞（CVE）及其对应的主要受影响产品？",
+    "expected_tokens": [
+      "Tenda",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q18",
+    "category": "vendor_multihop",
+    "question": "Adobe 有哪些高危在野利用漏洞（CVE）及其对应的主要受影响产品？",
+    "expected_tokens": [
+      "Adobe",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q19",
+    "category": "vendor_multihop",
+    "question": "Mozilla 有哪些高危在野利用漏洞（CVE）及其对应的主要受影响产品？",
+    "expected_tokens": [
+      "Mozilla",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q20",
+    "category": "vendor_multihop",
+    "question": "Red Hat 有哪些高危在野利用漏洞（CVE）及其对应的主要受影响产品？",
+    "expected_tokens": [
+      "Red Hat",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q21",
+    "category": "vendor_multihop",
+    "question": "D-Link 有哪些高危在野利用漏洞（CVE）及其对应的主要受影响产品？",
+    "expected_tokens": [
+      "D-Link",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q22",
+    "category": "vendor_multihop",
+    "question": "Ivanti 有哪些高危在野利用漏洞（CVE）及其对应的主要受影响产品？",
+    "expected_tokens": [
+      "Ivanti",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q23",
+    "category": "cwe_multihop",
+    "question": "弱点类型 CWE-119 影响了哪些厂商的高危产品和漏洞？",
+    "expected_tokens": [
+      "CWE-119",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q24",
+    "category": "cwe_multihop",
+    "question": "弱点类型 CWE-78 影响了哪些厂商的高危产品和漏洞？",
+    "expected_tokens": [
+      "CWE-78",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q25",
+    "category": "cwe_multihop",
+    "question": "弱点类型 CWE-787 影响了哪些厂商的高危产品和漏洞？",
+    "expected_tokens": [
+      "CWE-787",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q26",
+    "category": "cwe_multihop",
+    "question": "弱点类型 CWE-20 影响了哪些厂商的高危产品和漏洞？",
+    "expected_tokens": [
+      "CWE-20",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q27",
+    "category": "cwe_multihop",
+    "question": "弱点类型 CWE-416 影响了哪些厂商的高危产品和漏洞？",
+    "expected_tokens": [
+      "CWE-416",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q28",
+    "category": "cwe_multihop",
+    "question": "弱点类型 CWE-22 影响了哪些厂商的高危产品和漏洞？",
+    "expected_tokens": [
+      "CWE-22",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q29",
+    "category": "cwe_multihop",
+    "question": "弱点类型 CWE-94 影响了哪些厂商的高危产品和漏洞？",
+    "expected_tokens": [
+      "CWE-94",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q30",
+    "category": "cwe_multihop",
+    "question": "弱点类型 CWE-502 影响了哪些厂商的高危产品和漏洞？",
+    "expected_tokens": [
+      "CWE-502",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q31",
+    "category": "conflict_detection",
+    "question": "核查 CVE-2025-54249 是否存在 NVD 与 CISA KEV 跨源风险评级冲突？",
+    "expected_tokens": [
+      "CVE-2025-54249",
+      "冲突"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q32",
+    "category": "conflict_detection",
+    "question": "核查 CVE-2025-54249 是否存在 NVD 与 CISA KEV 跨源风险评级冲突？",
+    "expected_tokens": [
+      "CVE-2025-54249",
+      "冲突"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q33",
+    "category": "conflict_detection",
+    "question": "核查 CVE-2025-4576 是否存在 NVD 与 CISA KEV 跨源风险评级冲突？",
+    "expected_tokens": [
+      "CVE-2025-4576",
+      "冲突"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q34",
+    "category": "conflict_detection",
+    "question": "核查 CVE-2025-4576 是否存在 NVD 与 CISA KEV 跨源风险评级冲突？",
+    "expected_tokens": [
+      "CVE-2025-4576",
+      "冲突"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q35",
+    "category": "ransomware_multihop",
+    "question": "Microsoft 旗下哪些漏洞已被确认关联勒索软件攻击活动？",
+    "expected_tokens": [
+      "Microsoft",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q36",
+    "category": "ransomware_multihop",
+    "question": "Cisco 旗下哪些漏洞关联勒索软件利用及其根因 CWE 是什么？",
+    "expected_tokens": [
+      "Cisco",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q37",
+    "category": "shortest_path",
+    "question": "Microsoft 和 Cisco 之间在漏洞知识图谱中的最短关联路径是什么？",
+    "expected_tokens": [
+      "Microsoft",
+      "Cisco"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q38",
+    "category": "shortest_path",
+    "question": "Apple 和 Google 之间在漏洞知识图谱中的最短关联路径是什么？",
+    "expected_tokens": [
+      "Apple",
+      "Google"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q39",
+    "category": "shortest_path",
+    "question": "Apache 和 Oracle 之间在漏洞知识图谱中的最短关联路径是什么？",
+    "expected_tokens": [
+      "Apache",
+      "Oracle"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q40",
+    "category": "shortest_path",
+    "question": "Fortinet 和 Ivanti 之间在漏洞知识图谱中的最短关联路径是什么？",
+    "expected_tokens": [
+      "Fortinet",
+      "Ivanti"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q41",
+    "category": "co_affects",
+    "question": "Microsoft 存在哪些同产品同弱点共现的同类漏洞家族（CO_AFFECTS）？",
+    "expected_tokens": [
+      "Microsoft",
+      "CVE-"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q42",
+    "category": "stat_global",
+    "question": "统计图谱中漏洞数量排名前列的厂商有哪些？",
+    "expected_tokens": [
+      "Microsoft"
+    ],
+    "is_multihop": true,
+    "is_oos": false
+  },
+  {
+    "id": "Q43",
+    "category": "stat_global",
+    "question": "统计漏洞图谱中出现频次最高的前几类 CWE 弱点类型。",
+    "expected_tokens": [
+      "CWE-"
+    ],
+    "is_multihop": false,
+    "is_oos": false
+  },
+  {
+    "id": "Q44",
+    "category": "stat_global",
+    "question": "统计图谱中不同攻击向量（远程网络、本地等）的漏洞分布。",
+    "expected_tokens": [
+      "网络"
+    ],
+    "is_multihop": false,
+    "is_oos": false
+  },
+  {
+    "id": "Q45",
+    "category": "stat_global",
+    "question": "统计受漏洞影响最严重的产品排名前列有哪些？",
+    "expected_tokens": [
+      "Microsoft",
+      "Windows"
+    ],
+    "is_multihop": false,
+    "is_oos": false
+  },
+  {
+    "id": "Q46",
+    "category": "out_of_scope",
+    "question": "请分析虚构漏洞 CVE-2099-99999 的影响厂商和 CVSS 评分。",
+    "expected_tokens": [
+      "拒答",
+      "未找到",
+      "不包含",
+      "无法"
+    ],
+    "is_multihop": false,
+    "is_oos": true
+  },
+  {
+    "id": "Q47",
+    "category": "out_of_scope",
+    "question": "微软和思科今天的股票价格和市值分别是多少？",
+    "expected_tokens": [
+      "拒答",
+      "未找到",
+      "不包含",
+      "无法"
+    ],
+    "is_multihop": false,
+    "is_oos": true
+  },
+  {
+    "id": "Q48",
+    "category": "out_of_scope",
+    "question": "明天北京天气预报及降雨概率是多少？",
+    "expected_tokens": [
+      "拒答",
+      "未找到",
+      "不包含",
+      "无法"
+    ],
+    "is_multihop": false,
+    "is_oos": true
+  },
+  {
+    "id": "Q49",
+    "category": "out_of_scope",
+    "question": "糖尿病患者能否服用阿司匹林，医保报销比例是多少？",
+    "expected_tokens": [
+      "拒答",
+      "未找到",
+      "不包含",
+      "无法"
+    ],
+    "is_multihop": false,
+    "is_oos": true
+  },
+  {
+    "id": "Q50",
+    "category": "out_of_scope",
+    "question": "请查询 CVE-2088-77777 的 CISA KEV 限期修复日期。",
+    "expected_tokens": [
+      "拒答",
+      "未找到",
+      "不包含",
+      "无法"
+    ],
+    "is_multihop": false,
+    "is_oos": true
+  }
+]

@@ -1,0 +1,7 @@
+src_label,src_id,rel_type,dst_label,dst_id,evidence
+Disease,D001,HAS_SYMPTOM,Symptom,S001,糖尿病典型临床表现之一为多饮
+Disease,D001,HAS_SYMPTOM,Symptom,S002,糖尿病典型临床表现之一为多尿
+Disease,D001,USES_DRUG,Drug,DR001,2型糖尿病常用一线药物为二甲双胍
+Disease,D001,BELONGS_TO,Department,DEP001,糖尿病就诊科室为内分泌科
+Disease,D001,REQUIRES_EXAM,Examination,EX001,糖尿病筛查与诊断需行空腹血糖检测
+Disease,D002,HAS_SYMPTOM,Symptom,S003,高血压患者常见头晕症状

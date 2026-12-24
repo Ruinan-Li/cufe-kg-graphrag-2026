@@ -1,0 +1,6 @@
+﻿id,name,action_type,patch_url,description
+MIT_CISA_PATCH,按厂商安全通告及时升级补丁并遵循 CISA 风险优先修补指令,mandatory_patch,https://www.quantum.com/en/service-support/downloads-and-firmware/catdv,"Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see "
+MIT_EOL,下线停用受影响生命周期终止产品,eol_decommission,https://www.cisa.gov/news-events/directives/ed-26-03-mitigate-vulnerabilities-cisco-sd-wan-systems,Please adhere to CISA’s guidelines to assess exposure and mitigate risks associated with Cisco SD-WAN devices as outlined in CISA’s Emergency Directive 26-03 (URL listed below in Notes) and CISA’s Hunt & Hardening Guidan
+MIT_ADVISORY,参照官方安全公告与补丁链接执行版本修复与验证,advisory_patch,https://www.cisa.gov/cisa-mitigation-instructions-cve-2025-22457,Apply mitigations as set forth in the CISA instructions linked below.
+MIT_VENDOR_PATCH,应用厂商官方安全更新或升级至已修复版本,vendor_patch,https://www.oracle.com/security-alerts/cpujan2024.html,Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.
+MIT_WORKAROUND,实施访问控制限制、关闭高危服务端口或配置临时缓解策略,access_mitigation,https://security.paloaltonetworks.com/PAN-SA-2025-0001,实施访问控制限制、关闭高危服务端口或配置临时缓解策略
