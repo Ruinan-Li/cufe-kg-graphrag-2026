@@ -228,6 +228,7 @@ def build_html() -> str:
   </div>
   <div class="cover-meta">
     <table>
+      <tr><td class="k">学生信息</td><td><b>李睿男</b>　|　学号：<b>2023310975</b>　|　班级：<b>大数据23</b></td></tr>
       <tr><td class="k">课程与作业</td><td>专业综合实践 — 实验 4（面向实际业务场景的 GraphRAG 智能应用系统）</td></tr>
       <tr><td class="k">应用领域与选题</td><td>网络安全 — 基于安全漏洞知识图谱的智能分析与问答系统（SecGraphRAG）</td></tr>
       <tr><td class="k">指导教师</td><td>王卯宁（信息学院）</td></tr>

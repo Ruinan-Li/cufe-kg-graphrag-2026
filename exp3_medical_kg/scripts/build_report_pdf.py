@@ -216,6 +216,7 @@ def build_html() -> str:
   </div>
   <div class="cover-meta">
     <table>
+      <tr><td class="k">学生信息</td><td><b>李睿男</b>　|　学号：<b>2023310975</b>　|　班级：<b>大数据23</b></td></tr>
       <tr><td class="k">课程名称</td><td>专业综合实践（实验 3：医疗知识图谱对话系统）</td></tr>
       <tr><td class="k">指导教师</td><td>王卯宁（信息学院）</td></tr>
       <tr><td class="k">核心技术栈</td><td>TuGraph 4.5.2 (Docker) · Python 3.12 · FastAPI · Ollama (Qwen2.5-1.5B)</td></tr>
